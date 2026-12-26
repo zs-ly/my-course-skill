@@ -1,5 +1,16 @@
 # my-course-skill
 
+## AI 开发规则入口
+
+> **任何 AI 在修改本仓库前，必须先完整读取 [`AGENTS.md`](AGENTS.md) 和 [`docs/AI_DEV_RULES.md`](docs/AI_DEV_RULES.md)，并严格遵守；未读规则不得修改仓库。**
+
+- [`AGENTS.md`](AGENTS.md)：仓库根目录的最高优先级规则入口，说明仓库用途、强制阅读、路径约定、红线禁止、修改流程、验收要求和新对话协议。
+- [`docs/AI_DEV_RULES.md`](docs/AI_DEV_RULES.md)：完整开发规则与工作流，包含现有功能保留清单、数据字段约定、相对路径与 GitHub Pages 部署规则、禁止事项、修改流程、验收清单和变更日志模板。
+- [`docs/AI_START_PROMPT.md`](docs/AI_START_PROMPT.md)：新对话可直接复制的启动模板，包含“先验证读取规则（只读）”与“在现有基础上添加功能”两段，使用时把 `[这里写功能]` 替换为具体需求。
+- [`docs/CHANGELOG.md`](docs/CHANGELOG.md)：规则与网站变更日志；以后每次改网站都追加一条记录。
+
+**新对话请先读规则**：AI 不得假设自己记得旧对话。收到“修改网站 / 添加功能”请求时，应先读取 `AGENTS.md` 和 `docs/AI_DEV_RULES.md`，再读取 `docs/index.html`、`docs/styles.css`、`docs/app.js` 及 `docs/data/questions.json` 的字段结构；未完成前不得改仓库。网站地址：https://zs-ly.github.io/my-course-skill/ ，发布方式保持 `main` 分支 + `/docs` 目录不变。
+
 面向《模拟电子技术基础》（第3版，赵进全、杨拴科，高等教育出版社）的课程学习仓库：用 Skill 检索 65 张知识卡和 284 道例题 / 章末习题（只检索，不解题、不给答案），并附带一个可本地打开、可部署到 GitHub Pages 的静态题库网页。
 
 | 项目 | 信息 |
