@@ -2,6 +2,14 @@
 
 本文件记录 `my-course-skill` 的规则、说明与网站变更。**每次修改网站后必须新增一条记录**；规则、流程、说明文件的重要变更也在此登记。最新记录放在最上方，不覆盖旧记录。
 
+## 2026-12-26 — v2 阶段 2：知识辅助数据层
+
+- 类型：数据 / 文档
+- 变更：新增学习助手所需的辅助学习数据，全部位于 `docs/data/`；`questions.json` 保持原样（SHA-256 仍为基线 `C74EC3…74AA2`）。
+- 新增文件：`knowledge_cards.json`、`knowledge_index.json`（课程技能源副本）、`mindmap.json`（65 个知识点，章→节→节点）、`learning_path.json`（65 节点 / 70 条先修与衔接边）、`formulas.json`（38 条，36 个带计算器）、`circuits.json`（19 张电路卡）、`flashcards.json`（40 张，含 10 张对比卡）、`glossary.json`（60 条术语）、`quiz_index.json` 与 `quiz/_progress.json` 初始骨架；新增 `scripts/validate-v2.mjs`。
+- 验证：`node scripts/validate-v2.mjs` 通过（0 errors / 0 warnings）；公式计算器默认输入结果均为有限数值；JSON 可解析，知识卡/导图/路径引用完整；原题库哈希未变。未生成自测题（下一步先做第 1 章样例）。
+- 回滚：revert 本阶段 `data: add v2 knowledge and auxiliary learning datasets` 提交。
+
 ## 2026-12-26 — AI 开发规则初始化
 
 - 类型：规则 / 文档初始化

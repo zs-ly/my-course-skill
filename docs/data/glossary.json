@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.0",
+  "title": "模拟电子技术基础 · 术语中英对照与符号单位",
+  "disclaimer": "AI 自拟辅助学习内容，非原书答案；术语释义依据仓库知识卡整理，仅作检索与记忆参考。",
+  "count": 60,
+  "glossary": [
+    {
+      "id": "G-01",
+      "term_en": "active region",
+      "term_zh": "放大区",
+      "symbol": "",
+      "unit": "",
+      "description": "晶体管发射结正偏、集电结反偏时的工作区（对 FET 对应恒流区）；BJT 在此区可用小信号模型近似线性放大。",
+      "chapters": [
+        2,
+        3
+      ],
+      "letter": "A"
+    },
+    {
+      "id": "G-02",
+      "term_en": "cutoff",
+      "term_zh": "截止",
+      "symbol": "",
+      "unit": "",
+      "description": "晶体管或 FET 几乎无导通电流的工作状态；输入不足或偏置使沟道关闭，不能作线性放大。",
+      "chapters": [
+        2,
+        3,
+        8
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-03",
+      "term_en": "saturation",
+      "term_zh": "饱和（BJT 开关）",
+      "symbol": "U_CES",
+      "unit": "V",
+      "description": "BJT 两结均正偏、U_CE 很小的状态；与 FET 可变电阻区相近但概念不同，开关应用使用该区而非放大区。",
+      "chapters": [
+        2,
+        3,
+        10
+      ],
+      "letter": "S"
+    },
+    {
+      "id": "G-04",
+      "term_en": "quiescent point",
+      "term_zh": "静态工作点",
+      "symbol": "Q",
+      "unit": "—",
+      "description": "输入信号为零时的直流工作点，由 I_BQ/I_CQ/U_CEQ（或 I_DQ/U_GSQ/U_DSQ）描述；决定小信号模型参数与失真裕量。",
+      "chapters": [
+        2,
+        3,
+        4
+      ],
+      "letter": "Q"
+    },
+    {
+      "id": "G-05",
+      "term_en": "bias",
+      "term_zh": "偏置",
+      "symbol": "",
+      "unit": "",
+      "description": "为晶体管或 FET 建立合适直流工作点所加的电源、电阻或电流源网络；不同器件和组态偏置条件不同。",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "letter": "B"
+    },
+    {
+      "id": "G-06",
+      "term_en": "feedback factor",
+      "term_zh": "反馈系数",
+      "symbol": "F",
+      "unit": "—",
+      "description": "反馈量与输出量之比 F=X_f/X_o；负反馈闭环增益 A_f=A/(1+AF)，深度负反馈时近似 1/F。",
+      "chapters": [
+        6
+      ],
+      "letter": "F"
+    },
+    {
+      "id": "G-07",
+      "term_en": "loop gain",
+      "term_zh": "环路增益",
+      "symbol": "AF",
+      "unit": "—",
+      "description": "基本放大倍数与反馈系数之积；负反馈稳定工作需注意环路增益的相位裕度，自激临界为 AF=−1。",
+      "chapters": [
+        6,
+        9
+      ],
+      "letter": "L"
+    },
+    {
+      "id": "G-08",
+      "term_en": "negative feedback",
+      "term_zh": "负反馈",
+      "symbol": "",
+      "unit": "",
+      "description": "反馈信号削弱净输入、使闭环增益降低的反馈；可提高增益稳定性、展宽频带、改善环内线性与噪声，但可能引入稳定性问题。",
+      "chapters": [
+        6
+      ],
+      "letter": "N"
+    },
+    {
+      "id": "G-09",
+      "term_en": "transconductance",
+      "term_zh": "跨导",
+      "symbol": "g_m",
+      "unit": "S（mA/V）",
+      "description": "场效应管漏极电流对栅源电压的变化率 g_m=Δi_D/Δu_GS（u_DS 固定）；BJT 高频混合 π 模型中也有跨导 g_m≈I_C/U_T。",
+      "chapters": [
+        3,
+        5
+      ],
+      "letter": "T"
+    },
+    {
+      "id": "G-10",
+      "term_en": "thermal voltage",
+      "term_zh": "热电压",
+      "symbol": "U_T",
+      "unit": "V",
+      "description": "PN 结/晶体管热电压 U_T= kT/q，室温约 26 mV；出现在 PN 结指数式、r_be 与跨导关系中。",
+      "chapters": [
+        1,
+        2,
+        3
+      ],
+      "letter": "T"
+    },
+    {
+      "id": "G-11",
+      "term_en": "depletion layer",
+      "term_zh": "耗尽层 / 空间电荷区",
+      "symbol": "",
+      "unit": "",
+      "description": "PN 结交界面两侧由电离杂质形成、缺少自由载流子的区域；正偏变窄、反偏变宽，是 PN 结势垒的来源。",
+      "chapters": [
+        1,
+        3
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-12",
+      "term_en": "diffusion",
+      "term_zh": "扩散",
+      "symbol": "",
+      "unit": "",
+      "description": "载流子由高浓度区向低浓度区运动；PN 结正偏时多子扩散占优，是正向电流的重要来源。",
+      "chapters": [
+        1,
+        2
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-13",
+      "term_en": "drift",
+      "term_zh": "漂移",
+      "symbol": "",
+      "unit": "",
+      "description": "载流子在电场作用下的定向运动；PN 结反偏时少子漂移形成很小的反向饱和电流。",
+      "chapters": [
+        1
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-14",
+      "term_en": "potential barrier",
+      "term_zh": "势垒",
+      "symbol": "",
+      "unit": "",
+      "description": "PN 结空间电荷区内建电场形成的电势差；正偏降低势垒、反偏提高势垒，从而控制导通/截止。",
+      "chapters": [
+        1
+      ],
+      "letter": "P"
+    },
+    {
+      "id": "G-15",
+      "term_en": "breakdown",
+      "term_zh": "击穿",
+      "symbol": "",
+      "unit": "",
+      "description": "PN 结反向电压超过阈值后反向电流骤增的现象；分为可逆电击穿与不可逆热击穿，稳压管故意利用反向电击穿。",
+      "chapters": [
+        1
+      ],
+      "letter": "B"
+    },
+    {
+      "id": "G-16",
+      "term_en": "dynamic resistance",
+      "term_zh": "动态电阻",
+      "symbol": "r_d",
+      "unit": "Ω",
+      "description": "二极管或稳压管在 Q 点附近电压微变与电流微变之比；不是直流电阻，随工作电流变化。",
+      "chapters": [
+        1
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-17",
+      "term_en": "current gain",
+      "term_zh": "电流放大系数",
+      "symbol": "β, α",
+      "unit": "—",
+      "description": "BJT 共射电流放大系数 β=Δi_C/Δi_B（小信号）；共基电流放大系数 α≈I_C/I_E；β 离散且随温度、电流变化。",
+      "chapters": [
+        2
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-18",
+      "term_en": "voltage gain",
+      "term_zh": "电压增益",
+      "symbol": "A_u",
+      "unit": "—",
+      "description": "输出电压与输入电压变化量之比；共射/共源为反相放大，共集/共漏接近同相跟随。",
+      "chapters": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "letter": "V"
+    },
+    {
+      "id": "G-19",
+      "term_en": "input resistance",
+      "term_zh": "输入电阻",
+      "symbol": "R_i",
+      "unit": "Ω",
+      "description": "从放大电路输入端看入的等效电阻；串联负反馈提高它，并联负反馈降低它。",
+      "chapters": [
+        2,
+        3,
+        6
+      ],
+      "letter": "I"
+    },
+    {
+      "id": "G-20",
+      "term_en": "output resistance",
+      "term_zh": "输出电阻",
+      "symbol": "R_o",
+      "unit": "Ω",
+      "description": "令独立源置零、断开负载后从输出端看入的等效电阻；电压取样负反馈降低它，电流取样提高它。",
+      "chapters": [
+        2,
+        3,
+        6
+      ],
+      "letter": "O"
+    },
+    {
+      "id": "G-21",
+      "term_en": "common emitter",
+      "term_zh": "共射极",
+      "symbol": "CE",
+      "unit": "—",
+      "description": "发射极交流接地，输入基极、输出集电极；电压增益高且反相，输入/输出电阻中等，存在明显密勒效应。",
+      "chapters": [
+        2,
+        5
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-22",
+      "term_en": "common collector",
+      "term_zh": "共集电极 / 射极跟随器",
+      "symbol": "CC",
+      "unit": "—",
+      "description": "集电极交流接地，输入基极、输出发射极；电压增益略小于 1、同相、高输入电阻、低输出电阻，适合作缓冲。",
+      "chapters": [
+        2
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-23",
+      "term_en": "common base",
+      "term_zh": "共基极",
+      "symbol": "CB",
+      "unit": "—",
+      "description": "基极交流接地，输入发射极、输出集电极；电压增益较高且同相、输入电阻低、高频性能好。",
+      "chapters": [
+        2,
+        5
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-24",
+      "term_en": "differential mode",
+      "term_zh": "差模信号",
+      "symbol": "u_id",
+      "unit": "V",
+      "description": "两输入端大小相等、极性相反的变化分量；差分放大级主要放大差模信号。",
+      "chapters": [
+        4,
+        7
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-25",
+      "term_en": "common mode",
+      "term_zh": "共模信号",
+      "symbol": "u_ic",
+      "unit": "V",
+      "description": "两输入端大小相等、极性相同的分量（如温度漂移、同相干扰）；差分放大级应尽量抑制共模。",
+      "chapters": [
+        4,
+        8
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-26",
+      "term_en": "common-mode rejection ratio",
+      "term_zh": "共模抑制比",
+      "symbol": "K_CMR / CMRR",
+      "unit": "dB",
+      "description": "差模增益与共模增益之比，衡量差分放大或仪表放大器抑制共模干扰的能力；依赖电路对称与电阻匹配。",
+      "chapters": [
+        4,
+        8
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-27",
+      "term_en": "input offset voltage",
+      "term_zh": "输入失调电压",
+      "symbol": "U_IO",
+      "unit": "V（或 mV/μV）",
+      "description": "使运放输出为零时两输入端需加的补偿差压；随温度漂移，可调零但不能消除温漂。",
+      "chapters": [
+        4,
+        7
+      ],
+      "letter": "I"
+    },
+    {
+      "id": "G-28",
+      "term_en": "input bias current",
+      "term_zh": "输入偏置电流",
+      "symbol": "I_IB",
+      "unit": "A（nA/μA）",
+      "description": "运放两输入端的静态平均偏置电流；流过外部电阻会产生失调电压，设计时注意直流通路与平衡电阻。",
+      "chapters": [
+        4,
+        8
+      ],
+      "letter": "I"
+    },
+    {
+      "id": "G-29",
+      "term_en": "slew rate",
+      "term_zh": "压摆率",
+      "symbol": "S_R",
+      "unit": "V/μs",
+      "description": "运放输出电压最大变化速率；限制大信号输出的高频幅度，与小信号带宽/GBP 不同。",
+      "chapters": [
+        4,
+        5
+      ],
+      "letter": "S"
+    },
+    {
+      "id": "G-30",
+      "term_en": "gain-bandwidth product",
+      "term_zh": "增益带宽积",
+      "symbol": "GBP",
+      "unit": "Hz",
+      "description": "单极点放大器的中频增益与带宽近似乘积；增益与带宽相互制约，不能用它代替压摆率。",
+      "chapters": [
+        5
+      ],
+      "letter": "G"
+    },
+    {
+      "id": "G-31",
+      "term_en": "upper cutoff frequency",
+      "term_zh": "上限截止频率",
+      "symbol": "f_H",
+      "unit": "Hz",
+      "description": "高频段增益相对中频下降 3 dB 处的频率；由极间电容、负载电容等高频惯性环节决定。",
+      "chapters": [
+        5
+      ],
+      "letter": "U"
+    },
+    {
+      "id": "G-32",
+      "term_en": "lower cutoff frequency",
+      "term_zh": "下限截止频率",
+      "symbol": "f_L",
+      "unit": "Hz",
+      "description": "低频段增益相对中频下降 3 dB 处的频率；常由耦合、旁路电容等大电容决定。",
+      "chapters": [
+        5
+      ],
+      "letter": "L"
+    },
+    {
+      "id": "G-33",
+      "term_en": "bandwidth",
+      "term_zh": "通频带",
+      "symbol": "f_BW",
+      "unit": "Hz",
+      "description": "f_BW=f_H−f_L；中频增益与通频带常通过 GBP 折中，负反馈可展宽频带。",
+      "chapters": [
+        5,
+        6
+      ],
+      "letter": "B"
+    },
+    {
+      "id": "G-34",
+      "term_en": "decibel",
+      "term_zh": "分贝",
+      "symbol": "dB",
+      "unit": "dB",
+      "description": "增益的 20 lg(|A|) 表示；多级总增益相乘，分贝增益相加。功率比用 10 lg(P_2/P_1)。",
+      "chapters": [
+        2,
+        5
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-35",
+      "term_en": "Miller effect",
+      "term_zh": "密勒效应",
+      "symbol": "",
+      "unit": "",
+      "description": "跨接输入—输出间的电容 C_b′c 用密勒定理等效为输入/输出两侧对地电容；输入侧等效电容被（1+|A_u|）倍增，限制共射高频响应。",
+      "chapters": [
+        5
+      ],
+      "letter": "M"
+    },
+    {
+      "id": "G-36",
+      "term_en": "virtual short",
+      "term_zh": "虚短",
+      "symbol": "",
+      "unit": "",
+      "description": "理想运放深度负反馈线性工作时 u_+≈u_− 的近似；须有负反馈且输出未饱和，比较器/开环不适用。",
+      "chapters": [
+        6,
+        7
+      ],
+      "letter": "V"
+    },
+    {
+      "id": "G-37",
+      "term_en": "virtual open",
+      "term_zh": "虚断",
+      "symbol": "",
+      "unit": "",
+      "description": "理想运放输入电阻无穷大，输入端电流 i_+≈i_−≈0 的近似；是节点电流分析线性运放电路的基础。",
+      "chapters": [
+        6,
+        7
+      ],
+      "letter": "V"
+    },
+    {
+      "id": "G-38",
+      "term_en": "virtual ground",
+      "term_zh": "虚地",
+      "symbol": "",
+      "unit": "",
+      "description": "同相端接地且满足虚短时，反相端电位近似为零但不真正短接到地；虚地只出现在特定反相运放电路。",
+      "chapters": [
+        6,
+        7
+      ],
+      "letter": "V"
+    },
+    {
+      "id": "G-39",
+      "term_en": "integrator",
+      "term_zh": "积分器",
+      "symbol": "—",
+      "unit": "",
+      "description": "输出与输入时间积分成比例的运放电路；反相积分 u_o=−(1/RC)∫u_i dt+u_o(t0)，实用时需泄放失调并防饱和。",
+      "chapters": [
+        7,
+        8
+      ],
+      "letter": "I"
+    },
+    {
+      "id": "G-40",
+      "term_en": "differentiator",
+      "term_zh": "微分器",
+      "symbol": "—",
+      "unit": "",
+      "description": "输出与输入时间变化率成比例的运放电路；反相微分 u_o=−RC du_i/dt，对高频噪声敏感，需补偿限带。",
+      "chapters": [
+        7
+      ],
+      "letter": "D"
+    },
+    {
+      "id": "G-41",
+      "term_en": "active filter",
+      "term_zh": "有源滤波器",
+      "symbol": "",
+      "unit": "",
+      "description": "由运放有源器件与 RC 网络组成的滤波器；适合低频/超低频小功率场合，受运放带宽、噪声和输出能力限制。",
+      "chapters": [
+        8
+      ],
+      "letter": "A"
+    },
+    {
+      "id": "G-42",
+      "term_en": "comparator",
+      "term_zh": "电压比较器",
+      "symbol": "",
+      "unit": "",
+      "description": "开环或正反馈工作、输出仅高/低两种电平的电路；不套用虚短虚断，用于阈值检测和波形整形。",
+      "chapters": [
+        8
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-43",
+      "term_en": "hysteresis",
+      "term_zh": "迟滞 / 回差",
+      "symbol": "ΔU_T",
+      "unit": "V",
+      "description": "迟滞比较器上门限与下门限之差 |U_TH−U_TL|；回差越大抗噪声越强但灵敏度越低。",
+      "chapters": [
+        8
+      ],
+      "letter": "H"
+    },
+    {
+      "id": "G-44",
+      "term_en": "sample and hold",
+      "term_zh": "采样保持",
+      "symbol": "S/H",
+      "unit": "",
+      "description": "采样阶段跟踪输入、保持阶段用存储电容维持电压，为 A/D 转换提供稳定输入；受采集时间、漏电、电荷注入影响。",
+      "chapters": [
+        8
+      ],
+      "letter": "S"
+    },
+    {
+      "id": "G-45",
+      "term_en": "Wien bridge oscillator",
+      "term_zh": "文氏电桥振荡器",
+      "symbol": "",
+      "unit": "",
+      "description": "RC 串并联网络选频的文氏电桥正弦振荡器；f_0=1/(2πRC)，反馈系数 1/3，同相放大增益需 A≥3 并稳幅。",
+      "chapters": [
+        9
+      ],
+      "letter": "W"
+    },
+    {
+      "id": "G-46",
+      "term_en": "phase-locked loop",
+      "term_zh": "锁相环",
+      "symbol": "PLL",
+      "unit": "",
+      "description": "由鉴相器、环路滤波器、VCO 和反馈网络组成的相位闭环系统；锁定后反馈与输入频率相同，可经分频实现频率合成。",
+      "chapters": [
+        9
+      ],
+      "letter": "P"
+    },
+    {
+      "id": "G-47",
+      "term_en": "crossover distortion",
+      "term_zh": "交越失真",
+      "symbol": "",
+      "unit": "",
+      "description": "乙类推挽功放两管交替导通时，由于发射结死区导致过零附近输出平台状的失真；甲乙类微偏置可改善。",
+      "chapters": [
+        10
+      ],
+      "letter": "C"
+    },
+    {
+      "id": "G-48",
+      "term_en": "efficiency",
+      "term_zh": "效率",
+      "symbol": "η",
+      "unit": "%",
+      "description": "输出功率与电源提供功率之比 η=P_o/P_V×100%；乙类互补推挽理想极限约 π/4≈78.5%。",
+      "chapters": [
+        10,
+        11
+      ],
+      "letter": "E"
+    },
+    {
+      "id": "G-49",
+      "term_en": "ripple factor",
+      "term_zh": "纹波因数",
+      "symbol": "γ",
+      "unit": "—",
+      "description": "纹波电压有效值与输出直流平均值之比；单相桥式整流纯电阻负载理论值约 0.483，加电容滤波后减小。",
+      "chapters": [
+        11
+      ],
+      "letter": "R"
+    },
+    {
+      "id": "G-50",
+      "term_en": "rectifier",
+      "term_zh": "整流器",
+      "symbol": "",
+      "unit": "",
+      "description": "利用二极管单向导电把交流变为单向脉动直流的电路；桥式整流再经滤波和稳压才得到较平稳直流。",
+      "chapters": [
+        1,
+        11
+      ],
+      "letter": "R"
+    },
+    {
+      "id": "G-51",
+      "term_en": "linear voltage regulator",
+      "term_zh": "线性稳压器",
+      "symbol": "",
+      "unit": "",
+      "description": "调整管工作在线性放大区的串联反馈稳压电路，低纹波但压差/功耗大；含基准、采样、误差放大和保护。",
+      "chapters": [
+        11
+      ],
+      "letter": "L"
+    },
+    {
+      "id": "G-52",
+      "term_en": "switching regulator",
+      "term_zh": "开关稳压器",
+      "symbol": "",
+      "unit": "",
+      "description": "调整管工作在截止/饱和开关状态，靠占空比与电感/电容储能传递能量；效率高但纹波与 EMI 较大。",
+      "chapters": [
+        11
+      ],
+      "letter": "S"
+    },
+    {
+      "id": "G-53",
+      "term_en": "Zener diode",
+      "term_zh": "稳压二极管",
+      "symbol": "D_Z",
+      "unit": "",
+      "description": "专门利用反向电击穿陡峭伏安段稳压的二极管；使用时反向偏置并限制稳定电流与最大功耗。",
+      "chapters": [
+        1
+      ],
+      "letter": "Z"
+    },
+    {
+      "id": "G-54",
+      "term_en": "varactor diode",
+      "term_zh": "变容二极管",
+      "symbol": "",
+      "unit": "",
+      "description": "反向偏置下结电容随反向电压变化的二极管；作为压控电容用于电调谐，C–U 关系非线性。",
+      "chapters": [
+        1
+      ],
+      "letter": "V"
+    },
+    {
+      "id": "G-55",
+      "term_en": "junction field-effect transistor",
+      "term_zh": "结型场效应管",
+      "symbol": "JFET",
+      "unit": "",
+      "description": "用反偏栅—沟道 PN 结的耗尽层宽度控制沟道的单极型电压控制器件；耗尽型，栅极需反偏且不得悬空。",
+      "chapters": [
+        3
+      ],
+      "letter": "J"
+    },
+    {
+      "id": "G-56",
+      "term_en": "metal-oxide-semiconductor FET",
+      "term_zh": "金属-氧化物-半导体场效应管",
+      "symbol": "MOSFET",
+      "unit": "",
+      "description": "栅极与沟道间有绝缘层的场效应管；输入电阻极高，分增强型与耗尽型、N/P 沟道，使用需防静电和栅极悬空。",
+      "chapters": [
+        3
+      ],
+      "letter": "M"
+    },
+    {
+      "id": "G-57",
+      "term_en": "quiescent collector current",
+      "term_zh": "静态集电极电流",
+      "symbol": "I_CQ",
+      "unit": "A（mA）",
+      "description": "输入为零时集电极的直流电流；与 r_be、g_m 和功耗密切相关，随温度与 β 可能漂移。",
+      "chapters": [
+        2,
+        3
+      ],
+      "letter": "Q"
+    },
+    {
+      "id": "G-58",
+      "term_en": "source degeneration",
+      "term_zh": "源极负反馈",
+      "symbol": "R_S",
+      "unit": "Ω",
+      "description": "在 FET 源极串电阻引入电流串联负反馈，稳定 Q 点与增益、提高线性，但会降低电压增益并消耗压降。",
+      "chapters": [
+        3,
+        6
+      ],
+      "letter": "S"
+    },
+    {
+      "id": "G-59",
+      "term_en": "quiescent power dissipation",
+      "term_zh": "静态管耗",
+      "symbol": "P_DQ",
+      "unit": "W",
+      "description": "无信号时晶体管上消耗的直流功率；功放需重点核算，并留散热与最大允许结温裕量。",
+      "chapters": [
+        10
+      ],
+      "letter": "Q"
+    },
+    {
+      "id": "G-60",
+      "term_en": "thermal resistance",
+      "term_zh": "热阻",
+      "symbol": "R_θ",
+      "unit": "℃/W",
+      "description": "描述热量传递难易的参数；总热阻为结—壳、接触、散热片—环境各段之和，用于核算结温与散热器。",
+      "chapters": [
+        10
+      ],
+      "letter": "T"
+    }
+  ]
+}

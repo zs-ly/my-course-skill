@@ -1,0 +1,2364 @@
+{
+  "schema_version": "1.0",
+  "title": "模拟电子技术基础 · 公式速查与辅助计算",
+  "disclaimer": "AI 自拟辅助学习内容，非原书答案；仅辅助计算，不针对原书习题给出答案。公式与条件依据仓库知识卡整理，使用前请核对适用条件。",
+  "count": 38,
+  "categories": [
+    "半导体器件",
+    "基本放大电路",
+    "多级放大",
+    "场效应管",
+    "运算放大器",
+    "频率特性",
+    "反馈",
+    "运算电路",
+    "信号处理",
+    "信号产生",
+    "功率放大",
+    "直流电源"
+  ],
+  "formulas": [
+    {
+      "id": "F-01",
+      "chapter": 1,
+      "category": "半导体器件",
+      "name": "PN 结伏安关系",
+      "formula": "i = I_S (e^(u/U_T) − 1)",
+      "latex": "i=I_S\\left(e^{u/U_T}-1\\right)",
+      "variables": [
+        {
+          "symbol": "u",
+          "meaning": "PN 结两端电压（P 端为正）",
+          "unit": "V"
+        },
+        {
+          "symbol": "i",
+          "meaning": "由 P 区流向 N 区的电流",
+          "unit": "A"
+        },
+        {
+          "symbol": "I_S",
+          "meaning": "反向饱和电流",
+          "unit": "A"
+        },
+        {
+          "symbol": "U_T",
+          "meaning": "热电压，室温约 26 mV",
+          "unit": "V"
+        }
+      ],
+      "conditions": "理想 PN 结；u、i 参考方向一致；未涉及击穿、串联电阻和产生复合。",
+      "pitfalls": "反偏时不能省略 −1 项来判断零电流；反向击穿段不适用；代入前先核对参考方向与温度。",
+      "card_ids": [
+        "KC-01-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "IS",
+            "label": "反向饱和电流 I_S",
+            "symbol": "I_S",
+            "unit": "A",
+            "default": 1e-12
+          },
+          {
+            "key": "u",
+            "label": "结电压 u",
+            "symbol": "u",
+            "unit": "V",
+            "default": 0.6
+          },
+          {
+            "key": "UT",
+            "label": "热电压 U_T",
+            "symbol": "U_T",
+            "unit": "V",
+            "default": 0.026
+          }
+        ],
+        "expression": "IS * (Math.exp(u / UT) - 1)",
+        "unit": "A",
+        "precision": 6,
+        "secondary": [
+          {
+            "label": "电流（mA）",
+            "expression": "1000 * IS * (Math.exp(u / UT) - 1)",
+            "unit": "mA",
+            "precision": 6
+          }
+        ],
+        "note": "AI 辅助计算；仅对理想 PN 结与给定参考方向成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-02",
+      "chapter": 1,
+      "category": "半导体器件",
+      "name": "热电压（室温近似）",
+      "formula": "U_T ≈ 26 mV（T ≈ 300 K）",
+      "latex": "U_T\\approx 26\\,\\mathrm{mV}",
+      "variables": [
+        {
+          "symbol": "U_T",
+          "meaning": "热电压",
+          "unit": "V"
+        },
+        {
+          "symbol": "T",
+          "meaning": "热力学温度",
+          "unit": "K"
+        }
+      ],
+      "conditions": "室温 27 ℃ 附近的工程近似；精确值随温度变化。",
+      "pitfalls": "不能把 26 mV 当作固定常数用于宽温计算；它与二极管正向压降不是同一个量。",
+      "card_ids": [
+        "KC-01-03"
+      ],
+      "calculator": null
+    },
+    {
+      "id": "F-03",
+      "chapter": 1,
+      "category": "半导体器件",
+      "name": "二极管动态电阻（Q 点近似）",
+      "formula": "r_d ≈ U_T / I_DQ",
+      "latex": "r_d\\approx \\frac{U_T}{I_{DQ}}",
+      "variables": [
+        {
+          "symbol": "r_d",
+          "meaning": "Q 点处的小信号动态电阻",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "I_DQ",
+          "meaning": "静态工作电流",
+          "unit": "A"
+        },
+        {
+          "symbol": "U_T",
+          "meaning": "热电压",
+          "unit": "V"
+        }
+      ],
+      "conditions": "二极管正偏且始终导通；只在 Q 点附近的小信号微变范围内近似。",
+      "pitfalls": "不能用它计算大信号；电流越大动态电阻越小；恒压降模型不包含该电阻。",
+      "card_ids": [
+        "KC-01-03",
+        "KC-01-06"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "UT",
+            "label": "热电压 U_T",
+            "symbol": "U_T",
+            "unit": "V",
+            "default": 0.026
+          },
+          {
+            "key": "IDQ",
+            "label": "静态电流 I_DQ",
+            "symbol": "I_DQ",
+            "unit": "mA",
+            "default": 1
+          }
+        ],
+        "expression": "UT / (IDQ / 1000)",
+        "unit": "Ω",
+        "precision": 2,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作 Q 点小信号近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-04",
+      "chapter": 2,
+      "category": "基本放大电路",
+      "name": "固定偏置共射电路 Q 点",
+      "formula": "I_BQ = (V_CC − U_BEQ) / R_B；I_CQ = β I_BQ；U_CEQ = V_CC − I_CQ R_C",
+      "latex": "I_{BQ}=\\frac{V_{CC}-U_{BEQ}}{R_B},\\quad I_{CQ}=\\beta I_{BQ},\\quad U_{CEQ}=V_{CC}-I_{CQ}R_C",
+      "variables": [
+        {
+          "symbol": "V_CC",
+          "meaning": "直流电源电压",
+          "unit": "V"
+        },
+        {
+          "symbol": "U_BEQ",
+          "meaning": "发射结静态压降，硅管约 0.7 V",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_B",
+          "meaning": "基极偏置电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "β",
+          "meaning": "电流放大系数",
+          "unit": "—"
+        },
+        {
+          "symbol": "R_C",
+          "meaning": "集电极电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "固定偏置共射电路；晶体管处于放大区；忽略基极电流对偏置的其他影响。",
+      "pitfalls": "不能套用到分压式偏置等拓扑；β 离散且随温度/电流变化；若 U_CEQ 过小会进入饱和区。",
+      "card_ids": [
+        "KC-02-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "VCC",
+            "label": "电源电压 V_CC",
+            "symbol": "V_CC",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "UBEQ",
+            "label": "发射结压降 U_BEQ",
+            "symbol": "U_BEQ",
+            "unit": "V",
+            "default": 0.7
+          },
+          {
+            "key": "RB",
+            "label": "基极电阻 R_B",
+            "symbol": "R_B",
+            "unit": "kΩ",
+            "default": 300
+          },
+          {
+            "key": "beta",
+            "label": "电流放大系数 β",
+            "symbol": "β",
+            "unit": "—",
+            "default": 50
+          },
+          {
+            "key": "RC",
+            "label": "集电极电阻 R_C",
+            "symbol": "R_C",
+            "unit": "kΩ",
+            "default": 3
+          }
+        ],
+        "expression": "VCC - beta * ((VCC - UBEQ) / RB) * RC",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "I_BQ",
+            "expression": "(VCC - UBEQ) / RB",
+            "unit": "mA",
+            "precision": 4
+          },
+          {
+            "label": "I_CQ",
+            "expression": "beta * (VCC - UBEQ) / RB",
+            "unit": "mA",
+            "precision": 4
+          }
+        ],
+        "note": "AI 辅助计算；仅针对固定偏置共射电路的理想估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-05",
+      "chapter": 2,
+      "category": "基本放大电路",
+      "name": "分压式偏置 Q 点（近似）",
+      "formula": "U_BQ ≈ [R_B2/(R_B1+R_B2)] V_CC；I_EQ ≈ (U_BQ−U_BEQ)/R_E；U_CEQ ≈ V_CC−I_CQ(R_C+R_E)",
+      "latex": "U_{BQ}\\approx\\frac{R_{B2}}{R_{B1}+R_{B2}}V_{CC},\\quad I_{EQ}\\approx\\frac{U_{BQ}-U_{BEQ}}{R_E}",
+      "variables": [
+        {
+          "symbol": "R_B1, R_B2",
+          "meaning": "基极分压电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_E",
+          "meaning": "发射极电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_C",
+          "meaning": "集电极电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "U_BEQ",
+          "meaning": "发射结压降",
+          "unit": "V"
+        }
+      ],
+      "conditions": "分压支路电流远大于基极电流，使基极电位基本固定；并取 I_CQ ≈ I_EQ。",
+      "pitfalls": "若分压支路过简或 β 很小，U_BQ 会随基极电流变化；R_E 的直流负反馈稳定 Q 点但会消耗压降。",
+      "card_ids": [
+        "KC-02-07"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "VCC",
+            "label": "电源电压 V_CC",
+            "symbol": "V_CC",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "RB1",
+            "label": "上偏置 R_B1",
+            "symbol": "R_B1",
+            "unit": "kΩ",
+            "default": 30
+          },
+          {
+            "key": "RB2",
+            "label": "下偏置 R_B2",
+            "symbol": "R_B2",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "UBEQ",
+            "label": "发射结压降 U_BEQ",
+            "symbol": "U_BEQ",
+            "unit": "V",
+            "default": 0.7
+          },
+          {
+            "key": "RE",
+            "label": "发射极电阻 R_E",
+            "symbol": "R_E",
+            "unit": "kΩ",
+            "default": 1.5
+          },
+          {
+            "key": "RC",
+            "label": "集电极电阻 R_C",
+            "symbol": "R_C",
+            "unit": "kΩ",
+            "default": 3
+          }
+        ],
+        "expression": "VCC - ((RB2 / (RB1 + RB2)) * VCC - UBEQ) / RE * (RC + RE)",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "U_BQ",
+            "expression": "(RB2 / (RB1 + RB2)) * VCC",
+            "unit": "V",
+            "precision": 3
+          },
+          {
+            "label": "I_EQ",
+            "expression": "((RB2 / (RB1 + RB2)) * VCC - UBEQ) / RE",
+            "unit": "mA",
+            "precision": 4
+          },
+          {
+            "label": "I_CQ≈I_EQ",
+            "expression": "((RB2 / (RB1 + RB2)) * VCC - UBEQ) / RE",
+            "unit": "mA",
+            "precision": 4
+          }
+        ],
+        "note": "AI 辅助计算；仅作分压偏置工程近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-06",
+      "chapter": 2,
+      "category": "基本放大电路",
+      "name": "晶体管 r_be 估算",
+      "formula": "r_be ≈ r_bb′ + (1 + β) U_T / I_EQ",
+      "latex": "r_{be}\\approx r_{bb'}+(1+\\beta)\\frac{U_T}{I_{EQ}}",
+      "variables": [
+        {
+          "symbol": "r_be",
+          "meaning": "BJT 小信号输入电阻",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "r_bb′",
+          "meaning": "基区体电阻，粗略取约 300 Ω",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "I_EQ",
+          "meaning": "静态发射极电流",
+          "unit": "mA"
+        }
+      ],
+      "conditions": "低频小信号；Q 点已知；r_bb′ 常作粗略近似。",
+      "pitfalls": "r_be 随 Q 点和温度变化，不是常数；高频需改用混合 π 模型并计入结电容。",
+      "card_ids": [
+        "KC-02-05"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "rbb",
+            "label": "基区体电阻 r_bb′",
+            "symbol": "r_bb′",
+            "unit": "Ω",
+            "default": 300
+          },
+          {
+            "key": "beta",
+            "label": "电流放大系数 β",
+            "symbol": "β",
+            "unit": "—",
+            "default": 100
+          },
+          {
+            "key": "UT",
+            "label": "热电压 U_T",
+            "symbol": "U_T",
+            "unit": "V",
+            "default": 0.026
+          },
+          {
+            "key": "IEQ",
+            "label": "静态电流 I_EQ",
+            "symbol": "I_EQ",
+            "unit": "mA",
+            "default": 1
+          }
+        ],
+        "expression": "rbb + (1 + beta) * UT / (IEQ / 1000)",
+        "unit": "Ω",
+        "precision": 1,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作低频小信号 Q 点估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-07",
+      "chapter": 2,
+      "category": "基本放大电路",
+      "name": "共射电压增益",
+      "formula": "A_u = − β (R_C ∥ R_L) / r_be",
+      "latex": "A_u=-\\frac{\\beta(R_C\\parallel R_L)}{r_{be}}",
+      "variables": [
+        {
+          "symbol": "A_u",
+          "meaning": "中频小信号电压增益",
+          "unit": "—"
+        },
+        {
+          "symbol": "R_C",
+          "meaning": "集电极电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "负载电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "简化 H 参数模型；中频小信号；忽略 r_ce；输出与输入反相。",
+      "pitfalls": "负号表示反相，求幅值时取绝对值；若负载开路则不能用并联式计算；未计入后级输入电阻会使结果偏大。",
+      "card_ids": [
+        "KC-02-06"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "beta",
+            "label": "电流放大系数 β",
+            "symbol": "β",
+            "unit": "—",
+            "default": 100
+          },
+          {
+            "key": "RC",
+            "label": "集电极电阻 R_C",
+            "symbol": "R_C",
+            "unit": "kΩ",
+            "default": 3
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "kΩ",
+            "default": 3
+          },
+          {
+            "key": "rbe",
+            "label": "输入电阻 r_be",
+            "symbol": "r_be",
+            "unit": "kΩ",
+            "default": 2.9
+          }
+        ],
+        "expression": "-beta * (RC * RL / (RC + RL)) / rbe",
+        "unit": "—",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作简化共射模型估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-08",
+      "chapter": 2,
+      "category": "基本放大电路",
+      "name": "共射输入电阻与输出电阻",
+      "formula": "R_i = R_B ∥ r_be；R_o ≈ R_C",
+      "latex": "R_i=R_B\\parallel r_{be},\\qquad R_o\\approx R_C",
+      "variables": [
+        {
+          "symbol": "R_i",
+          "meaning": "输入电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_o",
+          "meaning": "输出电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "简化 H 参数模型；中频小信号；输出电阻定义令独立源置零并断开负载。",
+      "pitfalls": "R_B 不远大于 r_be 时不能省略并联；高频或不同拓扑需重新建模。",
+      "card_ids": [
+        "KC-02-06"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "RB",
+            "label": "基极偏置电阻 R_B",
+            "symbol": "R_B",
+            "unit": "kΩ",
+            "default": 300
+          },
+          {
+            "key": "rbe",
+            "label": "输入电阻 r_be",
+            "symbol": "r_be",
+            "unit": "kΩ",
+            "default": 2.9
+          },
+          {
+            "key": "RC",
+            "label": "集电极电阻 R_C",
+            "symbol": "R_C",
+            "unit": "kΩ",
+            "default": 3
+          }
+        ],
+        "expression": "RB * rbe / (RB + rbe)",
+        "unit": "kΩ",
+        "precision": 4,
+        "secondary": [
+          {
+            "label": "输出电阻 R_o",
+            "expression": "RC",
+            "unit": "kΩ",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作简化共射模型估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-09",
+      "chapter": 2,
+      "category": "多级放大",
+      "name": "多级总电压增益与分贝",
+      "formula": "A_u = A_u1·A_u2·…；20 lg|A_u| = Σ 20 lg|A_uk|",
+      "latex": "A_u=\\prod_k A_{uk},\\qquad 20\\lg|A_u|=\\sum_k20\\lg|A_{uk}|",
+      "variables": [
+        {
+          "symbol": "A_uk",
+          "meaning": "各级电压增益（已计入后级负载）",
+          "unit": "—"
+        },
+        {
+          "symbol": "A_u",
+          "meaning": "总电压增益",
+          "unit": "—"
+        }
+      ],
+      "conditions": "每级增益已计入后级输入电阻；信号单向近似成立。",
+      "pitfalls": "忽略后级负载效应会偏大；分贝相加与倍数相乘不能混用；直接耦合会把零点漂移逐级放大。",
+      "card_ids": [
+        "KC-02-09"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "A1",
+            "label": "第一级增益 A_u1",
+            "symbol": "A_u1",
+            "unit": "—",
+            "default": 50
+          },
+          {
+            "key": "A2",
+            "label": "第二级增益 A_u2",
+            "symbol": "A_u2",
+            "unit": "—",
+            "default": 10
+          },
+          {
+            "key": "A3",
+            "label": "第三级增益 A_u3",
+            "symbol": "A_u3",
+            "unit": "—",
+            "default": 2
+          }
+        ],
+        "expression": "A1 * A2 * A3",
+        "unit": "—",
+        "precision": 2,
+        "secondary": [
+          {
+            "label": "分贝增益",
+            "expression": "20 * Math.log10(Math.abs(A1 * A2 * A3))",
+            "unit": "dB",
+            "precision": 2
+          }
+        ],
+        "note": "AI 辅助计算；仅作多级增益乘积演示，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-10",
+      "chapter": 3,
+      "category": "场效应管",
+      "name": "FET 跨导定义",
+      "formula": "g_m = Δi_D / Δu_GS | u_DS 恒定",
+      "latex": "g_m=\\left.\\frac{\\Delta i_D}{\\Delta u_{GS}}\\right|_{u_{DS}\\text{ const}}",
+      "variables": [
+        {
+          "symbol": "g_m",
+          "meaning": "跨导，表示栅源电压对漏极电流的控制能力",
+          "unit": "mS（= mA/V）"
+        }
+      ],
+      "conditions": "在 Q 点附近微小变化；保持 u_DS 恒定。",
+      "pitfalls": "跨导随 Q 点变化；不能用大信号增量代替小信号 g_m；BJT 的受控量是电流而非电压。",
+      "card_ids": [
+        "KC-03-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "dID",
+            "label": "漏极电流变化 Δi_D",
+            "symbol": "Δi_D",
+            "unit": "mA",
+            "default": 0.2
+          },
+          {
+            "key": "dUGS",
+            "label": "栅源电压变化 Δu_GS",
+            "symbol": "Δu_GS",
+            "unit": "V",
+            "default": 0.1
+          }
+        ],
+        "expression": "dID / dUGS",
+        "unit": "mS",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作小信号定义演示，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-11",
+      "chapter": 3,
+      "category": "场效应管",
+      "name": "JFET 跨导（平方律 Q 点）",
+      "formula": "g_m = (2 I_DSS / |U_P|) √(I_DQ / I_DSS) = 2√(I_DSS I_DQ)/|U_P|",
+      "latex": "g_m=\\frac{2I_{DSS}}{|U_P|}\\sqrt{\\frac{I_{DQ}}{I_{DSS}}}=\\frac{2\\sqrt{I_{DSS}I_{DQ}}}{|U_P|}",
+      "variables": [
+        {
+          "symbol": "I_DSS",
+          "meaning": "u_GS=0 时的饱和漏极电流",
+          "unit": "mA"
+        },
+        {
+          "symbol": "I_DQ",
+          "meaning": "静态漏极电流",
+          "unit": "mA"
+        },
+        {
+          "symbol": "U_P",
+          "meaning": "夹断电压的绝对值",
+          "unit": "V"
+        }
+      ],
+      "conditions": "JFET / 耗尽型器件平方律模型；恒流区；0 ≤ I_DQ ≤ I_DSS。",
+      "pitfalls": "增强型 MOSFET 不适用；实际器件存在偏差；P 沟道符号需按极性处理。",
+      "card_ids": [
+        "KC-03-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "IDSS",
+            "label": "饱和漏极电流 I_DSS",
+            "symbol": "I_DSS",
+            "unit": "mA",
+            "default": 8
+          },
+          {
+            "key": "IDQ",
+            "label": "静态漏极电流 I_DQ",
+            "symbol": "I_DQ",
+            "unit": "mA",
+            "default": 2
+          },
+          {
+            "key": "UP",
+            "label": "夹断电压绝对值 |U_P|",
+            "symbol": "|U_P|",
+            "unit": "V",
+            "default": 4
+          }
+        ],
+        "expression": "2 * Math.sqrt(IDSS * IDQ) / UP",
+        "unit": "mS",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对 JFET 平方律模型有效，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-12",
+      "chapter": 3,
+      "category": "场效应管",
+      "name": "共源电压增益",
+      "formula": "A_u ≈ − g_m (R_D ∥ R_L)",
+      "latex": "A_u\\approx-g_m(R_D\\parallel R_L)",
+      "variables": [
+        {
+          "symbol": "g_m",
+          "meaning": "跨导",
+          "unit": "mS"
+        },
+        {
+          "symbol": "R_D",
+          "meaning": "漏极电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "负载电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "低频小信号；忽略 r_ds 与极间电容；共源拓扑。",
+      "pitfalls": "g_m 用 mS、电阻用 kΩ 时乘积为无量纲（1 mS·1 kΩ = 1）；负号表示反相；接入负载需并联。",
+      "card_ids": [
+        "KC-03-05"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "gm",
+            "label": "跨导 g_m",
+            "symbol": "g_m",
+            "unit": "mS",
+            "default": 2
+          },
+          {
+            "key": "RD",
+            "label": "漏极电阻 R_D",
+            "symbol": "R_D",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "kΩ",
+            "default": 10
+          }
+        ],
+        "expression": "-gm * (RD * RL / (RD + RL))",
+        "unit": "—",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作简化共源模型估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-13",
+      "chapter": 3,
+      "category": "场效应管",
+      "name": "共源输入电阻与输出电阻",
+      "formula": "R_i ≈ R_G；R_o ≈ R_D",
+      "latex": "R_i\\approx R_G,\\qquad R_o\\approx R_D",
+      "variables": [
+        {
+          "symbol": "R_G",
+          "meaning": "栅极偏置电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_D",
+          "meaning": "漏极电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "图中共源偏置电路；忽略 r_ds 与极间电容。",
+      "pitfalls": "有限 r_ds 会修正输出电阻；栅极不能真正悬空，需要直流通路。",
+      "card_ids": [
+        "KC-03-05"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "RG",
+            "label": "栅极电阻 R_G",
+            "symbol": "R_G",
+            "unit": "kΩ",
+            "default": 1000
+          },
+          {
+            "key": "RD",
+            "label": "漏极电阻 R_D",
+            "symbol": "R_D",
+            "unit": "kΩ",
+            "default": 10
+          }
+        ],
+        "expression": "RG",
+        "unit": "kΩ",
+        "precision": 1,
+        "secondary": [
+          {
+            "label": "输出电阻 R_o≈R_D",
+            "expression": "RD",
+            "unit": "kΩ",
+            "precision": 1
+          }
+        ],
+        "note": "AI 辅助计算；仅作简化共源模型估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-14",
+      "chapter": 4,
+      "category": "运算放大器",
+      "name": "压摆率限制（正弦大信号）",
+      "formula": "S_R = |du_o/dt|_max；正弦输出要求 2π f U_om ≤ S_R",
+      "latex": "S_R=\\left|\\frac{du_o}{dt}\\right|_{max},\\qquad 2\\pi f U_{om}\\le S_R",
+      "variables": [
+        {
+          "symbol": "S_R",
+          "meaning": "压摆率",
+          "unit": "V/μs"
+        },
+        {
+          "symbol": "U_om",
+          "meaning": "正弦输出幅值",
+          "unit": "V"
+        },
+        {
+          "symbol": "f",
+          "meaning": "输出频率",
+          "unit": "MHz（计算）"
+        }
+      ],
+      "conditions": "大信号输出为正弦；输出电压不越限；频率过高会产生压摆率失真。",
+      "pitfalls": "压摆率限制大信号瞬变，不等于小信号带宽/GBP；不要只看增益带宽积而忽略 SR。",
+      "card_ids": [
+        "KC-04-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "SR",
+            "label": "压摆率 S_R",
+            "symbol": "S_R",
+            "unit": "V/μs",
+            "default": 0.5
+          },
+          {
+            "key": "Uom",
+            "label": "输出幅值 U_om",
+            "symbol": "U_om",
+            "unit": "V",
+            "default": 5
+          }
+        ],
+        "expression": "SR / (2 * Math.PI * Uom)",
+        "unit": "MHz",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作正弦大信号 SR 条件演示，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-15",
+      "chapter": 5,
+      "category": "频率特性",
+      "name": "增益带宽积",
+      "formula": "GBP = A_ums · f_BW ≈ A_ums · f_H（f_H ≫ f_L 时）",
+      "latex": "GBP=A_{ums}f_{BW}\\approx A_{ums}f_H",
+      "variables": [
+        {
+          "symbol": "A_ums",
+          "meaning": "中频源电压增益",
+          "unit": "—"
+        },
+        {
+          "symbol": "f_H",
+          "meaning": "上限截止频率",
+          "unit": "kHz"
+        },
+        {
+          "symbol": "f_BW",
+          "meaning": "通频带",
+          "unit": "kHz"
+        }
+      ],
+      "conditions": "单管放大器的单极点近似；f_H ≫ f_L；给定器件与电路条件。",
+      "pitfalls": "增益与带宽相互制约；不能用 GBP 代替压摆率；多级或不同组态需重新核对。",
+      "card_ids": [
+        "KC-05-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Aums",
+            "label": "中频电压增益 A_ums",
+            "symbol": "A_ums",
+            "unit": "—",
+            "default": 100
+          },
+          {
+            "key": "fH",
+            "label": "上限截止频率 f_H",
+            "symbol": "f_H",
+            "unit": "kHz",
+            "default": 10
+          }
+        ],
+        "expression": "Aums * fH",
+        "unit": "kHz",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "通频带近似 f_BW",
+            "expression": "fH",
+            "unit": "kHz",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作单极点 GBP 近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-16",
+      "chapter": 5,
+      "category": "频率特性",
+      "name": "多级下限截止频率合成",
+      "formula": "f_L ≈ 1.1 √(f_L1² + f_L2² + … + f_Ln²)",
+      "latex": "f_L\\approx1.1\\sqrt{\\sum_i f_{Li}^2}",
+      "variables": [
+        {
+          "symbol": "f_Li",
+          "meaning": "各低频惯性环节独立的下限截止频率",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f_L",
+          "meaning": "合成下限截止频率",
+          "unit": "Hz"
+        }
+      ],
+      "conditions": "多级放大器各低频惯性环节近似独立；原书工程近似条件。",
+      "pitfalls": "不能把各下限截止频率直接取最小或简单相加；时间常数接近时需完整传递函数。",
+      "card_ids": [
+        "KC-05-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "fL1",
+            "label": "第一环节 f_L1",
+            "symbol": "f_L1",
+            "unit": "Hz",
+            "default": 10
+          },
+          {
+            "key": "fL2",
+            "label": "第二环节 f_L2",
+            "symbol": "f_L2",
+            "unit": "Hz",
+            "default": 20
+          },
+          {
+            "key": "fL3",
+            "label": "第三环节 f_L3",
+            "symbol": "f_L3",
+            "unit": "Hz",
+            "default": 30
+          }
+        ],
+        "expression": "1.1 * Math.sqrt(fL1 * fL1 + fL2 * fL2 + fL3 * fL3)",
+        "unit": "Hz",
+        "precision": 2,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作多级 f_L 工程近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-17",
+      "chapter": 5,
+      "category": "频率特性",
+      "name": "多级上限截止频率合成",
+      "formula": "f_H ≈ 0.9 (Σ f_Hi^(−2))^(−1/2)",
+      "latex": "f_H\\approx0.9\\left(\\sum_i f_{Hi}^{-2}\\right)^{-1/2}",
+      "variables": [
+        {
+          "symbol": "f_Hi",
+          "meaning": "各高频惯性环节独立的上限截止频率",
+          "unit": "kHz"
+        },
+        {
+          "symbol": "f_H",
+          "meaning": "合成上限截止频率",
+          "unit": "kHz"
+        }
+      ],
+      "conditions": "多级放大器各高频惯性环节近似独立；原书工程近似条件。",
+      "pitfalls": "不能把各上限直接取最小值；级数增加使总上限降低、频带变窄；需结合 GBP 与器件 f_T。",
+      "card_ids": [
+        "KC-05-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "fH1",
+            "label": "第一环节 f_H1",
+            "symbol": "f_H1",
+            "unit": "kHz",
+            "default": 200
+          },
+          {
+            "key": "fH2",
+            "label": "第二环节 f_H2",
+            "symbol": "f_H2",
+            "unit": "kHz",
+            "default": 150
+          },
+          {
+            "key": "fH3",
+            "label": "第三环节 f_H3",
+            "symbol": "f_H3",
+            "unit": "kHz",
+            "default": 100
+          }
+        ],
+        "expression": "0.9 / Math.sqrt(1 / (fH1 * fH1) + 1 / (fH2 * fH2) + 1 / (fH3 * fH3))",
+        "unit": "kHz",
+        "precision": 2,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作多级 f_H 工程近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-18",
+      "chapter": 6,
+      "category": "反馈",
+      "name": "负反馈闭环增益与反馈深度",
+      "formula": "A_f = A / (1 + AF)；反馈深度 = 1 + AF",
+      "latex": "A_f=\\frac{A}{1+AF}",
+      "variables": [
+        {
+          "symbol": "A",
+          "meaning": "基本放大电路的开环增益（取正幅值）",
+          "unit": "—"
+        },
+        {
+          "symbol": "F",
+          "meaning": "反馈系数（取正幅值）",
+          "unit": "—"
+        },
+        {
+          "symbol": "A_f",
+          "meaning": "闭环增益",
+          "unit": "—"
+        }
+      ],
+      "conditions": "中频、小信号；负反馈；A、F 同相，按正幅值代入。",
+      "pitfalls": "深度负反馈时 A_f≈1/F，但反馈越深越要检查稳定性；若 A、F 反号需核对相位条件。",
+      "card_ids": [
+        "KC-06-02"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "A",
+            "label": "开环增益 A",
+            "symbol": "A",
+            "unit": "—",
+            "default": 1000
+          },
+          {
+            "key": "F",
+            "label": "反馈系数 F",
+            "symbol": "F",
+            "unit": "—",
+            "default": 0.01
+          }
+        ],
+        "expression": "A / (1 + A * F)",
+        "unit": "—",
+        "precision": 4,
+        "secondary": [
+          {
+            "label": "反馈深度 1+AF",
+            "expression": "1 + A * F",
+            "unit": "—",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；按负反馈中频公式，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-19",
+      "chapter": 6,
+      "category": "反馈",
+      "name": "深度负反馈闭环近似",
+      "formula": "A_f ≈ 1 / F（当 1 + AF ≫ 1）",
+      "latex": "A_f\\approx\\frac{1}{F}",
+      "variables": [
+        {
+          "symbol": "F",
+          "meaning": "反馈系数",
+          "unit": "—"
+        },
+        {
+          "symbol": "A_f",
+          "meaning": "闭环增益近似值",
+          "unit": "—"
+        }
+      ],
+      "conditions": "深度负反馈（1+AF≫1）、中频小信号、反馈网络线性、A、F 同相。",
+      "pitfalls": "不是所有负反馈都能直接 1/F；需按精度判断误差，并核对闭环稳定与输出摆幅。",
+      "card_ids": [
+        "KC-06-02",
+        "KC-06-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "F",
+            "label": "反馈系数 F",
+            "symbol": "F",
+            "unit": "—",
+            "default": 0.01
+          }
+        ],
+        "expression": "1 / F",
+        "unit": "—",
+        "precision": 2,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作深度负反馈近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-20",
+      "chapter": 6,
+      "category": "反馈",
+      "name": "负反馈展宽频带（单极点）",
+      "formula": "f_Hf = (1 + A_m F) f_H；f_Lf = f_L / (1 + A_m F)",
+      "latex": "f_{Hf}=(1+A_mF)f_H,\\qquad f_{Lf}=\\frac{f_L}{1+A_mF}",
+      "variables": [
+        {
+          "symbol": "A_m",
+          "meaning": "中频开环增益",
+          "unit": "—"
+        },
+        {
+          "symbol": "F",
+          "meaning": "反馈系数",
+          "unit": "—"
+        },
+        {
+          "symbol": "f_H",
+          "meaning": "开环上限频率",
+          "unit": "kHz"
+        },
+        {
+          "symbol": "f_L",
+          "meaning": "开环下限频率",
+          "unit": "Hz"
+        }
+      ],
+      "conditions": "单极点负反馈放大器；中频增益按 A_m 计算；深度反馈与稳定性条件满足。",
+      "pitfalls": "多极点或存在相位裕度问题时需重新分析稳定性；带宽展宽以增益下降为代价。",
+      "card_ids": [
+        "KC-06-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Am",
+            "label": "中频开环增益 A_m",
+            "symbol": "A_m",
+            "unit": "—",
+            "default": 100
+          },
+          {
+            "key": "F",
+            "label": "反馈系数 F",
+            "symbol": "F",
+            "unit": "—",
+            "default": 0.01
+          },
+          {
+            "key": "fH",
+            "label": "开环上限 f_H",
+            "symbol": "f_H",
+            "unit": "kHz",
+            "default": 10
+          },
+          {
+            "key": "fL",
+            "label": "开环下限 f_L",
+            "symbol": "f_L",
+            "unit": "Hz",
+            "default": 100
+          }
+        ],
+        "expression": "(1 + Am * F) * fH",
+        "unit": "kHz",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "下限 f_Lf",
+            "expression": "fL / (1 + Am * F)",
+            "unit": "Hz",
+            "precision": 2
+          },
+          {
+            "label": "通频带 f_BWf≈",
+            "expression": "(1 + Am * F) * fH - (fL / (1 + Am * F)) / 1000",
+            "unit": "kHz",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作单极点负反馈近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-21",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "反相比例运算",
+      "formula": "u_o = − (R_f / R_1) u_i",
+      "latex": "u_o=-\\frac{R_f}{R_1}u_i",
+      "variables": [
+        {
+          "symbol": "R_f",
+          "meaning": "反馈电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "输入电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "u_i",
+          "meaning": "输入电压",
+          "unit": "V"
+        }
+      ],
+      "conditions": "理想运放；深度负反馈；线性工作区；输出未饱和。",
+      "pitfalls": "反相端虚地并非真正接地；输入电阻近似 R_1；输出不能超过电源轨允许范围。",
+      "card_ids": [
+        "KC-07-01"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Rf",
+            "label": "反馈电阻 R_f",
+            "symbol": "R_f",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "R1",
+            "label": "输入电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 2
+          },
+          {
+            "key": "ui",
+            "label": "输入电压 u_i",
+            "symbol": "u_i",
+            "unit": "V",
+            "default": 1
+          }
+        ],
+        "expression": "-Rf / R1 * ui",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对理想运放线性反相比例电路成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-22",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "同相比例运算",
+      "formula": "u_o = (1 + R_f / R_1) u_i",
+      "latex": "u_o=\\left(1+\\frac{R_f}{R_1}\\right)u_i",
+      "variables": [
+        {
+          "symbol": "R_f",
+          "meaning": "反馈电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_1",
+          "meaning": "接地电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "理想运放；电压串联深度负反馈；输出未饱和。",
+      "pitfalls": "不能用“虚地”代替“虚短”；同相端不接地，共模输入等于 u_i。",
+      "card_ids": [
+        "KC-07-01",
+        "KC-06-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Rf",
+            "label": "反馈电阻 R_f",
+            "symbol": "R_f",
+            "unit": "kΩ",
+            "default": 9
+          },
+          {
+            "key": "R1",
+            "label": "接地电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 1
+          },
+          {
+            "key": "ui",
+            "label": "输入电压 u_i",
+            "symbol": "u_i",
+            "unit": "V",
+            "default": 1
+          }
+        ],
+        "expression": "(1 + Rf / R1) * ui",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对理想运放线性同相比例电路成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-23",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "反相输入加法运算",
+      "formula": "u_o = − R_f (u_i1/R_1 + u_i2/R_2)",
+      "latex": "u_o=-R_f\\left(\\frac{u_{i1}}{R_1}+\\frac{u_{i2}}{R_2}\\right)",
+      "variables": [
+        {
+          "symbol": "R_f",
+          "meaning": "反馈电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "R_1,R_2",
+          "meaning": "两路输入电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "理想运放；深度负反馈；线性工作区。",
+      "pitfalls": "输出反相；同相端平衡电阻约为各输入电阻与反馈电阻的并联；电阻匹配影响精度。",
+      "card_ids": [
+        "KC-07-01"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Rf",
+            "label": "反馈电阻 R_f",
+            "symbol": "R_f",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "R1",
+            "label": "输入电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "R2",
+            "label": "输入电阻 R_2",
+            "symbol": "R_2",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "ui1",
+            "label": "输入电压 u_i1",
+            "symbol": "u_i1",
+            "unit": "V",
+            "default": 0.5
+          },
+          {
+            "key": "ui2",
+            "label": "输入电压 u_i2",
+            "symbol": "u_i2",
+            "unit": "V",
+            "default": 0.3
+          }
+        ],
+        "expression": "-Rf * (ui1 / R1 + ui2 / R2)",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对理想运放反相求和电路成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-24",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "减法（差分）运算（电阻匹配）",
+      "formula": "u_o = (R_2 / R_1)(u_i2 − u_i1)（R_1=R_3，R_2=R_4 时）",
+      "latex": "u_o=\\frac{R_2}{R_1}(u_{i2}-u_{i1})",
+      "variables": [
+        {
+          "symbol": "R_1,R_2",
+          "meaning": "两组匹配电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "u_i1,u_i2",
+          "meaning": "反相/同相输入电压",
+          "unit": "V"
+        }
+      ],
+      "conditions": "理想运放；深度负反馈；电阻严格匹配；线性区。",
+      "pitfalls": "电阻失配会把共模转为差模误差；不能用简化式代替一般式做失配分析。",
+      "card_ids": [
+        "KC-07-02"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "R2",
+            "label": "电阻 R_2",
+            "symbol": "R_2",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "R1",
+            "label": "电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 5
+          },
+          {
+            "key": "ui1",
+            "label": "反相输入 u_i1",
+            "symbol": "u_i1",
+            "unit": "V",
+            "default": 1
+          },
+          {
+            "key": "ui2",
+            "label": "同相输入 u_i2",
+            "symbol": "u_i2",
+            "unit": "V",
+            "default": 1.2
+          }
+        ],
+        "expression": "R2 / R1 * (ui2 - ui1)",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对匹配电阻的差分运算电路成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-25",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "反相积分运算（恒定输入）",
+      "formula": "u_o(t) = −(1/RC)∫u_i dt + u_o(t0)",
+      "latex": "u_o(t)=-\\frac{1}{RC}\\int u_i\\,dt+u_o(t_0)",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "输入电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "C",
+          "meaning": "反馈电容",
+          "unit": "μF"
+        },
+        {
+          "symbol": "u_o(t0)",
+          "meaning": "初始输出电压",
+          "unit": "V"
+        }
+      ],
+      "conditions": "理想运放；反相积分；给定初始输出；输入在该区间为常数时可化为线性变化。",
+      "pitfalls": "积分器需要直流通路泄放失调，否则输出会累积到饱和；实际应并大电阻或复位开关。",
+      "card_ids": [
+        "KC-07-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "R",
+            "label": "输入电阻 R",
+            "symbol": "R",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "C",
+            "label": "反馈电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 1
+          },
+          {
+            "key": "ui",
+            "label": "恒定输入 u_i",
+            "symbol": "u_i",
+            "unit": "V",
+            "default": 1
+          },
+          {
+            "key": "dt",
+            "label": "积分时间 Δt",
+            "symbol": "Δt",
+            "unit": "ms",
+            "default": 10
+          },
+          {
+            "key": "uo0",
+            "label": "初始输出 u_o(t0)",
+            "symbol": "u_o(t_0)",
+            "unit": "V",
+            "default": 0
+          }
+        ],
+        "expression": "uo0 - ui * dt / (R * C)",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅对恒定输入、理想 RC 积分器的该区间成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-26",
+      "chapter": 7,
+      "category": "运算电路",
+      "name": "反相微分运算",
+      "formula": "u_o = − RC du_i/dt",
+      "latex": "u_o=-RC\\frac{du_i}{dt}",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "反馈电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "C",
+          "meaning": "输入电容",
+          "unit": "μF"
+        }
+      ],
+      "conditions": "理想运放；反相微分；输入变化率近似给定常数；输出未饱和。",
+      "pitfalls": "微分器对高频噪声敏感，实际需串小电阻并并在反馈电阻上并小电容；阶跃输入有电容初始条件。",
+      "card_ids": [
+        "KC-07-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "R",
+            "label": "反馈电阻 R",
+            "symbol": "R",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "C",
+            "label": "输入电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 1
+          },
+          {
+            "key": "slope",
+            "label": "输入变化率 du_i/dt",
+            "symbol": "du_i/dt",
+            "unit": "V/ms",
+            "default": 0.1
+          }
+        ],
+        "expression": "-R * C * slope",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作理想微分器斜率演示，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-27",
+      "chapter": 8,
+      "category": "信号处理",
+      "name": "一阶有源低通滤波器",
+      "formula": "f_c = 1/(2π R_2 C)；A_0 = − R_2 / R_1",
+      "latex": "f_c=\\frac{1}{2\\pi R_2C},\\qquad A_0=-\\frac{R_2}{R_1}",
+      "variables": [
+        {
+          "symbol": "f_c",
+          "meaning": "−3 dB 截止频率",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "A_0",
+          "meaning": "通带（低频）增益",
+          "unit": "—"
+        },
+        {
+          "symbol": "R_1,R_2,C",
+          "meaning": "反相一阶低通元件",
+          "unit": "kΩ / μF"
+        }
+      ],
+      "conditions": "图示反相一阶有源低通；理想运放；f≪运放带宽；忽略负载效应。",
+      "pitfalls": "A_0 带负号表示反相；只有一阶滚降（−20 dB/十倍频），不等于理想矩形滤波；元件值改变会同时影响增益与截止。",
+      "card_ids": [
+        "KC-08-02"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "R2",
+            "label": "反馈电阻 R_2",
+            "symbol": "R_2",
+            "unit": "kΩ",
+            "default": 16
+          },
+          {
+            "key": "C",
+            "label": "反馈电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 0.01
+          },
+          {
+            "key": "R1",
+            "label": "输入电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 16
+          }
+        ],
+        "expression": "159.155 / (R2 * C)",
+        "unit": "Hz",
+        "precision": 2,
+        "secondary": [
+          {
+            "label": "通带增益 A_0",
+            "expression": "-R2 / R1",
+            "unit": "—",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅对图示反相一阶低通模型成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-28",
+      "chapter": 8,
+      "category": "信号处理",
+      "name": "二阶低通品质因数与峰值",
+      "formula": "Q = 1/√2 ≈ 0.707 为最大平坦；Q > 1/√2 出现尖峰；Q 过大趋近自激",
+      "latex": "Q=\\frac{1}{\\sqrt2}\\ \\text{maximally flat},\\qquad Q>\\frac{1}{\\sqrt2}\\ \\text{peaking}",
+      "variables": [
+        {
+          "symbol": "Q",
+          "meaning": "二阶低通的品质因数",
+          "unit": "—"
+        }
+      ],
+      "conditions": "二阶低通幅频响应；Q 值与具体有源滤波器拓扑及元件取值有关。",
+      "pitfalls": "Q 越高，截止附近越尖、过渡越陡但稳定性越差；不等于通带增益。",
+      "card_ids": [
+        "KC-08-03"
+      ],
+      "calculator": null
+    },
+    {
+      "id": "F-29",
+      "chapter": 9,
+      "category": "信号产生",
+      "name": "RC 文氏电桥振荡频率与起振条件",
+      "formula": "f_0 = 1/(2πRC)；F = 1/3，起振需 A ≥ 3",
+      "latex": "f_0=\\frac{1}{2\\pi RC},\\qquad A\\ge3",
+      "variables": [
+        {
+          "symbol": "R",
+          "meaning": "串并联网络中的相同电阻",
+          "unit": "kΩ"
+        },
+        {
+          "symbol": "C",
+          "meaning": "串并联网络中的相同电容",
+          "unit": "μF"
+        },
+        {
+          "symbol": "A",
+          "meaning": "同相放大环节电压增益",
+          "unit": "—"
+        }
+      ],
+      "conditions": "相同 R、C 的 RC 串并联网络；理想同相放大；需稳幅网络使等幅振荡。",
+      "pitfalls": "起振时 A>3，等幅时趋于 3；不能仅靠运放深度饱和稳幅，否则波形失真；A<3 会停振或幅度衰减。",
+      "card_ids": [
+        "KC-09-02"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "R",
+            "label": "电阻 R",
+            "symbol": "R",
+            "unit": "kΩ",
+            "default": 10
+          },
+          {
+            "key": "C",
+            "label": "电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 0.01
+          }
+        ],
+        "expression": "159.155 / (R * C)",
+        "unit": "Hz",
+        "precision": 2,
+        "secondary": [
+          {
+            "label": "最小起振增益 A_min",
+            "expression": "3",
+            "unit": "—",
+            "precision": 2
+          }
+        ],
+        "note": "AI 辅助计算；仅对等值 R、C 文氏电桥模型成立，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-30",
+      "chapter": 9,
+      "category": "信号产生",
+      "name": "LC 并联谐振频率（高 Q 近似）",
+      "formula": "f_0 ≈ 1/(2π√(LC))",
+      "latex": "f_0\\approx\\frac{1}{2\\pi\\sqrt{LC}}",
+      "variables": [
+        {
+          "symbol": "L",
+          "meaning": "回路电感",
+          "unit": "mH"
+        },
+        {
+          "symbol": "C",
+          "meaning": "回路电容",
+          "unit": "μF"
+        }
+      ],
+      "conditions": "高 Q 的 LC 并联回路；忽略损耗、负载和分布参数。",
+      "pitfalls": "Q 不高或有负载时精度下降；不能把近似值当作任意条件下的精确值；三点式还需核对相位。",
+      "card_ids": [
+        "KC-09-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "L",
+            "label": "电感 L",
+            "symbol": "L",
+            "unit": "mH",
+            "default": 10
+          },
+          {
+            "key": "C",
+            "label": "电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 0.1
+          }
+        ],
+        "expression": "1 / (2 * Math.PI * Math.sqrt(L * C * 1e-9))",
+        "unit": "Hz",
+        "precision": 2,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作高 Q 并联谐振近似，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-31",
+      "chapter": 9,
+      "category": "信号产生",
+      "name": "锁相环频率合成",
+      "formula": "f_out = N · f_ref（反馈分频比为 N，环路锁定）",
+      "latex": "f_{out}=N\\,f_{ref}",
+      "variables": [
+        {
+          "symbol": "f_ref",
+          "meaning": "参考/输入频率",
+          "unit": "kHz"
+        },
+        {
+          "symbol": "N",
+          "meaning": "反馈分频比",
+          "unit": "—"
+        }
+      ],
+      "conditions": "锁相环已锁定；反馈回路整数分频比为 N；在捕捉/锁定范围内。",
+      "pitfalls": "未锁定时不成立；存在捕捉带与失锁问题；环路滤波器影响稳定性和锁定时间。",
+      "card_ids": [
+        "KC-09-05"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "fref",
+            "label": "参考频率 f_ref",
+            "symbol": "f_ref",
+            "unit": "kHz",
+            "default": 10
+          },
+          {
+            "key": "N",
+            "label": "反馈分频比 N",
+            "symbol": "N",
+            "unit": "—",
+            "default": 10
+          }
+        ],
+        "expression": "fref * N",
+        "unit": "kHz",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅适用于已锁定的整数分频环路，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-32",
+      "chapter": 10,
+      "category": "功率放大",
+      "name": "乙类互补推挽最大理想输出功率",
+      "formula": "P_om ≈ V_CC² / (2R_L)；η_max ≈ π/4 ≈ 78.5%",
+      "latex": "P_{om}\\approx\\frac{V_{CC}^2}{2R_L},\\qquad \\eta_{max}\\approx\\frac{\\pi}{4}\\approx78.5\\%",
+      "variables": [
+        {
+          "symbol": "P_om",
+          "meaning": "最大理想不失真输出功率",
+          "unit": "W"
+        },
+        {
+          "symbol": "V_CC",
+          "meaning": "单侧电源电压（双电源）",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "负载电阻",
+          "unit": "Ω"
+        }
+      ],
+      "conditions": "双电源乙类互补推挽；忽略饱和压降、交越失真和电源跌落。",
+      "pitfalls": "实际效率低于 78.5%；单电源需用 V_CC/2 换算式；最大管耗不出现在最大输出功率时。",
+      "card_ids": [
+        "KC-10-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "VCC",
+            "label": "电源电压 V_CC",
+            "symbol": "V_CC",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "Ω",
+            "default": 8
+          }
+        ],
+        "expression": "VCC * VCC / (2 * RL)",
+        "unit": "W",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "极限效率 η_max",
+            "expression": "Math.PI / 4 * 100",
+            "unit": "%",
+            "precision": 2
+          }
+        ],
+        "note": "AI 辅助计算；仅作理想乙类推挽估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-33",
+      "chapter": 10,
+      "category": "功率放大",
+      "name": "乙类互补推挽一般输出功率与效率",
+      "formula": "P_o = U_om²/(2R_L)；P_V = 2V_CC U_om/(πR_L)；η = πU_om/(4V_CC)",
+      "latex": "P_o=\\frac{U_{om}^2}{2R_L},\\quad P_V=\\frac{2V_{CC}U_{om}}{\\pi R_L},\\quad \\eta=\\frac{\\pi U_{om}}{4V_{CC}}",
+      "variables": [
+        {
+          "symbol": "U_om",
+          "meaning": "输出正弦电压幅值",
+          "unit": "V"
+        },
+        {
+          "symbol": "P_V",
+          "meaning": "两路电源提供的平均功率",
+          "unit": "W"
+        }
+      ],
+      "conditions": "双电源乙类推挽；正弦输出；忽略管压降；U_om ≤ V_CC。",
+      "pitfalls": "忽略饱和压降和交越失真会高估输出与效率；U_om 取幅值而非有效值。",
+      "card_ids": [
+        "KC-10-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "VCC",
+            "label": "电源电压 V_CC",
+            "symbol": "V_CC",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "Uom",
+            "label": "输出幅值 U_om",
+            "symbol": "U_om",
+            "unit": "V",
+            "default": 9
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "Ω",
+            "default": 8
+          }
+        ],
+        "expression": "Uom * Uom / (2 * RL)",
+        "unit": "W",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "电源功率 P_V",
+            "expression": "2 * VCC * Uom / (Math.PI * RL)",
+            "unit": "W",
+            "precision": 3
+          },
+          {
+            "label": "效率 η",
+            "expression": "Math.PI * Uom / (4 * VCC) * 100",
+            "unit": "%",
+            "precision": 2
+          },
+          {
+            "label": "总管耗 P_T=P_V−P_o",
+            "expression": "2 * VCC * Uom / (Math.PI * RL) - Uom * Uom / (2 * RL)",
+            "unit": "W",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作理想乙类推挽估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-34",
+      "chapter": 10,
+      "category": "功率放大",
+      "name": "乙类推挽最大管耗",
+      "formula": "U_om=2V_CC/π 时总管耗最大；每管最大管耗约 0.2P_om（≈V_CC²/(π²R_L)）",
+      "latex": "P_{T1,max}\\approx\\frac{V_{CC}^2}{\\pi^2R_L}\\approx0.2P_{om}",
+      "variables": [
+        {
+          "symbol": "P_T1,max",
+          "meaning": "每只功率管最大管耗",
+          "unit": "W"
+        },
+        {
+          "symbol": "P_om",
+          "meaning": "最大理想输出功率",
+          "unit": "W"
+        }
+      ],
+      "conditions": "双电源乙类；理想极限；忽略饱和压降；按两管对称分担。",
+      "pitfalls": "最大管耗不是最大输出时；功率管还必须同时满足耐压、最大电流与散热要求。",
+      "card_ids": [
+        "KC-10-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "VCC",
+            "label": "电源电压 V_CC",
+            "symbol": "V_CC",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "Ω",
+            "default": 8
+          }
+        ],
+        "expression": "VCC * VCC / (Math.PI * Math.PI * RL)",
+        "unit": "W",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "两管总最大管耗",
+            "expression": "2 * VCC * VCC / (Math.PI * Math.PI * RL)",
+            "unit": "W",
+            "precision": 3
+          },
+          {
+            "label": "最大管耗时的 U_om",
+            "expression": "2 * VCC / Math.PI",
+            "unit": "V",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作理想乙类推挽管耗估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-35",
+      "chapter": 11,
+      "category": "直流电源",
+      "name": "单相桥式整流输出与二极管定额",
+      "formula": "U_O(AV) ≈ 0.9 U_2；I_D(AV)=I_O/2；U_RM=√2 U_2；γ≈0.483",
+      "latex": "U_{O(AV)}=\\frac{2\\sqrt2}{\\pi}U_2\\approx0.9U_2,\\quad U_{RM}=\\sqrt2U_2",
+      "variables": [
+        {
+          "symbol": "U_2",
+          "meaning": "变压器二次侧电压有效值",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "纯电阻负载",
+          "unit": "Ω"
+        }
+      ],
+      "conditions": "单相桥式整流；纯电阻负载；理想二极管；无滤波电容。",
+      "pitfalls": "加入电容滤波后输出电压升高（常按 1.2 U_2 估算），二极管导通角变窄、出现冲击电流，但反压仍约 √2 U_2。",
+      "card_ids": [
+        "KC-11-02"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "U2",
+            "label": "二次侧有效值 U_2",
+            "symbol": "U_2",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "Ω",
+            "default": 100
+          }
+        ],
+        "expression": "2 * Math.sqrt(2) / Math.PI * U2",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "负载电流 I_O",
+            "expression": "2 * Math.sqrt(2) / Math.PI * U2 / RL",
+            "unit": "A",
+            "precision": 4
+          },
+          {
+            "label": "每管平均电流 I_D",
+            "expression": "Math.sqrt(2) / Math.PI * U2 / RL",
+            "unit": "A",
+            "precision": 4
+          },
+          {
+            "label": "最高反向电压 U_RM",
+            "expression": "Math.sqrt(2) * U2",
+            "unit": "V",
+            "precision": 3
+          },
+          {
+            "label": "纹波因数 γ（理想）",
+            "expression": "0.483",
+            "unit": "—",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅作无滤波电阻负载桥式整流估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-36",
+      "chapter": 11,
+      "category": "直流电源",
+      "name": "电容滤波工程估算",
+      "formula": "U_O(AV)≈(1.1~1.4)U_2（常取 1.2 U_2）；τ=C R_L ≥ (3~5)T/2；I_D≈0.6 U_2/R_L",
+      "latex": "U_{O(AV)}\\approx1.2U_2,\\qquad \\tau=CR_L\\ge(3\\sim5)\\frac{T}{2}",
+      "variables": [
+        {
+          "symbol": "U_2",
+          "meaning": "二次侧电压有效值",
+          "unit": "V"
+        },
+        {
+          "symbol": "C",
+          "meaning": "滤波电容",
+          "unit": "μF"
+        },
+        {
+          "symbol": "R_L",
+          "meaning": "负载电阻",
+          "unit": "Ω"
+        },
+        {
+          "symbol": "f",
+          "meaning": "电源频率",
+          "unit": "Hz"
+        }
+      ],
+      "conditions": "桥式整流加电容滤波；工程估算；输出电压随负载增大而下降。",
+      "pitfalls": "空载输出接近 √2 U_2；电容过大会产生合闸冲击电流；不能用于大电流或高精度稳压场合。",
+      "card_ids": [
+        "KC-11-03"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "U2",
+            "label": "二次侧有效值 U_2",
+            "symbol": "U_2",
+            "unit": "V",
+            "default": 12
+          },
+          {
+            "key": "RL",
+            "label": "负载电阻 R_L",
+            "symbol": "R_L",
+            "unit": "Ω",
+            "default": 100
+          },
+          {
+            "key": "C",
+            "label": "滤波电容 C",
+            "symbol": "C",
+            "unit": "μF",
+            "default": 1000
+          },
+          {
+            "key": "f",
+            "label": "电源频率 f",
+            "symbol": "f",
+            "unit": "Hz",
+            "default": 50
+          }
+        ],
+        "expression": "1.2 * U2",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "负载电流 I_O≈1.2U_2/R_L",
+            "expression": "1.2 * U2 / RL",
+            "unit": "A",
+            "precision": 3
+          },
+          {
+            "label": "每管平均电流 I_D≈0.6U_2/R_L",
+            "expression": "0.6 * U2 / RL",
+            "unit": "A",
+            "precision": 3
+          },
+          {
+            "label": "放电时间常数 τ=C R_L",
+            "expression": "C * RL / 1000",
+            "unit": "ms",
+            "precision": 2
+          },
+          {
+            "label": "建议τ下限 (3T/2)",
+            "expression": "1500 / f",
+            "unit": "ms",
+            "precision": 1
+          },
+          {
+            "label": "建议τ上限 (5T/2)",
+            "expression": "2500 / f",
+            "unit": "ms",
+            "precision": 1
+          }
+        ],
+        "note": "AI 辅助计算；仅作电容滤波工程估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-37",
+      "chapter": 11,
+      "category": "直流电源",
+      "name": "二倍压整流输出（轻载）",
+      "formula": "U_o ≈ 2 U_m（U_m 为输入交流电压峰值）",
+      "latex": "U_o\\approx2U_m",
+      "variables": [
+        {
+          "symbol": "U_m",
+          "meaning": "输入交流电压峰值",
+          "unit": "V"
+        }
+      ],
+      "conditions": "电容充电到峰值且放电可忽略；负载电流很小；理想二极管。",
+      "pitfalls": "有载时输出电压明显下降、纹波增大；不适用于大电流负载；器件耐压与浪涌需留裕量。",
+      "card_ids": [
+        "KC-11-04"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "Um",
+            "label": "输入峰值 U_m",
+            "symbol": "U_m",
+            "unit": "V",
+            "default": 10
+          }
+        ],
+        "expression": "2 * Um",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [],
+        "note": "AI 辅助计算；仅作轻载二倍压估算，不针对原书习题给出答案。"
+      }
+    },
+    {
+      "id": "F-38",
+      "chapter": 11,
+      "category": "直流电源",
+      "name": "串联反馈线性稳压输出（滑动端居中）",
+      "formula": "U_O ≈ [(R_1 + R_p + R_2)/(R_2 + R_p/2)] U_REF",
+      "latex": "U_O\\approx\\frac{R_1+R_p+R_2}{R_2+R_p/2}U_{REF}",
+      "variables": [
+        {
+          "symbol": "U_REF",
+          "meaning": "基准/误差放大器参考电压",
+          "unit": "V"
+        },
+        {
+          "symbol": "R_1,R_2,R_p",
+          "meaning": "采样与电位器电阻",
+          "unit": "kΩ"
+        }
+      ],
+      "conditions": "深度负反馈；误差放大器线性；调整管处于放大区；滑动端居中；基准稳定。",
+      "pitfalls": "调整管压降通常需留 3–5 V 级余量，功耗大、效率较低；实际输出电压受基准、电阻容差与失调影响。",
+      "card_ids": [
+        "KC-11-05"
+      ],
+      "calculator": {
+        "inputs": [
+          {
+            "key": "UREF",
+            "label": "参考电压 U_REF",
+            "symbol": "U_REF",
+            "unit": "V",
+            "default": 2.5
+          },
+          {
+            "key": "R1",
+            "label": "采样电阻 R_1",
+            "symbol": "R_1",
+            "unit": "kΩ",
+            "default": 1
+          },
+          {
+            "key": "R2",
+            "label": "采样电阻 R_2",
+            "symbol": "R_2",
+            "unit": "kΩ",
+            "default": 1
+          },
+          {
+            "key": "Rp",
+            "label": "电位器 R_p",
+            "symbol": "R_p",
+            "unit": "kΩ",
+            "default": 2
+          }
+        ],
+        "expression": "(R1 + Rp + R2) / (R2 + Rp / 2) * UREF",
+        "unit": "V",
+        "precision": 3,
+        "secondary": [
+          {
+            "label": "滑动端在 R_p 上端（理论下限）",
+            "expression": "(R1 + Rp + R2) / (R2 + Rp) * UREF",
+            "unit": "V",
+            "precision": 3
+          },
+          {
+            "label": "滑动端在 R_p 下端（理论上限）",
+            "expression": "(R1 + Rp + R2) / R2 * UREF",
+            "unit": "V",
+            "precision": 3
+          }
+        ],
+        "note": "AI 辅助计算；仅对滑动端居中的线性稳压近似，不针对原书习题给出答案。"
+      }
+    }
+  ]
+}

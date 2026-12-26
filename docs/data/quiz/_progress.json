@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "status": "in_progress",
+  "target_total": 600,
+  "total_written": 0,
+  "completed_chapters": [],
+  "in_progress_chapters": [],
+  "pending_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "counts": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  },
+  "batches": [
+    {
+      "at": "2026-12-26T10:23:30.993Z",
+      "action": "scaffold",
+      "note": "建立知识辅助数据与自测索引骨架；题目尚未生成。"
+    }
+  ],
+  "updated_at": "2026-12-26T10:23:30.993Z",
+  "notes": "下一步先完成第 1 章约 30 道样例题并接入前端验证，再生成其余章节。每个批次都要在验证后更新本文件。",
+  "questions_sha256": "C74EC3B0391C878B2F415D3885693DF4CBB4A7B4DAA3B86D8BB3E5A316574AA2"
+}

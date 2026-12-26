@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "title": "模拟电子技术基础 · AI 自拟自测题索引",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "total": 0,
+  "target_total": 600,
+  "generated_at": null,
+  "validated": false,
+  "file_format": "每章 JSON 对象：{schema_version,chapter,title,disclaimer,count,questions[]}",
+  "files": {
+    "1": "data/quiz/CH01.json",
+    "2": "data/quiz/CH02.json",
+    "3": "data/quiz/CH03.json",
+    "4": "data/quiz/CH04.json",
+    "5": "data/quiz/CH05.json",
+    "6": "data/quiz/CH06.json",
+    "7": "data/quiz/CH07.json",
+    "8": "data/quiz/CH08.json",
+    "9": "data/quiz/CH09.json",
+    "10": "data/quiz/CH10.json",
+    "11": "data/quiz/CH11.json"
+  },
+  "by_chapter": {
+    "1": {
+      "chapter": 1,
+      "title": "半导体二极管及其应用",
+      "target": 72,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH01.json",
+      "types": {}
+    },
+    "2": {
+      "chapter": 2,
+      "title": "晶体管及放大电路基础",
+      "target": 72,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH02.json",
+      "types": {}
+    },
+    "3": {
+      "chapter": 3,
+      "title": "场效应管及其放大电路",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH03.json",
+      "types": {}
+    },
+    "4": {
+      "chapter": 4,
+      "title": "集成运算放大器",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH04.json",
+      "types": {}
+    },
+    "5": {
+      "chapter": 5,
+      "title": "放大电路的频率特性",
+      "target": 46,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH05.json",
+      "types": {}
+    },
+    "6": {
+      "chapter": 6,
+      "title": "反馈和负反馈放大电路",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH06.json",
+      "types": {}
+    },
+    "7": {
+      "chapter": 7,
+      "title": "集成运放组成的运算电路",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH07.json",
+      "types": {}
+    },
+    "8": {
+      "chapter": 8,
+      "title": "信号检测与处理电路",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH08.json",
+      "types": {}
+    },
+    "9": {
+      "chapter": 9,
+      "title": "信号发生器",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH09.json",
+      "types": {}
+    },
+    "10": {
+      "chapter": 10,
+      "title": "功率放大电路",
+      "target": 50,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH10.json",
+      "types": {}
+    },
+    "11": {
+      "chapter": 11,
+      "title": "直流稳压电源",
+      "target": 60,
+      "count": 0,
+      "status": "pending",
+      "file": "data/quiz/CH11.json",
+      "types": {}
+    }
+  },
+  "by_card": {},
+  "progress_file": "data/quiz/_progress.json",
+  "notes": "按章按需加载；当前为索引骨架，自测题生成与校验后进行中。"
+}
