@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "title": "模拟电子技术基础 · AI 自拟自测题索引",
   "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
-  "total": 0,
+  "total": 30,
   "target_total": 600,
-  "generated_at": null,
-  "validated": false,
+  "generated_at": "2026-12-26T10:40:27.600Z",
+  "validated": true,
   "file_format": "每章 JSON 对象：{schema_version,chapter,title,disclaimer,count,questions[]}",
   "files": {
     "1": "data/quiz/CH01.json",
@@ -25,10 +25,15 @@
       "chapter": 1,
       "title": "半导体二极管及其应用",
       "target": 72,
-      "count": 0,
-      "status": "pending",
+      "count": 30,
+      "status": "in_progress",
       "file": "data/quiz/CH01.json",
-      "types": {}
+      "types": {
+        "single": 10,
+        "multiple": 5,
+        "fill": 13,
+        "judge": 2
+      }
     },
     "2": {
       "chapter": 2,
@@ -37,7 +42,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH02.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "3": {
       "chapter": 3,
@@ -46,7 +56,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH03.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "4": {
       "chapter": 4,
@@ -55,7 +70,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH04.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "5": {
       "chapter": 5,
@@ -64,7 +84,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH05.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "6": {
       "chapter": 6,
@@ -73,7 +98,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH06.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "7": {
       "chapter": 7,
@@ -82,7 +112,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH07.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "8": {
       "chapter": 8,
@@ -91,7 +126,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH08.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "9": {
       "chapter": 9,
@@ -100,7 +140,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH09.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "10": {
       "chapter": 10,
@@ -109,7 +154,12 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH10.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     },
     "11": {
       "chapter": 11,
@@ -118,10 +168,158 @@
       "count": 0,
       "status": "pending",
       "file": "data/quiz/CH11.json",
-      "types": {}
+      "types": {
+        "single": 0,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 0
+      }
     }
   },
-  "by_card": {},
+  "by_card": {
+    "KC-01-01": {
+      "count": 3,
+      "types": {
+        "single": 2,
+        "multiple": 0,
+        "fill": 0,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH01-0001",
+        "Q-CH01-0002",
+        "Q-CH01-0003"
+      ]
+    },
+    "KC-01-02": {
+      "count": 3,
+      "types": {
+        "single": 1,
+        "multiple": 1,
+        "fill": 1,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0004",
+        "Q-CH01-0005",
+        "Q-CH01-0006"
+      ]
+    },
+    "KC-01-03": {
+      "count": 4,
+      "types": {
+        "single": 1,
+        "multiple": 1,
+        "fill": 2,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0007",
+        "Q-CH01-0008",
+        "Q-CH01-0009",
+        "Q-CH01-0010"
+      ]
+    },
+    "KC-01-04": {
+      "count": 3,
+      "types": {
+        "single": 1,
+        "multiple": 0,
+        "fill": 1,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH01-0011",
+        "Q-CH01-0012",
+        "Q-CH01-0013"
+      ]
+    },
+    "KC-01-05": {
+      "count": 3,
+      "types": {
+        "single": 1,
+        "multiple": 1,
+        "fill": 1,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0014",
+        "Q-CH01-0015",
+        "Q-CH01-0016"
+      ]
+    },
+    "KC-01-06": {
+      "count": 4,
+      "types": {
+        "single": 1,
+        "multiple": 1,
+        "fill": 2,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0017",
+        "Q-CH01-0018",
+        "Q-CH01-0019",
+        "Q-CH01-0020"
+      ]
+    },
+    "KC-01-07": {
+      "count": 3,
+      "types": {
+        "single": 1,
+        "multiple": 0,
+        "fill": 2,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0021",
+        "Q-CH01-0022",
+        "Q-CH01-0023"
+      ]
+    },
+    "KC-01-08": {
+      "count": 4,
+      "types": {
+        "single": 1,
+        "multiple": 1,
+        "fill": 2,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0024",
+        "Q-CH01-0025",
+        "Q-CH01-0026",
+        "Q-CH01-0027"
+      ]
+    },
+    "KC-01-09": {
+      "count": 3,
+      "types": {
+        "single": 1,
+        "multiple": 0,
+        "fill": 2,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH01-0028",
+        "Q-CH01-0029",
+        "Q-CH01-0030"
+      ]
+    }
+  },
   "progress_file": "data/quiz/_progress.json",
-  "notes": "按章按需加载；当前为索引骨架，自测题生成与校验后进行中。"
+  "notes": "按章按需加载；已通过 scripts/validate-v2.mjs 的章节以 validated 标记与 Git 历史为准。",
+  "counts": {
+    "1": 30,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0
+  }
 }

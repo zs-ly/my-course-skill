@@ -1009,6 +1009,7 @@
     if ($('progress-dialog').open) renderProgress();
     let message = isFavorite ? (wasActive ? '已取消收藏' : '已收藏') : (wasActive ? '已取消掌握标记' : '已标记为掌握');
     showToast('「' + q.original_number + '」' + message);
+    document.dispatchEvent(new CustomEvent('questionbank:marks-changed'));
   }
 
   function clearFiltersOnly() {
@@ -1178,6 +1179,7 @@
     renderAll();
     renderProgress();
     showToast('已清空收藏与已掌握记录');
+    document.dispatchEvent(new CustomEvent('questionbank:marks-changed'));
   }
 
   // ================================================================
@@ -1613,6 +1615,7 @@
       renderAll();
       if ($('progress-dialog').open) renderProgress();
       if ($('random-dialog').open) drawRandom();
+      document.dispatchEvent(new CustomEvent('questionbank:marks-changed'));
     });
 
     $('gate-file').addEventListener('change', function (event) {
@@ -1709,9 +1712,16 @@
       getQuestion: function (id) {
         const q = state.byId.get(id);
         return q ? toExportQuestion(q) : null;
+      },
+      getAllQuestions: function () {
+        return state.questions.map(toExportQuestion);
       }
     });
     if (!state.storageOK) notifyStorageIssue();
+    document.dispatchEvent(new CustomEvent('questionbank:ready', {
+      detail: { total: total, source: sourceName || 'unknown' }
+    }));
+    document.dispatchEvent(new CustomEvent('questionbank:marks-changed'));
   }
 
   function init() {

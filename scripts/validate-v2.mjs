@@ -268,8 +268,10 @@ for (const file of quizFiles) {
       }
     }
     observedTypes[chNum][q.type] = (observedTypes[chNum][q.type] || 0) + 1;
-    if (!perCard[card]) perCard[card] = 0;
-    perCard[card] += 1;
+    if (!perCard[card]) perCard[card] = { count: 0, ids: [], types: { single: 0, multiple: 0, fill: 0, judge: 0 } };
+    perCard[card].count += 1;
+    perCard[card].ids.push(q.id);
+    if (perCard[card].types[q.type] !== undefined) perCard[card].types[q.type] += 1;
   }
   totalQuiz += list.length;
   const ch = REQUIRED_QUIZ_CHAPTERS.includes(chNum) ? chNum : null;
@@ -289,6 +291,17 @@ if (index) {
     const row = index.by_chapter && index.by_chapter[ch];
     if (!row) fail(`quiz_index.json 缺 by_chapter[${ch}]`);
     else if (row.count !== (observedCounts[ch] || 0)) fail(`quiz_index.json by_chapter[${ch}].count=${row.count} 与实际 ${observedCounts[ch] || 0} 不一致`);
+    else if (JSON.stringify(row.types || {}) !== JSON.stringify(observedTypes[ch] || { single: 0, multiple: 0, fill: 0, judge: 0 })) fail(`quiz_index.json by_chapter[${ch}].types 与实际不一致`);
+  }
+  // by_card 必须与实际题目一一对应（数量、ID 列表与题型分布）。
+  for (const [cardId, direct] of Object.entries(perCard)) {
+    const row = index.by_card && index.by_card[cardId];
+    if (!row) { fail(`quiz_index.json by_card 缺少 ${cardId}`); continue; }
+    if (row.count !== direct.count || JSON.stringify(row.ids || []) !== JSON.stringify(direct.ids)) fail(`quiz_index.json by_card[${cardId}] 与实际题目不一致`);
+    if (row.types && JSON.stringify(row.types) !== JSON.stringify(direct.types)) fail(`quiz_index.json by_card[${cardId}].types 与实际不一致`);
+  }
+  for (const cardId of Object.keys(index.by_card || {})) {
+    if (!perCard[cardId] && index.by_card[cardId].count > 0) fail(`quiz_index.json by_card 多出 ${cardId}`);
   }
   stats.quizIndexTotal = index.total;
 }
@@ -322,6 +335,40 @@ if (progress) {
   }
   stats.quizCompletedChapters = [...completed].sort((a, b) => a - b);
   stats.quizStatus = progress.status;
+}
+if (circuitData) {
+  const badQuizRefs = [];
+  for (const c of circuitData.circuits || []) {
+    for (const id of c.related_quiz_ids || []) if (!allQuizIds.has(id)) badQuizRefs.push(`${c.id}:${id}`);
+  }
+  if (badQuizRefs.length) fail(`circuits.json related_quiz_ids 引用了不存在的自测题：${badQuizRefs.slice(0, 5).join(', ')}`);
+  if (progress && progress.status === 'complete') {
+    const missing = (circuitData.circuits || []).filter((c) => (c.card_ids || []).some((card) => perCard[card] && perCard[card].count > 0) && !(c.related_quiz_ids || []).length);
+    if (missing.length) fail(`circuits.json 在完成状态下仍有未关联自测题的电路卡：${missing.map((c) => c.id).join(', ')}`);
+  }
+}
+
+// ---------- 5) 静态入口与相对路径 ----------
+const indexPath = D('docs', 'index.html');
+if (fs.existsSync(indexPath)) {
+  const html = fs.readFileSync(indexPath, 'utf8');
+  const refs = Array.from(html.matchAll(/(?:src|href)="([^"]*)"/g)).map((m) => m[1]).filter(Boolean);
+  for (const ref of refs) {
+    if (ref.startsWith('#') || ref.startsWith('//') || /^(?:[a-z][a-z0-9+.-]*:)/i.test(ref)) continue;
+    if (ref.startsWith('/')) { fail(`index.html 使用了以 / 开头的运行资源路径：${ref}`); continue; }
+    const local = ref.split('#')[0].split('?')[0];
+    if (local && !fs.existsSync(D('docs', decodeURIComponent(local)))) fail(`index.html 引用的本地资源不存在：${ref}`);
+  }
+  for (const req of ['./styles.css', './v2.css', './app.js', './v2.js']) {
+    if (!html.includes(req)) fail(`index.html 缺少相对引用 ${req}`);
+  }
+  stats.indexRelativeRefs = refs.filter((r) => !r.startsWith('#') && !/^(?:[a-z][a-z0-9+.-]*:)/i.test(r)).length;
+}
+for (const rel of ['docs/app.js', 'docs/v2.js', 'docs/styles.css', 'docs/v2.css']) {
+  if (!fs.existsSync(D(rel))) { fail(`缺少前端文件 ${rel}`); continue; }
+  const src = fs.readFileSync(D(rel), 'utf8');
+  if (/fetch\(\s*['"`]\//.test(src)) fail(`${rel} 存在以 / 开头的 fetch 路径`);
+  if (/['"`]\/my-course-skill\//.test(src)) fail(`${rel} 硬编码了 /my-course-skill/ 根路径`);
 }
 
 console.log(JSON.stringify(stats, null, 2));

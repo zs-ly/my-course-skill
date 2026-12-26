@@ -1,239 +1,371 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-app="loading">
+<html lang="zh-CN" data-theme="light" data-app="loading">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#123b37">
-  <title>模拟电子技术基础 · 题库检索</title>
-  <meta name="description" content="《模拟电子技术基础》题库检索网站：按关键词、章节、题型、知识点、题图与答案位置筛选题目；提供收藏、已掌握标记、进度统计、随机抽题、导出与打印。只检索与展示，不解题，不生成答案或解析。">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123b37'/%3E%3Ctext x='32' y='45' font-family='SimSun,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23f3dfbd'%3E%E6%A8%A1%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0d5e63">
+  <title>模拟电子技术基础 · 学习助手</title>
+  <meta name="description" content="《模拟电子技术基础》学习助手：保留原书题库检索，新增 AI 自拟自测、错题本、思维导图、知识卡、公式速查、典型电路、闪卡、术语与学习路径。原题区仅检索，不提供 AI 解答；自测与速查内容为 AI 自拟辅助学习，非原书答案。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d5e63'/%3E%3Cpath d='M13 35h9l4-13 8 25 5-18h12' fill='none' stroke='%23f6d9a8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var prefs = JSON.parse(window.localStorage.getItem('my-course-skill:modian-prefs:v1') || '{}');
+        document.documentElement.setAttribute('data-theme', prefs.theme === 'dark' ? 'dark' : 'light');
+      } catch (error) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./v2.css">
   <script src="./app.js" defer></script>
+  <script src="./v2.js" defer></script>
 </head>
-<body>
+<body class="v2-body">
   <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <header class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <p class="overline">COURSE INDEX <span>·</span> 题库检索</p>
-        <h1 id="book-title">模拟电子技术基础</h1>
-        <p class="hero-edition" id="hero-edition">第3版 · 赵进全 / 杨拴科 · 高等教育出版社</p>
-        <p class="hero-note">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path><path d="M4 5.5v16"></path><path d="M8 7.5h8M8 11h6"></path></svg>
-          只检索，不做题 · 不生成答案与解析
-        </p>
-        <dl class="hero-stats" aria-label="题库数据概览">
-          <div class="hero-stat"><dt>收录题目</dt><dd><span id="stat-total">—</span><small>题</small></dd></div>
-          <div class="hero-stat"><dt>教材例题</dt><dd><span id="stat-examples">—</span><small>题</small></dd></div>
-          <div class="hero-stat"><dt>章末习题</dt><dd><span id="stat-exercises">—</span><small>题</small></dd></div>
-          <div class="hero-stat"><dt>附有题图</dt><dd><span id="stat-figures">—</span><small>题</small></dd></div>
-        </dl>
-      </div>
-      <aside class="hero-plate" aria-hidden="true">
-        <span class="plate-overline">QUESTION ARCHIVE</span>
-        <div class="plate-main"><span class="plate-big">题</span><span class="plate-small">库</span></div>
-        <p class="plate-caption"><span>题目索引</span><span>只检索</span></p>
-        <span class="plate-seal">只检索</span>
-      </aside>
-    </div>
-  </header>
+  <svg class="v2-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.8A8.7 8.7 0 0 1 9.2 3.5 8.7 8.7 0 1 0 20.5 14.8Z"></path></symbol>
+    <symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"></rect><path d="M8 8h8M8 12h5M8 16h3"></path><path d="m15.5 15 1.5 1.5 2.5-2.5"></path></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 19.5h18.4Z"></path><path d="M12 9v5M12 17h.01"></path></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="5" width="12" height="15" rx="2.5"></rect><path d="M4 17V6a2 2 0 0 1 2-2h10"></path><path d="M10 10h6M10 14h4"></path></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path><path d="M4 5.5v16M8 7.5h8M8 11h6"></path></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"></path><path d="M8.3 14.2A6 6 0 1 1 15.7 14.2c-.7.5-1.2 1.4-1.2 2.3h-5c0-.9-.5-1.8-1.2-2.3Z"></path></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"></circle><circle cx="12" cy="5" r="2"></circle><circle cx="12" cy="19" r="2"></circle><circle cx="20" cy="9" r="2"></circle><path d="M7 12h2a3 3 0 0 0 3-3V7M9 12a3 3 0 0 0 3 3v2M14 5c0 2.2 1.5 4 4 4"></path></symbol>
+    <symbol id="i-formula" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="3"></rect><path d="M8 7h8M8 11h2M12 11h4M8 15h2M12 15h4"></path></symbol>
+    <symbol id="i-circuit" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"></rect><path d="M3 10h4M3 14h4M17 10h4M17 14h4M10 3v4M14 3v4M10 17v4M14 17v4"></path><circle cx="12" cy="12" r="1.6"></circle></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"></circle><circle cx="19" cy="18" r="2"></circle><circle cx="12" cy="12" r="2"></circle><path d="M7 6h3a2 2 0 0 1 2 2v2M14 12h3a2 2 0 0 1 2 2v2"></path><path d="m16 4 3 2-3 2"></path></symbol>
+    <symbol id="i-abc" viewBox="0 0 24 24"><path d="M4 17 8 7l4 10M5.5 13h5M14 9h4a2 2 0 0 1 0 4h-2M14 9v8h3a2 2 0 0 0 0-4"></path></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"></path></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"></path></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"></path><path d="M20 4v7h-7"></path></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"></path></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"></path></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5"></path><rect x="4" y="8" width="16" height="9" rx="2"></rect><path d="M7 14h10v7H7zM17 11h.01"></path></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 21h14"></path></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"></path></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7h.01"></path></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"></path></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3c4 0 5 10 9 10h5M17 4l3 3-3 3M3 17h3c1.5 0 2.5-1.4 3.4-3M16 7h4M17 14l3 3-3 3"></path></symbol>
+    <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6M11 8v6"></path></symbol>
+    <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6"></path></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M21 16v5h-5M9 9h6v6H9z"></path></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"></path></symbol>
+  </svg>
 
-  <nav class="topbar" aria-label="快捷操作">
-    <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="返回页面顶部">
-        <span class="brand-seal" aria-hidden="true">模</span>
-        <span class="brand-copy"><strong>题库检索</strong><small>MY COURSE INDEX</small></span>
+  <div class="v2-app" id="v2-app">
+    <header class="v2-topbar">
+      <button class="v2-icon-btn v2-menu-toggle" id="v2-menu-toggle" type="button" aria-label="打开导航" aria-controls="v2-sidebar" aria-expanded="false">
+        <svg><use href="#i-menu"></use></svg>
+      </button>
+      <a class="v2-brand" href="#dashboard" data-v2-nav="dashboard" aria-label="模电学习助手 · 返回仪表盘">
+        <span class="v2-brand-mark" aria-hidden="true">模</span>
+        <span class="v2-brand-copy"><strong>模电学习助手</strong><small>ANALOG ELECTRONICS</small></span>
       </a>
-      <div class="top-actions">
-        <button class="top-action primary" id="random-top" type="button" disabled title="从当前筛选结果中随机抽取一题">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3h5v5"></path><path d="M4 20 21 3"></path><path d="M21 16v5h-5"></path><path d="m15 15 6 6"></path><path d="m4 4 5 5"></path></svg>
-          <span class="label-full">随机抽题</span><span class="label-short">抽题</span>
-        </button>
-        <button class="top-action" id="progress-top" type="button" disabled title="查看学习进度">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
-          <span class="progress-mini" id="top-progress">0%</span><span class="progress-word">学习进度</span>
-        </button>
-        <button class="top-action" id="export-top" type="button" disabled title="导出收藏或筛选结果">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>
-          <span>导出</span>
+      <button class="v2-search-trigger" id="v2-search-trigger" type="button" aria-haspopup="dialog" aria-controls="v2-search-dialog">
+        <svg><use href="#i-search"></use></svg>
+        <span>搜索知识点、原题、自测题、公式、术语…</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <div class="v2-top-actions">
+        <span class="v2-status-pill" id="v2-top-status"><i aria-hidden="true"></i><span>载入中</span></span>
+        <button class="v2-icon-btn" id="v2-theme-toggle" type="button" aria-label="切换深色主题" title="切换深色/浅色主题">
+          <svg class="icon-sun"><use href="#i-sun"></use></svg>
+          <svg class="icon-moon"><use href="#i-moon"></use></svg>
         </button>
       </div>
-    </div>
-  </nav>
+    </header>
 
-  <main id="main" tabindex="-1">
-    <noscript>
-      <div class="notice notice-error"><strong>需要启用 JavaScript</strong><p>本题库网页需要 JavaScript 来读取题库数据并完成筛选、收藏与导出；启用后请刷新页面。</p></div>
-    </noscript>
-
-    <div id="load-error" class="notice notice-error" role="alert" hidden>
-      <strong>未能读取题库数据</strong>
-      <p id="load-error-message">请确认站点目录中存在 <code>data/questions.json</code>，并通过本地静态服务器或 GitHub Pages 打开。</p>
-      <div class="notice-actions">
-        <button class="btn" id="load-retry" type="button">重试读取</button>
-        <button class="btn" id="load-pick" type="button">改从本地文件读取</button>
-      </div>
-    </div>
-
-    <div id="app-loading" class="loading-state" role="status">
-      <span class="loader" aria-hidden="true"></span>
-      <span>正在打开题库…</span>
-    </div>
-
-    <section id="data-gate" class="data-gate" aria-labelledby="gate-title" hidden>
-      <div class="gate-card">
-        <span class="gate-mark" aria-hidden="true">档</span>
-        <p class="section-kicker">LOCAL DATA GATE</p>
-        <h2 id="gate-title">请载入本地题库文件</h2>
-        <p class="gate-copy">浏览器阻止了直接双击打开页面时的自动读取。请选择本网站目录下的 <code>data/questions.json</code>；题图会从同目录的 <code>assets/</code> 自动加载。</p>
-        <div class="gate-actions">
-          <label class="file-picker btn btn-primary">
-            <input id="gate-file" type="file" accept=".json,application/json">
-            <span>选择题库 JSON</span>
-          </label>
-          <button class="btn" id="gate-retry" type="button">重新尝试自动读取</button>
+    <div class="v2-layout">
+      <aside class="v2-sidebar" id="v2-sidebar" aria-label="主导航">
+        <div class="v2-nav-scroll">
+          <span class="v2-nav-indicator" id="v2-nav-indicator" aria-hidden="true"></span>
+          <nav class="v2-nav-group" aria-label="学习">
+            <p class="v2-nav-label">学习</p>
+            <button class="v2-nav-btn" type="button" data-view="dashboard"><svg><use href="#i-dashboard"></use></svg><span>学习仪表盘</span></button>
+            <button class="v2-nav-btn" type="button" data-view="quiz"><svg><use href="#i-quiz"></use></svg><span>AI 随机自测</span><em class="v2-nav-badge" id="v2-nav-quiz-count">—</em></button>
+            <button class="v2-nav-btn" type="button" data-view="mistakes"><svg><use href="#i-alert"></use></svg><span>错题本</span><em class="v2-nav-badge" id="v2-nav-wrong-count" hidden></em></button>
+            <button class="v2-nav-btn" type="button" data-view="flashcards"><svg><use href="#i-cards"></use></svg><span>记忆闪卡</span></button>
+          </nav>
+          <nav class="v2-nav-group" aria-label="知识与工具">
+            <p class="v2-nav-label">知识与工具</p>
+            <button class="v2-nav-btn" type="button" data-view="bank"><svg><use href="#i-book"></use></svg><span>原书原题题库</span></button>
+            <button class="v2-nav-btn" type="button" data-view="knowledge"><svg><use href="#i-bulb"></use></svg><span>知识点与知识卡</span></button>
+            <button class="v2-nav-btn" type="button" data-view="mindmap"><svg><use href="#i-map"></use></svg><span>交互思维导图</span></button>
+            <button class="v2-nav-btn" type="button" data-view="formulas"><svg><use href="#i-formula"></use></svg><span>公式速查计算器</span></button>
+            <button class="v2-nav-btn" type="button" data-view="circuits"><svg><use href="#i-circuit"></use></svg><span>典型电路速查卡</span></button>
+            <button class="v2-nav-btn" type="button" data-view="path"><svg><use href="#i-route"></use></svg><span>学习路径与先修</span></button>
+            <button class="v2-nav-btn" type="button" data-view="glossary"><svg><use href="#i-abc"></use></svg><span>术语与符号单位</span></button>
+          </nav>
+          <nav class="v2-nav-group" aria-label="数据与说明">
+            <p class="v2-nav-label">数据与说明</p>
+            <button class="v2-nav-btn" type="button" data-view="data"><svg><use href="#i-data"></use></svg><span>备份恢复与说明</span></button>
+          </nav>
         </div>
-        <p class="gate-status" id="gate-status" role="status" aria-live="polite"></p>
-        <p class="gate-tip">也可以从仓库根目录运行 <code>python -m http.server 8000</code>，再打开 <code>http://localhost:8000/docs/</code>。</p>
-      </div>
-    </section>
+        <div class="v2-sidebar-foot">
+          <p><strong>能力边界</strong>原题区仅检索，不提供 AI 解答；自测题、速查、闪卡为 AI 自拟辅助学习，非原书答案。</p>
+        </div>
+      </aside>
+      <button class="v2-nav-backdrop" id="v2-nav-backdrop" type="button" aria-label="关闭导航" tabindex="-1" hidden></button>
 
-    <div id="app-content" hidden>
-      <section class="search-panel" id="search-panel" aria-labelledby="filter-title">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">FIND / 01</p>
-            <h2 id="filter-title">检索题库</h2>
+      <main id="main" tabindex="-1" class="v2-main">
+        <noscript>
+          <div class="notice notice-error"><strong>需要启用 JavaScript</strong><p>本学习助手需要 JavaScript 来按需读取题库、自测与知识数据；启用后请刷新页面。</p></div>
+        </noscript>
+
+        <div id="load-error" class="notice notice-error" role="alert" hidden>
+          <strong>未能读取原题库数据</strong>
+          <p id="load-error-message">请确认站点目录中存在 <code>data/questions.json</code>，并通过本地静态服务器或 GitHub Pages 打开。</p>
+          <div class="notice-actions">
+            <button class="btn" id="load-retry" type="button">重试读取</button>
+            <button class="btn" id="load-pick" type="button">改从本地文件读取</button>
           </div>
-          <p class="section-help">支持题干、题号与知识点；多个关键词用空格分隔，按“同时包含”匹配。</p>
         </div>
 
-        <div class="search-row">
-          <div class="search-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
-            <label class="sr-only" for="q-kw">关键词搜索</label>
-            <input id="q-kw" type="search" placeholder="搜索题干、题号或知识点，例如：二极管 稳压" autocomplete="off" spellcheck="false">
-            <button class="kw-clear" id="kw-clear" type="button" aria-label="清空关键词" title="清空关键词" hidden>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"></path></svg>
-            </button>
-          </div>
-          <button class="btn filter-toggle" id="filter-toggle" type="button" aria-expanded="true" aria-controls="filter-body">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M7 12h10M10 17h4"></path></svg>
-            <span id="filter-toggle-label">收起筛选</span>
-            <span class="filter-count" id="filter-count" hidden>0</span>
-          </button>
-          <button class="btn ghost" id="reset-filters" type="button">清空筛选</button>
+        <div id="app-loading" class="loading-state v2-loading" role="status">
+          <span class="loader" aria-hidden="true"></span>
+          <span>正在打开学习助手…</span>
+          <div class="v2-skeleton v2-skeleton-hero" aria-hidden="true"></div>
         </div>
 
-        <div class="filter-body" id="filter-body">
-          <div class="field">
-            <label for="filter-chapter">章节</label>
-            <select id="filter-chapter"><option value="">全部章节</option></select>
+        <section id="data-gate" class="data-gate" aria-labelledby="gate-title" hidden>
+          <div class="gate-card">
+            <span class="gate-mark" aria-hidden="true">档</span>
+            <p class="section-kicker">LOCAL DATA GATE</p>
+            <h2 id="gate-title">请载入本地题库文件</h2>
+            <p class="gate-copy">浏览器阻止了直接双击打开页面时的自动读取。请选择本网站目录下的 <code>data/questions.json</code>。本地文件模式可继续使用原题检索；完整的自测、知识卡等模块请通过本地静态服务器或 GitHub Pages 打开。</p>
+            <div class="gate-actions">
+              <label class="file-picker btn btn-primary">
+                <input id="gate-file" type="file" accept=".json,application/json">
+                <span>选择题库 JSON</span>
+              </label>
+              <button class="btn" id="gate-retry" type="button">重新尝试自动读取</button>
+            </div>
+            <p class="gate-status" id="gate-status" role="status" aria-live="polite"></p>
+            <p class="gate-tip">也可以在仓库根目录运行 <code>python -m http.server 8000</code>，再打开 <code>http://localhost:8000/docs/</code>。</p>
           </div>
-          <div class="field">
-            <label for="filter-type">题型</label>
-            <select id="filter-type"><option value="">全部题型</option></select>
-          </div>
-          <div class="field field-tag">
-            <label for="filter-tag">知识点标签</label>
-            <select id="filter-tag"><option value="">全部知识点</option></select>
-          </div>
-          <div class="field">
-            <label for="filter-figure">是否有图</label>
-            <select id="filter-figure">
-              <option value="">全部</option>
-              <option value="yes">有图</option>
-              <option value="no">无图</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="filter-answer">原书答案位置</label>
-            <select id="filter-answer">
-              <option value="">全部</option>
-              <option value="yes">有位置提示</option>
-              <option value="no">无位置提示</option>
-            </select>
-          </div>
+        </section>
+
+        <div id="app-content" hidden>
+          <section class="v2-view is-active" id="view-dashboard" data-view-panel="dashboard" aria-label="学习仪表盘">
+            <div class="v2-root" id="dashboard-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-quiz" data-view-panel="quiz" aria-label="AI 随机自测">
+            <div class="v2-root" id="quiz-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-mistakes" data-view-panel="mistakes" aria-label="错题本">
+            <div class="v2-root" id="mistakes-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-bank" data-view-panel="bank" aria-label="原书原题题库">
+            <div class="v2-view-head v2-bank-title">
+              <p class="v2-eyebrow"><span>01</span> ORIGINAL QUESTION ARCHIVE</p>
+              <h2>原书原题题库</h2>
+              <p class="v2-lead">原题区仅检索，不提供 AI 解答。这里只展示题干、选项、题图、出处与原书答案位置；<strong>随机抽题不显示答案位置</strong>，原题区不会混入自测题、AI 解析或解题步骤。</p>
+            </div>
+
+            <div class="bank-hero">
+              <div class="bank-hero-copy">
+                <p class="bank-overline">COURSE READER · 只到题目为止</p>
+                <h1 id="book-title">模拟电子技术基础</h1>
+                <p class="bank-edition" id="hero-edition">—</p>
+                <p class="bank-boundary"><svg><use href="#i-book"></use></svg>只检索，不做题 · 不生成答案与解析</p>
+                <dl class="bank-stats" aria-label="原题库数据概览">
+                  <div><dt>收录原题</dt><dd><span id="stat-total">—</span><small>题</small></dd></div>
+                  <div><dt>教材例题</dt><dd><span id="stat-examples">—</span><small>题</small></dd></div>
+                  <div><dt>章末习题</dt><dd><span id="stat-exercises">—</span><small>题</small></dd></div>
+                  <div><dt>附有题图</dt><dd><span id="stat-figures">—</span><small>题</small></dd></div>
+                </dl>
+              </div>
+              <div class="bank-toolbox" aria-label="原题库工具">
+                <button class="bank-tool primary" id="random-top" type="button" disabled title="从当前筛选结果中随机抽取一题">
+                  <svg><use href="#i-shuffle"></use></svg><span>随机抽题</span><small>只展示题目</small>
+                </button>
+                <button class="bank-tool" id="progress-top" type="button" disabled title="查看原题学习进度">
+                  <svg><use href="#i-dashboard"></use></svg><span>原题进度</span><small id="top-progress">0%</small>
+                </button>
+                <button class="bank-tool" id="export-top" type="button" disabled title="导出收藏或筛选结果">
+                  <svg><use href="#i-download"></use></svg><span>导出原题</span><small>JSON / CSV</small>
+                </button>
+              </div>
+            </div>
+
+            <section class="search-panel" id="search-panel" aria-labelledby="filter-title">
+              <div class="section-heading">
+                <div>
+                  <p class="section-kicker">FIND / 检索</p>
+                  <h2 id="filter-title">检索题库</h2>
+                </div>
+                <p class="section-help">支持题干、题号与知识点；多个关键词用空格分隔，按“同时包含”匹配。</p>
+              </div>
+
+              <div class="search-row">
+                <div class="search-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+                  <label class="sr-only" for="q-kw">关键词搜索</label>
+                  <input id="q-kw" type="search" placeholder="搜索题干、题号或知识点，例如：二极管 稳压" autocomplete="off" spellcheck="false">
+                  <button class="kw-clear" id="kw-clear" type="button" aria-label="清空关键词" title="清空关键词" hidden>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+                  </button>
+                </div>
+                <button class="btn filter-toggle" id="filter-toggle" type="button" aria-expanded="true" aria-controls="filter-body">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M7 12h10M10 17h4"></path></svg>
+                  <span id="filter-toggle-label">收起筛选</span>
+                  <span class="filter-count" id="filter-count" hidden>0</span>
+                </button>
+                <button class="btn ghost" id="reset-filters" type="button">清空筛选</button>
+              </div>
+
+              <div class="filter-body" id="filter-body">
+                <div class="field">
+                  <label for="filter-chapter">章节</label>
+                  <select id="filter-chapter"><option value="">全部章节</option></select>
+                </div>
+                <div class="field">
+                  <label for="filter-type">题型</label>
+                  <select id="filter-type"><option value="">全部题型</option></select>
+                </div>
+                <div class="field field-tag">
+                  <label for="filter-tag">知识点标签</label>
+                  <select id="filter-tag"><option value="">全部知识点</option></select>
+                </div>
+                <div class="field">
+                  <label for="filter-figure">是否有图</label>
+                  <select id="filter-figure">
+                    <option value="">全部</option>
+                    <option value="yes">有图</option>
+                    <option value="no">无图</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="filter-answer">原书答案位置</label>
+                  <select id="filter-answer">
+                    <option value="">全部</option>
+                    <option value="yes">有位置提示</option>
+                    <option value="no">无位置提示</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="results" id="results" aria-labelledby="results-title">
+              <header class="results-head">
+                <div>
+                  <p class="section-kicker">INDEX / 结果</p>
+                  <h2 id="results-title">题目索引</h2>
+                  <p class="results-summary" id="results-summary" role="status" aria-live="polite">正在整理题目…</p>
+                </div>
+                <div class="result-tools" aria-label="结果工具">
+                  <label class="compact-field" for="sort-select">
+                    <span>排序</span>
+                    <select id="sort-select">
+                      <option value="textbook">教材顺序（例题在前）</option>
+                      <option value="chapter-asc">章节升序</option>
+                      <option value="chapter-desc">章节降序</option>
+                      <option value="type">按题型归类</option>
+                      <option value="page-asc">印刷页升序</option>
+                      <option value="page-desc">印刷页降序</option>
+                    </select>
+                  </label>
+                  <label class="compact-field" for="page-size">
+                    <span>每页</span>
+                    <select id="page-size">
+                      <option value="10">10 题</option>
+                      <option value="20">20 题</option>
+                      <option value="50">50 题</option>
+                    </select>
+                  </label>
+                  <button class="btn tool-btn" id="print-btn" type="button" disabled title="打印当前筛选结果（全部页，不只当前页）">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5"></path><rect x="4" y="8" width="16" height="9" rx="2"></rect><path d="M7 14h10v7H7z"></path><path d="M17 11h.01"></path></svg>
+                    <span>打印筛选结果</span>
+                  </button>
+                </div>
+              </header>
+
+              <div class="scope-row">
+                <div class="scope-tabs" role="tablist" aria-label="题目范围">
+                  <button class="scope-tab" type="button" role="tab" data-scope="all" aria-selected="true">全部 <span data-scope-count="all">0</span></button>
+                  <button class="scope-tab" type="button" role="tab" data-scope="favorites" aria-selected="false">收藏 <span data-scope-count="favorites">0</span></button>
+                  <button class="scope-tab" type="button" role="tab" data-scope="mastered" aria-selected="false">已掌握 <span data-scope-count="mastered">0</span></button>
+                </div>
+                <div class="active-filters" id="active-filters" aria-label="当前筛选条件"></div>
+              </div>
+
+              <div id="questions-list" class="questions-list" aria-live="polite" aria-busy="true"></div>
+              <nav id="pagination" class="pagination" aria-label="题目分页"></nav>
+            </section>
+          </section>
+
+          <section class="v2-view" id="view-knowledge" data-view-panel="knowledge" aria-label="知识点与知识卡">
+            <div class="v2-root" id="knowledge-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-mindmap" data-view-panel="mindmap" aria-label="交互思维导图">
+            <div class="v2-root" id="mindmap-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-formulas" data-view-panel="formulas" aria-label="公式速查计算器">
+            <div class="v2-root" id="formulas-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-circuits" data-view-panel="circuits" aria-label="典型电路速查卡">
+            <div class="v2-root" id="circuits-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-flashcards" data-view-panel="flashcards" aria-label="记忆闪卡与易混概念对比">
+            <div class="v2-root" id="flashcards-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-glossary" data-view-panel="glossary" aria-label="术语中英对照与符号单位">
+            <div class="v2-root" id="glossary-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-path" data-view-panel="path" aria-label="学习路径与先修关系">
+            <div class="v2-root" id="path-root"></div>
+          </section>
+
+          <section class="v2-view" id="view-data" data-view-panel="data" aria-label="数据备份恢复与说明">
+            <div class="v2-root" id="data-root"></div>
+          </section>
         </div>
-      </section>
-
-      <section class="results" id="results" aria-labelledby="results-title">
-        <header class="results-head">
-          <div>
-            <p class="section-kicker">INDEX / 02</p>
-            <h2 id="results-title">题目索引</h2>
-            <p class="results-summary" id="results-summary" role="status" aria-live="polite">正在整理题目…</p>
-          </div>
-          <div class="result-tools" aria-label="结果工具">
-            <label class="compact-field" for="sort-select">
-              <span>排序</span>
-              <select id="sort-select">
-                <option value="textbook">教材顺序（例题在前）</option>
-                <option value="chapter-asc">章节升序</option>
-                <option value="chapter-desc">章节降序</option>
-                <option value="type">按题型归类</option>
-                <option value="page-asc">印刷页升序</option>
-                <option value="page-desc">印刷页降序</option>
-              </select>
-            </label>
-            <label class="compact-field" for="page-size">
-              <span>每页</span>
-              <select id="page-size">
-                <option value="10">10 题</option>
-                <option value="20">20 题</option>
-                <option value="50">50 题</option>
-              </select>
-            </label>
-            <button class="btn tool-btn" id="print-btn" type="button" disabled title="打印当前筛选结果（全部页，不只当前页）">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5"></path><rect x="4" y="8" width="16" height="9" rx="2"></rect><path d="M7 14h10v7H7z"></path><path d="M17 11h.01"></path></svg>
-              <span>打印筛选结果</span>
-            </button>
-          </div>
-        </header>
-
-        <div class="scope-row">
-          <div class="scope-tabs" role="tablist" aria-label="题目范围">
-            <button class="scope-tab" type="button" role="tab" data-scope="all" aria-selected="true">全部 <span data-scope-count="all">0</span></button>
-            <button class="scope-tab" type="button" role="tab" data-scope="favorites" aria-selected="false">收藏 <span data-scope-count="favorites">0</span></button>
-            <button class="scope-tab" type="button" role="tab" data-scope="mastered" aria-selected="false">已掌握 <span data-scope-count="mastered">0</span></button>
-          </div>
-          <div class="active-filters" id="active-filters" aria-label="当前筛选条件"></div>
-        </div>
-
-        <div id="questions-list" class="questions-list" aria-live="polite" aria-busy="true"></div>
-        <nav id="pagination" class="pagination" aria-label="题目分页"></nav>
-      </section>
+      </main>
     </div>
-  </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        <p class="footer-brand">题库检索 · 只到题目为止</p>
-        <p class="footer-note" id="footer-note">本页面只做题目检索与展示，不自动解题，不生成答案、解析或解题步骤。原书答案位置仅作查阅线索，页面不包含答案正文。原书内容版权归原作者与出版方所有，仅限个人学习检索。</p>
+    <footer class="v2-footer">
+      <div class="v2-footer-inner">
+        <div>
+          <p class="v2-footer-brand">模电学习助手 · 把检索、练习与复习放在一起</p>
+          <p class="v2-footer-note">原题区仅检索，不提供 AI 解答；自测题/速查/闪卡内容为 AI 自拟辅助学习，非原书习题、非原书答案。原书内容版权归原作者与出版方所有，仅限个人学习使用。</p>
+        </div>
+        <div class="v2-footer-meta">
+          <span id="footer-book">教材学习助手 · 纯前端静态站</span>
+          <span id="footer-date">数据快照：—</span>
+          <span><a href="https://github.com/zs-ly/my-course-skill" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a> · <a href="https://github.com/zs-ly/my-course-skill/blob/main/docs/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">版权与边界 ↗</a></span>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="https://github.com/zs-ly/my-course-skill" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-        <a href="https://github.com/zs-ly/my-course-skill/blob/main/docs/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">版权与使用边界</a>
-        <a href="#top">回到顶部 ↑</a>
-      </div>
-      <div class="footer-meta">
-        <span id="footer-book">教材题库 · 纯前端静态站</span>
-        <span id="footer-date">数据快照：—</span>
-      </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="false"></div>
   <div class="print-area" id="print-area" aria-hidden="true"></div>
 
+  <!-- 原题库对话框（沿用原 app.js 的 ID 与行为；未与原题卡片混排自测内容） -->
   <dialog class="modal modal-progress" id="progress-dialog" aria-labelledby="progress-title">
     <div class="modal-head">
       <div>
-        <p class="modal-kicker">PROGRESS / 学习记录</p>
-        <h2 id="progress-title">学习进度</h2>
+        <p class="modal-kicker">PROGRESS / 原题学习记录</p>
+        <h2 id="progress-title">原题学习进度</h2>
       </div>
       <button class="modal-close" type="button" data-close-dialog aria-label="关闭学习进度">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"></path></svg>
@@ -352,6 +484,44 @@
         <a id="figure-link" href="#" target="_blank" rel="noopener">在新标签页打开原图 ↗</a>
       </div>
     </div>
+  </dialog>
+
+  <!-- v2 自测/知识助手对话框 -->
+  <dialog class="v2-modal" id="v2-modal" aria-labelledby="v2-modal-title">
+    <div class="v2-modal-head">
+      <div>
+        <p class="v2-eyebrow" id="v2-modal-kicker">LEARNING ASSISTANT</p>
+        <h2 id="v2-modal-title">详情</h2>
+      </div>
+      <button class="v2-icon-btn v2-modal-close" type="button" data-v2-close-dialog aria-label="关闭弹窗">
+        <svg><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="v2-modal-body" id="v2-modal-body"></div>
+  </dialog>
+
+  <dialog class="v2-modal v2-confirm-dialog" id="v2-confirm-dialog" aria-labelledby="v2-confirm-title">
+    <div class="v2-confirm-mark" aria-hidden="true"><svg><use href="#i-info"></use></svg></div>
+    <h2 id="v2-confirm-title">请确认</h2>
+    <p id="v2-confirm-message"></p>
+    <div class="v2-modal-actions">
+      <button class="v2-btn" type="button" id="v2-confirm-cancel">取消</button>
+      <button class="v2-btn danger" type="button" id="v2-confirm-ok">确认</button>
+    </div>
+  </dialog>
+
+  <dialog class="v2-modal v2-search-dialog" id="v2-search-dialog" aria-labelledby="v2-search-title">
+    <div class="v2-search-head">
+      <svg><use href="#i-search"></use></svg>
+      <label class="sr-only" for="v2-global-search">全局搜索</label>
+      <input id="v2-global-search" type="search" placeholder="搜索知识点、原题、自测题、公式、术语…" autocomplete="off" spellcheck="false">
+      <button class="v2-icon-btn" type="button" data-v2-close-dialog aria-label="关闭全局搜索"><svg><use href="#i-close"></use></svg></button>
+    </div>
+    <div class="v2-search-scope" id="v2-search-scope">
+      <span>覆盖：知识点 · 原题 · 自测题 · 公式 · 术语</span>
+      <kbd>Esc 关闭</kbd>
+    </div>
+    <div class="v2-search-results" id="v2-search-results" aria-live="polite"></div>
   </dialog>
 </body>
 </html>

@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "chapter": 1,
+  "title": "半导体二极管及其应用",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "count": 30,
+  "questions": [
+    {
+      "id": "Q-CH01-0001",
+      "chapter": 1,
+      "section": "1.1",
+      "knowledge_card_id": "KC-01-01",
+      "type": "single",
+      "stem": "关于本征半导体的载流子，下列说法正确的是哪一项？",
+      "options": [
+        { "key": "A", "text": "只有自由电子，没有空穴" },
+        { "key": "B", "text": "自由电子与空穴成对产生，动态平衡时浓度相等" },
+        { "key": "C", "text": "空穴是自由正电荷粒子，与自由电子无关" },
+        { "key": "D", "text": "掺杂后本征激发停止，不再产生少子" }
+      ],
+      "answer": "B",
+      "explanation": "本征激发成对产生自由电子和空穴；复合与激发动态平衡时 n_i=p_i。空穴是价电子填补空位形成的等效正电载流子。",
+      "difficulty": "基础",
+      "tags": ["本征半导体", "载流子"]
+    },
+    {
+      "id": "Q-CH01-0002",
+      "chapter": 1,
+      "section": "1.1",
+      "knowledge_card_id": "KC-01-01",
+      "type": "single",
+      "stem": "在硅中掺入五价元素磷后，半导体类型和多数载流子分别是？",
+      "options": [
+        { "key": "A", "text": "N 型，电子为多子" },
+        { "key": "B", "text": "N 型，空穴为多子" },
+        { "key": "C", "text": "P 型，电子为多子" },
+        { "key": "D", "text": "P 型，空穴为多子" }
+      ],
+      "answer": "A",
+      "explanation": "五价元素提供多余电子，形成 N 型半导体；电子为多数载流子，空穴为少数载流子。",
+      "difficulty": "基础",
+      "tags": ["杂质半导体", "N型"]
+    },
+    {
+      "id": "Q-CH01-0003",
+      "chapter": 1,
+      "section": "1.1",
+      "knowledge_card_id": "KC-01-01",
+      "type": "judge",
+      "stem": "空穴是价电子填补共价键空位形成的等效正电载流子，并非实际存在的自由正电荷粒子。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "A",
+      "explanation": "空穴描述价电子的集体运动效果，是等效正电载流子；不能把它理解为独立的自由正电荷粒子。",
+      "difficulty": "基础",
+      "tags": ["空穴", "载流子"]
+    },
+    {
+      "id": "Q-CH01-0004",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-02",
+      "type": "single",
+      "stem": "PN 结正向偏置时，内部发生的主要变化是？",
+      "options": [
+        { "key": "A", "text": "势垒升高，空间电荷区变宽" },
+        { "key": "B", "text": "势垒降低，空间电荷区变窄，扩散增强" },
+        { "key": "C", "text": "只有漂移电流，多子不扩散" },
+        { "key": "D", "text": "PN 结变成恒定线性电阻" }
+      ],
+      "answer": "B",
+      "explanation": "正偏削弱内建电场，势垒降低、空间电荷区变窄，多子扩散增强并形成较大正向电流；单向导电性是非线性，不是恒定电阻。",
+      "difficulty": "基础",
+      "tags": ["PN结", "正向偏置"]
+    },
+    {
+      "id": "Q-CH01-0005",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-02",
+      "type": "multiple",
+      "stem": "关于反向偏置的 PN 结，下列说法正确的有哪些？",
+      "options": [
+        { "key": "A", "text": "势垒升高，空间电荷区变宽" },
+        { "key": "B", "text": "少数载流子漂移形成很小的反向电流" },
+        { "key": "C", "text": "表现为高阻挡状态" },
+        { "key": "D", "text": "多子扩散形成很大的正向电流" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "反偏抬高势垒、展宽空间电荷区，呈现高阻；反向电流主要由少子漂移形成，数值很小。D 描述的是正偏扩散。",
+      "difficulty": "基础",
+      "tags": ["PN结", "反向偏置"]
+    },
+    {
+      "id": "Q-CH01-0006",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-02",
+      "type": "fill",
+      "stem": "PN 结正向偏置时，空间电荷区变____，有利于多数载流子扩散。",
+      "options": [],
+      "answer": ["窄", "变窄", "较窄"],
+      "explanation": "正向电压削弱内建电场，空间电荷区变窄、势垒降低。",
+      "difficulty": "基础",
+      "tags": ["PN结", "空间电荷区"]
+    },
+    {
+      "id": "Q-CH01-0007",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-03",
+      "type": "single",
+      "stem": "室温 27 ℃ 附近，PN 结的热电压 U_T 约为多少？",
+      "options": [
+        { "key": "A", "text": "0.7 V" },
+        { "key": "B", "text": "26 mV" },
+        { "key": "C", "text": "1.4 V" },
+        { "key": "D", "text": "26 V" }
+      ],
+      "answer": "B",
+      "explanation": "室温 27 ℃ 附近热电压 U_T≈26 mV。0.7 V 是硅二极管常用导通压降的工程估算，不是热电压。",
+      "difficulty": "基础",
+      "tags": ["热电压", "PN结"]
+    },
+    {
+      "id": "Q-CH01-0008",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-03",
+      "type": "multiple",
+      "stem": "关于理想 PN 结的伏安关系 i=I_S(e^(u/U_T)−1)，下列说法正确的有哪些？",
+      "options": [
+        { "key": "A", "text": "u 以 P 区为正是规定参考方向" },
+        { "key": "B", "text": "反偏且 |u|≫U_T 时，i 近似为 −I_S" },
+        { "key": "C", "text": "正偏且 u≫U_T 时，电流近似按指数增长" },
+        { "key": "D", "text": "能够完整描述反向击穿后的电流骤增" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "该式为理想 PN 结关系，参考方向为 P 端正、电流 P→N；反偏近似 −I_S，正偏近似指数增长。反向击穿段超出其适用范围。",
+      "difficulty": "中等",
+      "tags": ["PN结", "伏安关系"]
+    },
+    {
+      "id": "Q-CH01-0009",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-03",
+      "type": "fill",
+      "stem": "27 ℃ 时 PN 结热电压 U_T 约为____mV。",
+      "options": [],
+      "answer": ["26", "26mV", "26 mV"],
+      "explanation": "热电压 U_T=kT/q，室温约 26 mV，约 0.026 V。",
+      "difficulty": "基础",
+      "tags": ["热电压"]
+    },
+    {
+      "id": "Q-CH01-0010",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-03",
+      "type": "fill",
+      "stem": "PN 结正向偏置且 u≫U_T 时，正向电流随结电压近似按____规律增长。",
+      "options": [],
+      "answer": ["指数", "指数规律", "指数增长"],
+      "explanation": "正偏时 e^(u/U_T)≫1，i≈I_S e^(u/U_T)，所以电流近似按指数规律增长。",
+      "difficulty": "基础",
+      "tags": ["PN结", "伏安关系"]
+    },
+    {
+      "id": "Q-CH01-0011",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-04",
+      "type": "single",
+      "stem": "关于 PN 结的电击穿与热击穿，下列说法正确的是？",
+      "options": [
+        { "key": "A", "text": "电击穿一定造成永久损坏" },
+        { "key": "B", "text": "限于耗散功率时，电击穿可恢复；热击穿由过热造成永久损坏" },
+        { "key": "C", "text": "热击穿可通过立即反偏恢复" },
+        { "key": "D", "text": "只要反向电压超过阈值，普通二极管都应长期工作于击穿区" }
+      ],
+      "answer": "B",
+      "explanation": "电击穿在控制电流与耗散功率时可恢复；热击穿由过热引起，会造成永久损坏。普通二极管通常应避免进入击穿区。",
+      "difficulty": "中等",
+      "tags": ["反向击穿", "热击穿"]
+    },
+    {
+      "id": "Q-CH01-0012",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-04",
+      "type": "judge",
+      "stem": "PN 结正偏时扩散电容较大；反偏时势垒电容随反向电压变化而受到关注。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "A",
+      "explanation": "正偏时载流子积累使扩散电容较大；反偏时空间电荷层宽度随电压变化，势垒电容是主要受关注部分。",
+      "difficulty": "基础",
+      "tags": ["结电容", "扩散电容", "势垒电容"]
+    },
+    {
+      "id": "Q-CH01-0013",
+      "chapter": 1,
+      "section": "1.2",
+      "knowledge_card_id": "KC-01-04",
+      "type": "fill",
+      "stem": "普通二极管的反向电压超过击穿阈值后，反向电流会____。",
+      "options": [],
+      "answer": ["急剧增大", "急剧增加", "骤增", "迅速增大", "猛增"],
+      "explanation": "反向电压超过击穿阈值后反向电流骤增；是否损坏取决于电流、耗散功率和持续发热情况。",
+      "difficulty": "基础",
+      "tags": ["反向击穿"]
+    },
+    {
+      "id": "Q-CH01-0014",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-05",
+      "type": "single",
+      "stem": "温度升高时，半导体二极管的反向饱和电流通常如何变化？",
+      "options": [
+        { "key": "A", "text": "增大" },
+        { "key": "B", "text": "减小到零" },
+        { "key": "C", "text": "保持不变" },
+        { "key": "D", "text": "变为负值" }
+      ],
+      "answer": "A",
+      "explanation": "反向饱和电流由少数载流子形成，对温度敏感，温度升高时通常明显增大。",
+      "difficulty": "基础",
+      "tags": ["二极管", "温度影响"]
+    },
+    {
+      "id": "Q-CH01-0015",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-05",
+      "type": "multiple",
+      "stem": "关于半导体二极管的参数与工程估算，下列说法正确的有哪些？",
+      "options": [
+        { "key": "A", "text": "最高反向工作电压低于反向击穿电压，选型需留裕量" },
+        { "key": "B", "text": "额定正向电流和反向耐压等参数有测试条件" },
+        { "key": "C", "text": "0.7 V 是硅二极管常用的恒压降工程近似" },
+        { "key": "D", "text": "手册中的参数可以在任何电路条件下无条件套用" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "手册参数有测试条件，不能随意跨条件套用；0.7 V 只是硅管工程估算的典型导通压降；最高反向工作电压应留有裕量。",
+      "difficulty": "基础",
+      "tags": ["二极管", "参数", "温度影响"]
+    },
+    {
+      "id": "Q-CH01-0016",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-05",
+      "type": "fill",
+      "stem": "硅二极管正向导通时，常用恒压降模型近似其正向压降为____V。",
+      "options": [],
+      "answer": ["0.7", "0.7V", "0.70"],
+      "explanation": "工程估算常取硅管正向导通压降约 0.7 V，锗管约 0.3 V；这是近似值而非所有条件下的精确值。",
+      "difficulty": "基础",
+      "tags": ["二极管", "恒压降模型"]
+    },
+    {
+      "id": "Q-CH01-0017",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-06",
+      "type": "single",
+      "stem": "既要计入二极管导通后的等效电阻，又要描述电流增大引起的附加压降，较合适的直流模型是？",
+      "options": [
+        { "key": "A", "text": "理想模型" },
+        { "key": "B", "text": "恒压降模型" },
+        { "key": "C", "text": "折线模型" },
+        { "key": "D", "text": "只保留结电容的模型" }
+      ],
+      "answer": "C",
+      "explanation": "折线模型在恒压降基础上串入导通电阻，可反映电流增大时的附加压降；模型越复杂不一定越必要，要按精度需求选择。",
+      "difficulty": "基础",
+      "tags": ["二极管", "折线模型"]
+    },
+    {
+      "id": "Q-CH01-0018",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-06",
+      "type": "multiple",
+      "stem": "关于二极管模型的选用与适用条件，下列说法正确的有哪些？",
+      "options": [
+        { "key": "A", "text": "外电路电压远大于二极管压降时可用理想模型作粗略分析" },
+        { "key": "B", "text": "恒压降模型可计入硅管约 0.7 V 的导通压降" },
+        { "key": "C", "text": "小信号模型用于 Q 点处微小交流变化，且二极管始终导通" },
+        { "key": "D", "text": "折线模型在所有情况下都比其他模型更精确、更好用" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "模型应依精度与信号幅度选用；折线模型参数需由实际特性确定，并不存在任何情况下都最优。小信号模型只适用于 Q 点附近微小变化。",
+      "difficulty": "中等",
+      "tags": ["二极管", "模型选用"]
+    },
+    {
+      "id": "Q-CH01-0019",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-06",
+      "type": "fill",
+      "stem": "判断二极管通断时，常先把它断开，求其两端的____电压，再与死区或导通阈值比较。",
+      "options": [],
+      "answer": ["开路等效", "开路", "戴维南等效", "开路等效电压"],
+      "explanation": "先断开二极管求开路电压 U_OC，再与导通阈值比较；最后要检查导通/截止假设是否与电流、电压方向自洽。",
+      "difficulty": "基础",
+      "tags": ["二极管", "通断判断"]
+    },
+    {
+      "id": "Q-CH01-0020",
+      "chapter": 1,
+      "section": "1.3",
+      "knowledge_card_id": "KC-01-06",
+      "type": "fill",
+      "stem": "二极管正向小信号动态电阻 r_d≈U_T/I_DQ；静态电流增大时，r_d 会____。",
+      "options": [],
+      "answer": ["减小", "变小", "降低", "减少"],
+      "explanation": "r_d 与 I_DQ 近似成反比，静态电流增大时动态电阻减小，但大信号下不能继续用该小信号近似。",
+      "difficulty": "基础",
+      "tags": ["二极管", "动态电阻"]
+    },
+    {
+      "id": "Q-CH01-0021",
+      "chapter": 1,
+      "section": "1.4",
+      "knowledge_card_id": "KC-01-07",
+      "type": "single",
+      "stem": "二极管桥式整流后的输出通常是什么？若要得到平滑稳定的直流，还需要什么环节？",
+      "options": [
+        { "key": "A", "text": "平滑恒定的直流，无需其他环节" },
+        { "key": "B", "text": "单向脉动电压，还需滤波与稳压" },
+        { "key": "C", "text": "纯交流正弦波，只需放大" },
+        { "key": "D", "text": "频率完全不变的交流方波" }
+      ],
+      "answer": "B",
+      "explanation": "整流只把交流变为单向脉动电压，仍有纹波；平滑稳定还需滤波减小纹波、稳压抑制输入与负载变化。",
+      "difficulty": "基础",
+      "tags": ["整流", "滤波", "稳压"]
+    },
+    {
+      "id": "Q-CH01-0022",
+      "chapter": 1,
+      "section": "1.4",
+      "knowledge_card_id": "KC-01-07",
+      "type": "fill",
+      "stem": "二极管整流电路利用的是 PN 结的____特性。",
+      "options": [],
+      "answer": ["单向导电", "单向导电性", "单向导电特性"],
+      "explanation": "PN 结正偏低阻导通、反偏高阻截止，利用这一单向导电性可把交流变为单向脉动。",
+      "difficulty": "基础",
+      "tags": ["二极管", "整流"]
+    },
+    {
+      "id": "Q-CH01-0023",
+      "chapter": 1,
+      "section": "1.4",
+      "knowledge_card_id": "KC-01-07",
+      "type": "fill",
+      "stem": "二极管限幅电路利用二极管何时导通，将输出电压限制在某个____附近。",
+      "options": [],
+      "answer": ["参考电平", "参考电压", "基准电平", "阈值电平"],
+      "explanation": "限幅电路通过二极管在输入越过阈值时导通，将输出限制在参考电平或参考源决定的电平附近；需同时看二极管方向和参考源。",
+      "difficulty": "基础",
+      "tags": ["限幅电路", "二极管应用"]
+    },
+    {
+      "id": "Q-CH01-0024",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-08",
+      "type": "single",
+      "stem": "硅稳压二极管正常工作时，应使其工作在下列哪个区域？",
+      "options": [
+        { "key": "A", "text": "正向导通区" },
+        { "key": "B", "text": "反向截止区" },
+        { "key": "C", "text": "反向击穿区" },
+        { "key": "D", "text": "放大区" }
+      ],
+      "answer": "C",
+      "explanation": "稳压管专门利用反向电击穿区陡峭的伏安特性稳压，必须反向连接，并把电流限制在 I_Z(min)~I_ZM 之间。",
+      "difficulty": "基础",
+      "tags": ["稳压二极管", "反向击穿"]
+    },
+    {
+      "id": "Q-CH01-0025",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-08",
+      "type": "multiple",
+      "stem": "关于硅稳压管限流电阻的作用和选择，下列说法正确的有哪些？",
+      "options": [
+        { "key": "A", "text": "把稳压管电流限制在最小稳定电流与最大允许电流之间" },
+        { "key": "B", "text": "承受输入电压变化带来的电流变化" },
+        { "key": "C", "text": "承受负载电流变化，维持稳压管工作电流在规定范围" },
+        { "key": "D", "text": "使稳压管正向导通，以便输出稳定电压" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "限流电阻串联在输入与稳压管之间，既要限制电流又要吸收输入、负载变化；稳压管应反向工作，不是正向导通。",
+      "difficulty": "基础",
+      "tags": ["稳压二极管", "限流电阻"]
+    },
+    {
+      "id": "Q-CH01-0026",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-08",
+      "type": "fill",
+      "stem": "稳压管动态电阻 r_z=ΔU_Z/ΔI_Z；工作电流较大时，r_z 通常更____。",
+      "options": [],
+      "answer": ["小", "较小", "小一些", "低"],
+      "explanation": "稳压管在较大工作电流下伏安曲线更陡，动态电阻 r_z 较小，稳压效果更好，但不得超过最大允许电流和功耗。",
+      "difficulty": "基础",
+      "tags": ["稳压二极管", "动态电阻"]
+    },
+    {
+      "id": "Q-CH01-0027",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-08",
+      "type": "fill",
+      "stem": "简单稳压管电路的负载电流变化过大时，稳压管可能退出正常稳压区，导致输出电压难以____。",
+      "options": [],
+      "answer": ["稳定", "保持稳定", "维持稳定"],
+      "explanation": "限流电阻和稳压管电流范围有限；负载电流太大或太小都可能使稳压管离开指定工作区，因此简单稳压电路适用于负载变化不大的场合。",
+      "difficulty": "中等",
+      "tags": ["稳压二极管", "稳压电路"]
+    },
+    {
+      "id": "Q-CH01-0028",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-09",
+      "type": "single",
+      "stem": "变容二极管用作压控电容时，应工作在下列哪种偏置？",
+      "options": [
+        { "key": "A", "text": "正向偏置" },
+        { "key": "B", "text": "反向偏置" },
+        { "key": "C", "text": "零偏置且无直流通路" },
+        { "key": "D", "text": "任意超过额定电压的击穿区" }
+      ],
+      "answer": "B",
+      "explanation": "变容二极管在反向偏置下反向电阻大，结电容随反向电压变化，用作压控电容；必须在允许的反向偏压范围内使用。",
+      "difficulty": "基础",
+      "tags": ["变容二极管", "电调谐"]
+    },
+    {
+      "id": "Q-CH01-0029",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-09",
+      "type": "fill",
+      "stem": "在允许范围内，变容二极管的反向偏置电压增大时，其结电容通常____。",
+      "options": [],
+      "answer": ["减小", "变小", "降低", "减少"],
+      "explanation": "反偏增大使耗尽层展宽，等效极板间距增大，结电容通常减小；C–U 关系是非线性的。",
+      "difficulty": "基础",
+      "tags": ["变容二极管", "结电容"]
+    },
+    {
+      "id": "Q-CH01-0030",
+      "chapter": 1,
+      "section": "1.5",
+      "knowledge_card_id": "KC-01-09",
+      "type": "fill",
+      "stem": "变容二极管通过改变反向偏压来改变结电容，从而改变 LC 回路的____频率。",
+      "options": [],
+      "answer": ["谐振", "振荡", "固有", "调谐"],
+      "explanation": "变容二极管作为 LC 回路的压控电容，改变反偏即改变结电容，从而改变谐振频率；需注意隔直与耦合，防止偏压被短路。",
+      "difficulty": "中等",
+      "tags": ["变容二极管", "LC回路"]
+    }
+  ]
+}
