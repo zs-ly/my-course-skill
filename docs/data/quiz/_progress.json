@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "status": "in_progress",
   "target_total": 600,
-  "total_written": 440,
+  "total_written": 540,
   "completed_chapters": [
     1,
     2,
@@ -11,12 +11,12 @@
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10
   ],
   "in_progress_chapters": [],
   "pending_chapters": [
-    9,
-    10,
     11
   ],
   "counts": {
@@ -28,8 +28,8 @@
     "6": 50,
     "7": 50,
     "8": 50,
-    "9": 0,
-    "10": 0,
+    "9": 50,
+    "10": 50,
     "11": 0
   },
   "batches": [
@@ -96,9 +96,27 @@
         7,
         8
       ]
+    },
+    {
+      "at": "2026-12-26T10:49:30.278Z",
+      "action": "chapter-batch",
+      "note": "第9–10章 AI 自拟自测题各 50 题，已通过校验。",
+      "total_after": 540,
+      "completed_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     }
   ],
-  "updated_at": "2026-12-26T10:49:26.925Z",
-  "notes": "第7–8章 AI 自拟自测题各 50 题，已通过校验。",
+  "updated_at": "2026-12-26T10:49:30.491Z",
+  "notes": "第9–10章 AI 自拟自测题各 50 题，已通过校验。",
   "questions_sha256": "C74EC3B0391C878B2F415D3885693DF4CBB4A7B4DAA3B86D8BB3E5A316574AA2"
 }

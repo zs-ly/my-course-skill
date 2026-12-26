@@ -620,7 +620,12 @@
         "CH10-EX-003",
         "CH10-PR-001"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH10-0001",
+        "Q-CH10-0002",
+        "Q-CH10-0003",
+        "Q-CH10-0004"
+      ]
     },
     {
       "id": "C-13",
@@ -666,7 +671,12 @@
         "CH09-PR-002",
         "CH09-PR-003"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH09-0001",
+        "Q-CH09-0002",
+        "Q-CH09-0003",
+        "Q-CH09-0004"
+      ]
     },
     {
       "id": "C-14",
@@ -712,7 +722,12 @@
         "CH09-PR-003",
         "CH09-PR-006"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH09-0001",
+        "Q-CH09-0002",
+        "Q-CH09-0003",
+        "Q-CH09-0004"
+      ]
     },
     {
       "id": "C-15",
