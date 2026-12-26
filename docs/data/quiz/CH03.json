@@ -1,0 +1,800 @@
+{
+  "schema_version": "1.0",
+  "chapter": 3,
+  "title": "场效应管及其放大电路",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "count": 50,
+  "questions": [
+    {
+      "id": "Q-CH03-0001",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "single",
+      "stem": "N 沟道结型场效应管中，栅源反向电压的绝对值增大时，下列变化顺序正确的是？",
+      "options": [
+        { "key": "A", "text": "耗尽层变窄→沟道变宽→漏极电流增大" },
+        { "key": "B", "text": "栅极电流增大→漏极电流增大" },
+        { "key": "C", "text": "沟道变宽→漏极电流减小" },
+        { "key": "D", "text": "耗尽层展宽→沟道变窄→漏极电流减小" }
+      ],
+      "answer": "D",
+      "explanation": "JFET 靠反偏栅—沟道 PN 结的电场控制耗尽层宽度：反偏增大使耗尽层向沟道扩展、沟道变窄，漏极电流减小。它是电压控制器件，不能用栅极电流作为控制量。",
+      "difficulty": "基础",
+      "tags": ["JFET", "电压控制", "沟道"]
+    },
+    {
+      "id": "Q-CH03-0002",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "single",
+      "stem": "N 沟道 JFET 输出特性中，i_D 近似不随 u_DS 变化、并主要受 u_GS 控制的区域是？",
+      "options": [
+        { "key": "A", "text": "恒流区" },
+        { "key": "B", "text": "可变电阻区" },
+        { "key": "C", "text": "截止区" },
+        { "key": "D", "text": "正向导通区" }
+      ],
+      "answer": "A",
+      "explanation": "恒流区（也称饱和区或放大区）内 i_D 主要由 u_GS 决定；低 u_DS 时为可变电阻区，i_D≈0 时为截止区。",
+      "difficulty": "基础",
+      "tags": ["JFET", "输出特性", "恒流区"]
+    },
+    {
+      "id": "Q-CH03-0003",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "single",
+      "stem": "关于结型场效应管的器件类型和导电特点，下列说法正确的是？",
+      "options": [
+        { "key": "A", "text": "双极型电流控制器件，电子和空穴同时参与导电" },
+        { "key": "B", "text": "单极型电流控制器件，输入电阻很低" },
+        { "key": "C", "text": "单极型电压控制器件，主要靠多数载流子导电" },
+        { "key": "D", "text": "双极型电压控制器件，栅极电流很大" }
+      ],
+      "answer": "C",
+      "explanation": "JFET 属于单极型电压控制器件，靠反偏栅源电压产生的电场控制沟道导电能力，工作时仅多数载流子导电。",
+      "difficulty": "基础",
+      "tags": ["JFET", "单极型", "电压控制"]
+    },
+    {
+      "id": "Q-CH03-0004",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "single",
+      "stem": "N 沟道 JFET 的转移特性中，当 U_GS 等于夹断电压 U_GS(off) 时，漏极电流 i_D 约为？",
+      "options": [
+        { "key": "A", "text": "I_DSS" },
+        { "key": "B", "text": "0" },
+        { "key": "C", "text": "2I_DSS" },
+        { "key": "D", "text": "I_DSS/2" }
+      ],
+      "answer": "B",
+      "explanation": "U_GS(off) 是夹断电压，此时沟道被耗尽层夹断，i_D≈0；U_GS=0 时对应的电流才是 I_DSS。",
+      "difficulty": "中等",
+      "tags": ["JFET", "转移特性", "夹断电压"]
+    },
+    {
+      "id": "Q-CH03-0005",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "multiple",
+      "stem": "关于 N 沟道 JFET 的输出特性及其工作区，下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "u_DS 很小、i_D 随 u_DS 近似线性变化的区域是可变电阻区" },
+        { "key": "B", "text": "恒流区内 i_D 主要受 u_GS 控制，u_DS 变化的影响很小" },
+        { "key": "C", "text": "U_GS 达到或超过夹断电压时，i_D≈0，管子进入截止区" },
+        { "key": "D", "text": "截止区内栅极电流很大，所以 i_D≈0" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "截止区中 i_D≈0 的原因是沟道被夹断，而不是栅极电流大；JFET 的栅极电流很小，不能用它作为控制量。",
+      "difficulty": "中等",
+      "tags": ["JFET", "工作区", "输出特性"]
+    },
+    {
+      "id": "Q-CH03-0006",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "fill",
+      "stem": "N 沟道 JFET 用于放大时，栅源 PN 结应处于____偏置，以保持很小的栅极电流和较高的输入电阻。",
+      "options": [],
+      "answer": ["反向", "反偏", "反向偏置", "反偏置"],
+      "explanation": "放大工作时栅源 PN 结需反向偏置；若正偏，栅极电流会显著增大，输入电阻下降并影响高输入电阻特性。",
+      "difficulty": "基础",
+      "tags": ["JFET", "栅源偏置"]
+    },
+    {
+      "id": "Q-CH03-0007",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "fill",
+      "stem": "N 沟道 JFET 的 U_GS 从 0 变为负值时，漏极电流 I_D 将____。",
+      "options": [],
+      "answer": ["减小", "变小", "下降", "降低"],
+      "explanation": "U_GS 变负使栅源反偏增强、耗尽层展宽、沟道变窄，因此 I_D 减小；当 U_GS 达到 U_GS(off) 时 I_D≈0。",
+      "difficulty": "中等",
+      "tags": ["JFET", "栅源电压"]
+    },
+    {
+      "id": "Q-CH03-0008",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "fill",
+      "stem": "以 u_DS 为横坐标、i_D 为纵坐标，取不同 u_GS 得到的一族曲线称为 JFET 的____。",
+      "options": [],
+      "answer": ["输出特性", "输出", "漏极输出特性", "输出伏安特性"],
+      "explanation": "输出特性反映不同 u_GS 下 i_D 与 u_DS 的关系；由恒流区内不同 u_GS 对应的 i_D 描点，可转换得到转移特性。",
+      "difficulty": "中等",
+      "tags": ["JFET", "输出特性", "转移特性"]
+    },
+    {
+      "id": "Q-CH03-0009",
+      "chapter": 3,
+      "section": "3.1",
+      "knowledge_card_id": "KC-03-01",
+      "type": "fill",
+      "stem": "某 N 沟道 JFET 的 I_DSS=8 mA，U_GS(off)=−4 V。U_GS=−2 V、U_DS 足够大时，忽略沟道长度调制，I_D=____mA。",
+      "options": [],
+      "answer": ["2", "2mA", "2 mA", "2.0"],
+      "explanation": "耗尽型/JFET 的平方律为 I_D=I_DSS(1−U_GS/U_GS(off))^2，代入得 8×(1−0.5)^2=2 mA；U_DS 足够大保证工作在恒流区。",
+      "difficulty": "综合",
+      "tags": ["JFET", "平方律", "静态电流"]
+    },
+    {
+      "id": "Q-CH03-0010",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "single",
+      "stem": "与结型场效应管相比，MOSFET 的栅极与沟道之间的主要特点是？",
+      "options": [
+        { "key": "A", "text": "栅极与沟道直接以 PN 结相连，栅极电流很大" },
+        { "key": "B", "text": "没有绝缘层，输入电阻与 JFET 相同" },
+        { "key": "C", "text": "栅极与沟道短接，只能形成一条导电沟道" },
+        { "key": "D", "text": "栅极通过绝缘层与沟道隔离，直流输入电阻极高，栅极电流几乎为零" }
+      ],
+      "answer": "D",
+      "explanation": "MOSFET 栅极下有绝缘层，栅极直流电流几乎为零，输入电阻极高；这也带来静电易损伤、栅极不能悬空等问题。",
+      "difficulty": "基础",
+      "tags": ["MOSFET", "绝缘栅", "输入电阻"]
+    },
+    {
+      "id": "Q-CH03-0011",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "single",
+      "stem": "N 沟道增强型 MOSFET 在 U_GS=0 时的导电状态是？",
+      "options": [
+        { "key": "A", "text": "没有导电沟道，i_D≈0" },
+        { "key": "B", "text": "已有较强导电沟道，i_D=I_DSS" },
+        { "key": "C", "text": "沟道最宽，i_D 最大" },
+        { "key": "D", "text": "栅源 PN 结正偏，i_D 很大" }
+      ],
+      "answer": "A",
+      "explanation": "增强型 MOSFET 在 U_GS=0 时没有导电沟道，必须使 U_GS 超过开启电压 U_GS(th) 后才形成沟道；这是它区别于耗尽型的关键。",
+      "difficulty": "基础",
+      "tags": ["MOSFET", "增强型", "零栅压"]
+    },
+    {
+      "id": "Q-CH03-0012",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "single",
+      "stem": "N 沟道耗尽型 MOSFET 与增强型 MOSFET 的关键区别是？",
+      "options": [
+        { "key": "A", "text": "耗尽型栅极没有绝缘层，增强型有绝缘层" },
+        { "key": "B", "text": "耗尽型栅源电压只能为正，增强型只能为负" },
+        { "key": "C", "text": "耗尽型在 U_GS=0 时已有导电沟道，增强型在 U_GS=0 时没有导电沟道" },
+        { "key": "D", "text": "耗尽型是双极型器件，增强型是单极型器件" }
+      ],
+      "answer": "C",
+      "explanation": "耗尽型在 U_GS=0 时已存在导电沟道，U_GS 可正可负；增强型在 U_GS=0 时无沟道，需超过开启电压才能导通。两者栅极均为绝缘栅。",
+      "difficulty": "基础",
+      "tags": ["MOSFET", "增强型", "耗尽型"]
+    },
+    {
+      "id": "Q-CH03-0013",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "single",
+      "stem": "N 沟道增强型 MOSFET 的开启电压 U_GS(th)=+2 V。当 U_GS=+1 V、U_DS 足够大时，该管处于？",
+      "options": [
+        { "key": "A", "text": "恒流区，i_D 由平方律确定" },
+        { "key": "B", "text": "截止状态，i_D≈0" },
+        { "key": "C", "text": "可变电阻区，i_D 随 U_DS 线性增大" },
+        { "key": "D", "text": "栅源 PN 结正偏导通" }
+      ],
+      "answer": "B",
+      "explanation": "U_GS=1 V 小于开启电压 2 V，尚未形成导电沟道，i_D≈0；增强型管不能用耗尽型的零偏沟道概念判断。",
+      "difficulty": "中等",
+      "tags": ["MOSFET", "开启电压", "截止区"]
+    },
+    {
+      "id": "Q-CH03-0014",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "multiple",
+      "stem": "关于 MOSFET 的使用注意事项，下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "栅极直流电流几乎为零，因此栅极可以长期悬空" },
+        { "key": "B", "text": "栅极绝缘层很薄，静电感应积累的电荷可能使栅极击穿，取放和焊接时应采取防静电措施" },
+        { "key": "C", "text": "即使栅极直流电流为零，也应为栅极提供直流通路，避免栅极悬空导致电位不确定" },
+        { "key": "D", "text": "栅源电压和漏源电压不得超过器件规定的极限值" }
+      ],
+      "answer": ["B", "C", "D"],
+      "explanation": "栅极悬空时电荷无法泄放，电位不定且易因感应过压而击穿；应做静电防护、保证栅极直流通路，并遵守栅源和漏源耐压限制。",
+      "difficulty": "中等",
+      "tags": ["MOSFET", "静电防护", "使用注意"]
+    },
+    {
+      "id": "Q-CH03-0015",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "judge",
+      "stem": "P 沟道增强型 MOSFET 在 U_GS 为负值、且 |U_GS| 大于开启电压的绝对值时，可形成导电沟道。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "A",
+      "explanation": "P 沟道增强型需使 U_GS 比开启电压更负（|U_GS|>|U_GS(th)|）才能形成沟道，偏置电压的极性随沟道类型而变。",
+      "difficulty": "综合",
+      "tags": ["MOSFET", "P沟道", "开启电压"]
+    },
+    {
+      "id": "Q-CH03-0016",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "fill",
+      "stem": "MOSFET 的栅极与沟道之间有一层____，因此栅极直流电流几乎为零。",
+      "options": [],
+      "answer": ["绝缘层", "绝缘介质", "氧化层", "氧化物绝缘层"],
+      "explanation": "MOS 结构中栅极被绝缘层（通常为二氧化硅）与沟道隔离，直流栅极电流几乎为零，输入电阻极高；但栅极仍不能悬空。",
+      "difficulty": "基础",
+      "tags": ["MOSFET", "绝缘栅"]
+    },
+    {
+      "id": "Q-CH03-0017",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "fill",
+      "stem": "N 沟道增强型 MOSFET 只有在 U_GS 大于____时，才会形成导电沟道。",
+      "options": [],
+      "answer": ["开启电压", "开启电压 U_GS(th)", "U_GS(th)", "阈值电压"],
+      "explanation": "增强型管的开启电压 U_GS(th) 为正值；U_GS 超过它后沟道才形成，并需使 U_DS 满足恒流区条件。",
+      "difficulty": "中等",
+      "tags": ["MOSFET", "增强型", "开启电压"]
+    },
+    {
+      "id": "Q-CH03-0018",
+      "chapter": 3,
+      "section": "3.2",
+      "knowledge_card_id": "KC-03-02",
+      "type": "fill",
+      "stem": "N 沟道耗尽型 MOSFET 的 I_DSS=4 mA、U_GS(off)=−2 V。若 U_GS=+1 V 且 U_DS 足够大、未超过额定值，则 I_D=____mA。",
+      "options": [],
+      "answer": ["9", "9mA", "9 mA", "9.0"],
+      "explanation": "耗尽型在 U_GS>0 时沟道进一步增强，仍可用 I_D=I_DSS(1−U_GS/U_GS(off))^2：4×(1+0.5)^2=9 mA；实际使用时还需检查栅源耐压与功耗。",
+      "difficulty": "综合",
+      "tags": ["MOSFET", "耗尽型", "平方律"]
+    },
+    {
+      "id": "Q-CH03-0019",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "single",
+      "stem": "场效应管的跨导 g_m=Δi_D/Δu_GS 是在下列哪个量保持不变的条件下定义的？",
+      "options": [
+        { "key": "A", "text": "u_GS" },
+        { "key": "B", "text": "i_D" },
+        { "key": "C", "text": "开启电压 U_GS(th)" },
+        { "key": "D", "text": "u_DS" }
+      ],
+      "answer": "D",
+      "explanation": "跨导定义为 u_DS 恒定时漏极电流变化量与栅源电压变化量之比，表示栅源电压对漏极电流的控制能力。",
+      "difficulty": "基础",
+      "tags": ["FET参数", "跨导"]
+    },
+    {
+      "id": "Q-CH03-0020",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "single",
+      "stem": "关于 FET 的低频小信号模型，下列说法正确的是？",
+      "options": [
+        { "key": "A", "text": "栅源之间近似开路，漏源之间为 g_m u_gs 受控电流源与 r_ds 并联" },
+        { "key": "B", "text": "栅源之间为低阻二极管，漏源之间为纯电阻" },
+        { "key": "C", "text": "模型中不含受控源，只有一个输出电容" },
+        { "key": "D", "text": "该模型适用于大信号摆幅下的任意工作点" }
+      ],
+      "answer": "A",
+      "explanation": "低频时栅极电流近似为零，栅源间近似开路；漏源间用 g_m u_gs 受控电流源并联 r_ds 描述。模型只在 Q 点附近微小变化时成立。",
+      "difficulty": "中等",
+      "tags": ["FET参数", "小信号模型"]
+    },
+    {
+      "id": "Q-CH03-0021",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "single",
+      "stem": "某 N 沟道 JFET 的 I_DSS=4 mA、U_GS(off)=−2 V，工作在恒流区且 I_D=1 mA。该 Q 点处的跨导 g_m 约为？",
+      "options": [
+        { "key": "A", "text": "0.5 mS" },
+        { "key": "B", "text": "1 mS" },
+        { "key": "C", "text": "2 mS" },
+        { "key": "D", "text": "4 mS" }
+      ],
+      "answer": "C",
+      "explanation": "g_m=2√(I_DSS I_D)/|U_GS(off)|=2√(4×1) mA/2 V=2 mS；也可先由平方律得 U_GS=−1 V，再对电流方程求导。",
+      "difficulty": "综合",
+      "tags": ["JFET", "跨导", "静态工作点"]
+    },
+    {
+      "id": "Q-CH03-0022",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "multiple",
+      "stem": "关于 FET 的跨导 g_m 与输出电阻 r_ds，下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "g_m 表示 u_DS 恒定时栅源电压对漏极电流的控制能力" },
+        { "key": "B", "text": "g_m 的大小随静态工作点不同而改变" },
+        { "key": "C", "text": "r_ds=Δu_DS/Δi_D，反映沟道长度调制造成的有限输出电阻" },
+        { "key": "D", "text": "r_ds 越大，恒流特性越差，输出电阻越小" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "g_m 由 Q 点决定，不同工作点的跨导不同；r_ds 越大说明恒流特性越好、输出电阻越大，D 的说法正好相反。",
+      "difficulty": "中等",
+      "tags": ["FET参数", "跨导", "r_ds"]
+    },
+    {
+      "id": "Q-CH03-0023",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "judge",
+      "stem": "FET 的极间电容在高频时会起作用，因此高频分析不能一律忽略它们。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "A",
+      "explanation": "低频小信号模型可忽略极间电容；频率升高后，极间电容的分流和反馈作用明显，会限制放大电路的高频响应。",
+      "difficulty": "基础",
+      "tags": ["FET参数", "极间电容", "高频"]
+    },
+    {
+      "id": "Q-CH03-0024",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "fill",
+      "stem": "跨导 g_m 的定义式为 g_m=Δi_D/Δu_GS，定义时要求____保持不变。",
+      "options": [],
+      "answer": ["u_DS", "uDS", "U_DS", "漏源电压"],
+      "explanation": "求跨导时保持 u_DS 不变，考察 u_GS 的微小变化对 i_D 的控制作用；g_m 随 Q 点不同而变。",
+      "difficulty": "基础",
+      "tags": ["FET参数", "跨导"]
+    },
+    {
+      "id": "Q-CH03-0025",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "fill",
+      "stem": "低频小信号模型中，FET 的栅源之间近似为____，漏源之间为 g_m u_gs 受控电流源与 r_ds 的并联。",
+      "options": [],
+      "answer": ["开路", "断路", "开路状态", "无穷大电阻"],
+      "explanation": "栅极近似不取电流，输入电阻极大，低频模型中把栅源间视为开路；跨导作用由漏源间的受控电流源表示。",
+      "difficulty": "中等",
+      "tags": ["FET参数", "小信号模型", "输入电阻"]
+    },
+    {
+      "id": "Q-CH03-0026",
+      "chapter": 3,
+      "section": "3.3",
+      "knowledge_card_id": "KC-03-03",
+      "type": "fill",
+      "stem": "N 沟道增强型 MOSFET 的 U_GS(th)=2 V，静态时 U_GS=4 V、I_D=2 mA，且工作在恒流区。其低频跨导 g_m=____mA/V。",
+      "options": [],
+      "answer": ["2", "2mA/V", "2 mS", "2mS"],
+      "explanation": "增强型 MOSFET 在恒流区有 g_m=2I_D/(U_GS−U_GS(th))=2×2 mA/(4−2)V=2 mA/V（即 2 mS）。",
+      "difficulty": "中等",
+      "tags": ["MOSFET", "跨导", "增强型"]
+    },
+    {
+      "id": "Q-CH03-0027",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "single",
+      "stem": "N 沟道 JFET 采用自给偏压时，忽略栅极电流，其栅源电压 U_GS 的表达式是？",
+      "options": [
+        { "key": "A", "text": "U_GS=+I_D R_S" },
+        { "key": "B", "text": "U_GS=V_DD−I_D R_D" },
+        { "key": "C", "text": "U_GS=−I_D R_S" },
+        { "key": "D", "text": "U_GS=I_D(R_D+R_S)" }
+      ],
+      "answer": "C",
+      "explanation": "栅极经 R_G 接地，栅极电流≈0，故 U_G≈0；源极电位 U_S=I_D R_S，所以 U_GS=U_G−U_S=−I_D R_S，形成负栅压。",
+      "difficulty": "基础",
+      "tags": ["FET偏置", "自给偏压"]
+    },
+    {
+      "id": "Q-CH03-0028",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "single",
+      "stem": "自给偏压电路中，栅极电阻 R_G 通常取得很大，其主要作用是？",
+      "options": [
+        { "key": "A", "text": "提供很大的静态栅极电流" },
+        { "key": "B", "text": "为栅极提供直流通路，同时减轻对输入信号源的负载，提高输入电阻" },
+        { "key": "C", "text": "减小源极电阻上的直流压降" },
+        { "key": "D", "text": "使栅源电压始终为零" }
+      ],
+      "answer": "B",
+      "explanation": "FET 栅极电流极小，但栅极必须有直流通路；R_G 取大值可使其对输入信号的分流作用很小，从而提高放大器输入电阻。",
+      "difficulty": "基础",
+      "tags": ["FET偏置", "栅极电阻", "输入电阻"]
+    },
+    {
+      "id": "Q-CH03-0029",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "single",
+      "stem": "用分压式偏置使 N 沟道增强型 MOSFET 工作在恒流区，下列条件中必须满足的是？",
+      "options": [
+        { "key": "A", "text": "U_GS=0" },
+        { "key": "B", "text": "U_GS<0" },
+        { "key": "C", "text": "U_GS>0，且 U_DS=0" },
+        { "key": "D", "text": "U_GS>U_GS(th)>0，且 U_DS 足够大以满足恒流区条件" }
+      ],
+      "answer": "D",
+      "explanation": "N 沟道增强型须加正栅压并超过开启电压才能形成沟道；同时 U_DS 应满足恒流区条件，否则不能作为线性放大使用。",
+      "difficulty": "中等",
+      "tags": ["FET偏置", "增强型", "静态工作点"]
+    },
+    {
+      "id": "Q-CH03-0030",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "single",
+      "stem": "某 N 沟道 JFET 共源放大电路 V_DD=12 V，R_D=2 kΩ，R_S=1 kΩ，测得静态 I_D=2 mA。其静态 U_DS 为？",
+      "options": [
+        { "key": "A", "text": "4 V" },
+        { "key": "B", "text": "6 V" },
+        { "key": "C", "text": "8 V" },
+        { "key": "D", "text": "10 V" }
+      ],
+      "answer": "B",
+      "explanation": "由漏源回路 U_DS=V_DD−I_D(R_D+R_S)=12 V−2 mA×(2 kΩ+1 kΩ)=6 V。",
+      "difficulty": "中等",
+      "tags": ["FET偏置", "静态工作点", "共源"]
+    },
+    {
+      "id": "Q-CH03-0031",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "multiple",
+      "stem": "关于 N 沟道 JFET 的自给偏压、分压式偏压和增强型 MOSFET 的偏置，下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "自给偏压利用源极电阻 R_S 上的压降建立 U_GS<0，适用于零栅压已有沟道的耗尽型器件/JFET" },
+        { "key": "B", "text": "分压式偏置中 U_GS=U_G−I_D R_S，配合栅极分压可使 N 沟道耗尽型器件获得正或负的 U_GS" },
+        { "key": "C", "text": "增强型 MOSFET 需外加栅极偏置使 U_GS 超过开启电压，不能直接照搬零栅压有沟道的耗尽型偏置" },
+        { "key": "D", "text": "自给偏压中 R_S 越大越好，不会影响 Q 点和电源电压裕量" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "R_S 过大会使 U_DS 过小甚至进入可变电阻区，故需兼顾 Q 点和输出摆幅；增强型必须外加栅压使其超过开启电压。",
+      "difficulty": "综合",
+      "tags": ["FET偏置", "自给偏压", "分压式偏压"]
+    },
+    {
+      "id": "Q-CH03-0032",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "fill",
+      "stem": "N 沟道 JFET 自给偏压电路中，若 R_S=1 kΩ、I_D=2 mA，且栅极电流可忽略，则 U_GS≈____V。",
+      "options": [],
+      "answer": ["-2", "−2", "-2 V", "−2 V"],
+      "explanation": "U_GS=−I_D R_S=−2 mA×1 kΩ=−2 V；此负栅压由源极电阻的直流压降自动建立。",
+      "difficulty": "基础",
+      "tags": ["FET偏置", "自给偏压", "栅源电压"]
+    },
+    {
+      "id": "Q-CH03-0033",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "fill",
+      "stem": "场效应管放大电路设置静态工作点时，应使漏源电压 U_DS 处于____区，以保证线性放大所需的工作条件。",
+      "options": [],
+      "answer": ["恒流", "恒流区", "饱和区", "放大区"],
+      "explanation": "FET 要作线性放大，除 U_GS 极性合适外，U_DS 还需足够大以进入恒流区（也常称饱和区或放大区），避免截止或可变电阻区带来的非线性。",
+      "difficulty": "中等",
+      "tags": ["FET偏置", "静态工作点", "恒流区"]
+    },
+    {
+      "id": "Q-CH03-0034",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-04",
+      "type": "fill",
+      "stem": "N 沟道 JFET 的 I_DSS=4 mA、U_GS(off)=−4 V，采用自给偏压且 R_S=1 kΩ，设管子工作在恒流区。忽略栅极电流，取满足 U_GS(off)<U_GS≤0 的解，静态电流 I_D≈____mA（保留两位小数）。",
+      "options": [],
+      "answer": ["1.53", "1.53mA", "1.53 mA", "1.528"],
+      "explanation": "U_GS=−I_D R_S=−I_D（I_D 以 mA、R_S 以 kΩ 计），代入 I_D=I_DSS(1−U_GS/U_GS(off))^2 得 I_D=4(1−I_D/4)^2；取合理根 I_D≈1.53 mA，对应 U_GS≈−1.53 V。",
+      "difficulty": "综合",
+      "tags": ["FET偏置", "自给偏压", "平方律"]
+    },
+    {
+      "id": "Q-CH03-0035",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "single",
+      "stem": "不计 r_ds 和极间电容时，场效应管共源放大电路的输入电阻 R_i 近似等于？",
+      "options": [
+        { "key": "A", "text": "R_G" },
+        { "key": "B", "text": "R_D" },
+        { "key": "C", "text": "R_D∥R_L" },
+        { "key": "D", "text": "1/g_m" }
+      ],
+      "answer": "A",
+      "explanation": "共源电路中栅极几乎不取交流电流，输入电阻由栅极偏置电阻 R_G 决定，即 R_i≈R_G；R_D 和 R_L 主要影响输出与增益。",
+      "difficulty": "基础",
+      "tags": ["共源放大器", "输入电阻"]
+    },
+    {
+      "id": "Q-CH03-0036",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "single",
+      "stem": "共漏放大电路（源极跟随器）中频小信号的主要特点是？",
+      "options": [
+        { "key": "A", "text": "输出电压与输入电压反相，电压增益远大于 1" },
+        { "key": "B", "text": "输出电压与输入电压同相，电压增益略大于 1，输出电阻高" },
+        { "key": "C", "text": "输出电压与输入电压同相，电压增益略小于 1，输入电阻高、输出电阻低" },
+        { "key": "D", "text": "输出电压与输入电压反相，电压增益约等于 1，输入电阻低" }
+      ],
+      "answer": "C",
+      "explanation": "共漏电路从源极输出，输出电压跟随输入且同相，电压增益略小于 1；它具有输入电阻高、输出电阻低的特点，适合作缓冲级。",
+      "difficulty": "基础",
+      "tags": ["共漏放大", "源极跟随器", "缓冲"]
+    },
+    {
+      "id": "Q-CH03-0037",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "single",
+      "stem": "某源极交流接地的场效应管共源放大电路 g_m=2 mS，R_D=6 kΩ，R_L=3 kΩ。忽略 r_ds 和极间电容，中频电压增益 A_u 约为？",
+      "options": [
+        { "key": "A", "text": "−2" },
+        { "key": "B", "text": "+4" },
+        { "key": "C", "text": "+6" },
+        { "key": "D", "text": "−4" }
+      ],
+      "answer": "D",
+      "explanation": "交流负载 R_D∥R_L=6 kΩ∥3 kΩ=2 kΩ，A_u=−g_m(R_D∥R_L)=−2 mS×2 kΩ=−4，负号表示输出与输入反相。",
+      "difficulty": "中等",
+      "tags": ["共源放大器", "电压增益"]
+    },
+    {
+      "id": "Q-CH03-0038",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "multiple",
+      "stem": "对于共源放大电路的中频小信号分析，公式 A_u=−g_m(R_D∥R_L) 的使用条件是什么？下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "管子应工作在恒流区，信号为 Q 点附近的中低频小信号" },
+        { "key": "B", "text": "模型忽略了 r_ds 和极间电容" },
+        { "key": "C", "text": "R_D 与外接负载 R_L 对交流信号并联，共同决定有效负载" },
+        { "key": "D", "text": "只有计入信号源内阻后才能使用该公式" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "该式把 R_D 与 R_L 的交流并联作为负载并忽略 r_ds、极间电容，前提是 Q 点合适、小信号且中低频；信号源内阻影响源电压增益，但不影响这一由 u_i 到 u_o 的表达式。",
+      "difficulty": "综合",
+      "tags": ["共源放大器", "电压增益", "小信号条件"]
+    },
+    {
+      "id": "Q-CH03-0039",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "fill",
+      "stem": "共源放大电路中频电压增益 A_u=−g_m(R_D∥R_L) 中的负号表示输出电压与输入电压的相位相差____。",
+      "options": [],
+      "answer": ["180°", "180度", "180", "π"],
+      "explanation": "负号说明共源放大器的输出电压与输入电压反相，即相位相差 180°（或 π 弧度）。",
+      "difficulty": "基础",
+      "tags": ["共源放大器", "相位关系"]
+    },
+    {
+      "id": "Q-CH03-0040",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "fill",
+      "stem": "不计 r_ds 和极间电容时，场效应管共源放大电路的输出电阻 R_o 近似等于____。",
+      "options": [],
+      "answer": ["R_D", "RD", "漏极电阻 R_D", "漏极电阻"],
+      "explanation": "从输出端向漏极看入，受控电流源因 u_gs=0 而为零，忽略 r_ds 时输出电阻就是漏极电阻 R_D；计入 r_ds 时应为 R_D∥r_ds。",
+      "difficulty": "中等",
+      "tags": ["共源放大器", "输出电阻"]
+    },
+    {
+      "id": "Q-CH03-0041",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "fill",
+      "stem": "共漏放大电路输入电阻高、输出电阻低，常用作多级放大电路中的____级，以隔离前后级并增强带负载能力。",
+      "options": [],
+      "answer": ["缓冲", "缓冲级", "阻抗变换", "输入缓冲"],
+      "explanation": "共漏（源极跟随器）电压增益略小于 1，但输入电阻高、输出电阻低，可起缓冲和阻抗变换作用，减小后级对前级的负载效应。",
+      "difficulty": "中等",
+      "tags": ["共漏放大", "缓冲级", "阻抗变换"]
+    },
+    {
+      "id": "Q-CH03-0042",
+      "chapter": 3,
+      "section": "3.4",
+      "knowledge_card_id": "KC-03-05",
+      "type": "fill",
+      "stem": "计入沟道长度调制时，源极交流接地的共源放大电路 R_D=6 kΩ、r_ds=30 kΩ，忽略极间电容，则输出电阻 R_o≈____kΩ。",
+      "options": [],
+      "answer": ["5", "5k", "5kΩ", "5 kΩ"],
+      "explanation": "输出端看入时 R_D 与 r_ds 并联：R_o≈R_D∥r_ds=6×30/(6+30) kΩ=5 kΩ，比忽略 r_ds 时的 6 kΩ 小。",
+      "difficulty": "综合",
+      "tags": ["共源放大器", "输出电阻", "r_ds"]
+    },
+    {
+      "id": "Q-CH03-0043",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "single",
+      "stem": "场效应管用作恒流源时，应使它工作在下列哪个区域？",
+      "options": [
+        { "key": "A", "text": "可变电阻区" },
+        { "key": "B", "text": "恒流区" },
+        { "key": "C", "text": "截止区" },
+        { "key": "D", "text": "栅源正向导通区" }
+      ],
+      "answer": "B",
+      "explanation": "恒流区内 i_D 主要受 U_GS 控制，对 u_DS 变化不敏感；保持 U_GS 不变并让 U_DS 保持在恒流区，即可近似作为受栅源电压控制的恒流源。",
+      "difficulty": "基础",
+      "tags": ["FET应用", "恒流源", "恒流区"]
+    },
+    {
+      "id": "Q-CH03-0044",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "single",
+      "stem": "场效应管用作压控电阻时，正确的工作区和控制关系是？",
+      "options": [
+        { "key": "A", "text": "工作在低漏源电压的可变电阻区，沟道电阻受 U_GS 控制" },
+        { "key": "B", "text": "工作在恒流区，电阻由 u_DS 控制" },
+        { "key": "C", "text": "工作在截止区，电阻为零" },
+        { "key": "D", "text": "任意工作区，电阻都与 U_GS 无关" }
+      ],
+      "answer": "A",
+      "explanation": "在低 u_DS 的可变电阻区，沟道近似为电阻，其阻值随 U_GS 改变；信号摆幅过大会使管子离开该区而产生非线性。",
+      "difficulty": "基础",
+      "tags": ["FET应用", "压控电阻", "可变电阻区"]
+    },
+    {
+      "id": "Q-CH03-0045",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "single",
+      "stem": "某自动增益控制（AGC）电路稳定工作时，若输出电压平均值增大，控制电路使 FET 的等效电阻增大、放大器增益下降，那么当输出电压平均值减小时，控制作用应是？",
+      "options": [
+        { "key": "A", "text": "使 FET 等效电阻进一步增大" },
+        { "key": "B", "text": "使 FET 进入截止区，使放大器增益为零" },
+        { "key": "C", "text": "保持控制电压不变，增益不调节" },
+        { "key": "D", "text": "使 FET 等效电阻减小，使放大器增益回升" }
+      ],
+      "answer": "D",
+      "explanation": "AGC 利用输出平均电压反馈控制 FET 栅源电压，输出偏大时增大衰减、降低增益，输出偏小时则减小衰减、使增益回升，从而稳定输出幅度。",
+      "difficulty": "中等",
+      "tags": ["FET应用", "自动增益控制", "反馈"]
+    },
+    {
+      "id": "Q-CH03-0046",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "multiple",
+      "stem": "关于 FET 的恒流源、压控电阻与自动增益控制（AGC）应用，下列说法正确的有哪些（多选）？",
+      "options": [
+        { "key": "A", "text": "恒流源应用应保持 U_GS 不变并使 U_DS 位于恒流区，否则恒流特性会变差" },
+        { "key": "B", "text": "压控电阻应用中漏源信号摆幅过大，可能使 FET 离开可变电阻区而产生非线性" },
+        { "key": "C", "text": "AGC 中常用输出平均电压反馈控制栅源电压，通过改变 FET 等效电阻来调节放大器增益" },
+        { "key": "D", "text": "只要 FET 工作在恒流区，它的电流就与温度及器件参数完全无关" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "恒流与压控电阻特性都只在各自工作区成立；FET 特性存在温度漂移与参数离散，D 夸大了恒流源的理想程度。AGC 还需保证反馈极性正确和栅源电压不越限。",
+      "difficulty": "综合",
+      "tags": ["FET应用", "恒流源", "自动增益控制"]
+    },
+    {
+      "id": "Q-CH03-0047",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "fill",
+      "stem": "场效应管用作压控电阻时，应工作在漏源电压很低的____区。",
+      "options": [],
+      "answer": ["可变电阻", "可变电阻区", "欧姆", "欧姆区"],
+      "explanation": "在低 u_DS 的可变电阻区，i_D 随 u_DS 近似线性变化，漏源之间等效为受 U_GS 控制的电阻；若 u_DS 过大，管子将进入恒流区而失去电阻特性。",
+      "difficulty": "基础",
+      "tags": ["FET应用", "压控电阻"]
+    },
+    {
+      "id": "Q-CH03-0048",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "fill",
+      "stem": "FET 用作恒流源并工作于恒流区时，漏极电流主要受____电压控制，而对 u_DS 的变化不敏感。",
+      "options": [],
+      "answer": ["栅源", "U_GS", "栅源电压", "栅源电压 U_GS"],
+      "explanation": "恒流区内 i_D 近似只由 u_GS 决定，因此是受栅源电压控制的恒流源；需保证 u_DS 不超出恒流区，负载或电源变化不能使工作区改变。",
+      "difficulty": "中等",
+      "tags": ["FET应用", "恒流源", "栅源电压"]
+    },
+    {
+      "id": "Q-CH03-0049",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "fill",
+      "stem": "在自动增益控制（AGC）电路中，若输出信号平均幅度偏大，控制电路应使放大器增益____，以稳定输出幅度。",
+      "options": [],
+      "answer": ["减小", "降低", "下降", "变小"],
+      "explanation": "AGC 形成负反馈：输出偏大时降低增益（增大衰减），输出偏小时提高增益；控制量最终作用到 FET 的栅源电压，改变其等效电阻。",
+      "difficulty": "中等",
+      "tags": ["FET应用", "自动增益控制"]
+    },
+    {
+      "id": "Q-CH03-0050",
+      "chapter": 3,
+      "section": "3.5",
+      "knowledge_card_id": "KC-03-06",
+      "type": "fill",
+      "stem": "某压控电阻 FET 与固定电阻 R=2 kΩ 串联构成分压电路，输出取自固定电阻两端。设 FET 始终工作在可变电阻区，其等效电阻为 1 kΩ，串联支路两端电压为 6 V，则输出电压 U_o=____V。",
+      "options": [],
+      "answer": ["4", "4V", "4 V", "4.0"],
+      "explanation": "FET 与 R 串联分压，U_o=U_i×R/(R_FET+R)=6×2/(1+2) V=4 V；读数取自固定电阻两端，FET 作为压控电阻改变分压比。",
+      "difficulty": "综合",
+      "tags": ["FET应用", "压控电阻", "分压"]
+    }
+  ]
+}
