@@ -48,7 +48,12 @@
         "CH01-EX-003",
         "CH01-PR-002"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH01-0017",
+        "Q-CH01-0018",
+        "Q-CH01-0019",
+        "Q-CH01-0020"
+      ]
     },
     {
       "id": "C-02",
@@ -96,7 +101,12 @@
         "CH02-EX-004",
         "CH02-EX-005"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH02-0017",
+        "Q-CH02-0018",
+        "Q-CH02-0019",
+        "Q-CH02-0020"
+      ]
     },
     {
       "id": "C-03",
@@ -143,7 +153,12 @@
         "CH02-EX-006",
         "CH02-PR-009"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH02-0049",
+        "Q-CH02-0050",
+        "Q-CH02-0051",
+        "Q-CH02-0052"
+      ]
     },
     {
       "id": "C-04",
@@ -187,7 +202,12 @@
         "CH02-PR-017",
         "CH02-PR-018"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH02-0057",
+        "Q-CH02-0058",
+        "Q-CH02-0059",
+        "Q-CH02-0060"
+      ]
     },
     {
       "id": "C-05",
@@ -233,7 +253,12 @@
         "CH02-PR-018",
         "CH05-EX-001"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH02-0057",
+        "Q-CH02-0058",
+        "Q-CH02-0059",
+        "Q-CH02-0060"
+      ]
     },
     {
       "id": "C-06",
@@ -328,7 +353,12 @@
         "CH02-PR-018",
         "CH04-EX-001"
       ],
-      "related_quiz_ids": []
+      "related_quiz_ids": [
+        "Q-CH02-0057",
+        "Q-CH02-0058",
+        "Q-CH02-0059",
+        "Q-CH02-0060"
+      ]
     },
     {
       "id": "C-08",

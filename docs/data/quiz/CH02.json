@@ -1,0 +1,2087 @@
+{
+  "schema_version": "1.0",
+  "chapter": 2,
+  "title": "晶体管及放大电路基础",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "count": 72,
+  "questions": [
+    {
+      "id": "Q-CH02-0001",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "single",
+      "stem": "NPN 型双极型晶体管内部包含两个 PN 结和几个电极？",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 个电极"
+        },
+        {
+          "key": "B",
+          "text": "3 个电极（发射极、基极、集电极）"
+        },
+        {
+          "key": "C",
+          "text": "1 个电极"
+        },
+        {
+          "key": "D",
+          "text": "4 个电极"
+        }
+      ],
+      "answer": "B",
+      "explanation": "双极型晶体管由两个 PN 结、三个区引出三个电极（发射极、基极、集电极），故称三极管。",
+      "difficulty": "基础",
+      "tags": [
+        "晶体管结构",
+        "NPN",
+        "电极"
+      ]
+    },
+    {
+      "id": "Q-CH02-0002",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "single",
+      "stem": "NPN 型晶体管处于放大状态时，发射结和集电结的偏置应为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "两结均正偏"
+        },
+        {
+          "key": "B",
+          "text": "发射结正偏、集电结反偏"
+        },
+        {
+          "key": "C",
+          "text": "发射结反偏、集电结正偏"
+        },
+        {
+          "key": "D",
+          "text": "两结均反偏"
+        }
+      ],
+      "answer": "B",
+      "explanation": "放大状态要求发射结正向偏置以注入载流子，集电结反向偏置以收集载流子，两个条件必须同时满足。",
+      "difficulty": "基础",
+      "tags": [
+        "放大条件",
+        "发射结",
+        "集电结"
+      ]
+    },
+    {
+      "id": "Q-CH02-0003",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "single",
+      "stem": "NPN 型晶体管电路常取各极电流的参考方向为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "I_B、I_E 流入，I_C 流出"
+        },
+        {
+          "key": "B",
+          "text": "I_E、I_C 流入，I_B 流出"
+        },
+        {
+          "key": "C",
+          "text": "I_B、I_C 流入，I_E 流出"
+        },
+        {
+          "key": "D",
+          "text": "I_B、I_C、I_E 三者均流入"
+        }
+      ],
+      "answer": "C",
+      "explanation": "NPN 管通常取 I_B、I_C 流入，I_E 流出，满足 I_E=I_B+I_C；PNP 管的参考方向通常相反。",
+      "difficulty": "中等",
+      "tags": [
+        "NPN",
+        "电流参考方向",
+        "I_E"
+      ]
+    },
+    {
+      "id": "Q-CH02-0004",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "single",
+      "stem": "某 NPN 晶体管在放大状态下测得 I_E=5.10 mA、I_B=0.10 mA，忽略反向漏电流时 I_C 约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "5.10 mA"
+        },
+        {
+          "key": "B",
+          "text": "0.10 mA"
+        },
+        {
+          "key": "C",
+          "text": "5.20 mA"
+        },
+        {
+          "key": "D",
+          "text": "5.00 mA"
+        }
+      ],
+      "answer": "D",
+      "explanation": "由 I_E=I_B+I_C 得 I_C=I_E−I_B=5.10−0.10=5.00 mA。",
+      "difficulty": "中等",
+      "tags": [
+        "电流关系",
+        "I_C",
+        "计算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0005",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "multiple",
+      "stem": "关于放大状态下晶体管内部的载流子传输，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "发射区向基区注入大量多数载流子"
+        },
+        {
+          "key": "B",
+          "text": "注入基区的载流子只有一小部分在基区复合"
+        },
+        {
+          "key": "C",
+          "text": "大部分载流子到达集电结附近并被反向偏置的集电结收集"
+        },
+        {
+          "key": "D",
+          "text": "集电极电流主要由集电区多子向基区的扩散形成"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "发射结正偏注入大量载流子，基区很薄且掺杂低，只有少量复合，大部分被反偏集电结收集；集电极电流主要来自发射区注入的载流子。",
+      "difficulty": "综合",
+      "tags": [
+        "载流子传输",
+        "发射极注入",
+        "集电结收集"
+      ]
+    },
+    {
+      "id": "Q-CH02-0006",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "judge",
+      "stem": "晶体管具有电流放大作用，说明它能凭空放大能量，因此放大电路不需要直流电源。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "放大作用实质是用较小的输入信号控制直流电源提供的能量，电流放大系数描述电流分配关系，并不表示能量被放大，放大电路必须有直流电源。",
+      "difficulty": "综合",
+      "tags": [
+        "放大本质",
+        "能量",
+        "电流放大系数"
+      ]
+    },
+    {
+      "id": "Q-CH02-0007",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "fill",
+      "stem": "按 NPN 晶体管通常的电流参考方向，三个电极电流满足 I_E = I_B + ____。",
+      "options": [],
+      "answer": [
+        "I_C",
+        "IC",
+        "Ic"
+      ],
+      "explanation": "由基尔霍夫电流定律，流入基极和集电极的电流之和等于流出的发射极电流，即 I_E=I_B+I_C。",
+      "difficulty": "基础",
+      "tags": [
+        "电流关系",
+        "I_E"
+      ]
+    },
+    {
+      "id": "Q-CH02-0008",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-01",
+      "type": "fill",
+      "stem": "晶体管集电结反向饱和电流 I_CBO 对____较敏感，温度升高时通常增大，会引起工作点漂移。",
+      "options": [],
+      "answer": [
+        "温度",
+        "结温",
+        "温度变化"
+      ],
+      "explanation": "I_CBO 由少数载流子漂移形成，少子浓度对温度很敏感，因此 I_CBO 随温度升高明显增大。",
+      "difficulty": "中等",
+      "tags": [
+        "I_CBO",
+        "温度特性",
+        "工作点"
+      ]
+    },
+    {
+      "id": "Q-CH02-0009",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "single",
+      "stem": "在共射输入特性曲线中，通常固定哪个电压，测量 i_B 随 u_BE 的变化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "U_BE"
+        },
+        {
+          "key": "B",
+          "text": "U_CE"
+        },
+        {
+          "key": "C",
+          "text": "U_CB"
+        },
+        {
+          "key": "D",
+          "text": "U_E"
+        }
+      ],
+      "answer": "B",
+      "explanation": "共射输入特性是在 U_CE 为规定常数的条件下，i_B 随 u_BE 变化的关系。",
+      "difficulty": "基础",
+      "tags": [
+        "共射输入特性",
+        "U_CE",
+        "i_B"
+      ]
+    },
+    {
+      "id": "Q-CH02-0010",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "single",
+      "stem": "某 NPN 晶体管测得 U_BE=0.7 V、U_CE=0.2 V，则它最可能工作在？",
+      "options": [
+        {
+          "key": "A",
+          "text": "放大区"
+        },
+        {
+          "key": "B",
+          "text": "截止区"
+        },
+        {
+          "key": "C",
+          "text": "饱和区"
+        },
+        {
+          "key": "D",
+          "text": "无法判断"
+        }
+      ],
+      "answer": "C",
+      "explanation": "U_BC=U_BE−U_CE=0.5 V>0，集电结也正偏，发射结和集电结均正偏，晶体管处于饱和区。",
+      "difficulty": "中等",
+      "tags": [
+        "工作区判断",
+        "饱和区",
+        "U_BC"
+      ]
+    },
+    {
+      "id": "Q-CH02-0011",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "single",
+      "stem": "晶体管处于放大区时，共射输出特性曲线近似平坦，说明 i_C 主要受什么控制而受 u_CE 影响较小？",
+      "options": [
+        {
+          "key": "A",
+          "text": "u_CE"
+        },
+        {
+          "key": "B",
+          "text": "i_B"
+        },
+        {
+          "key": "C",
+          "text": "温度"
+        },
+        {
+          "key": "D",
+          "text": "反向饱和电流"
+        }
+      ],
+      "answer": "B",
+      "explanation": "放大区集电结反偏，i_C 主要受基极电流 i_B 控制，输出特性近似水平恒流；u_CE 增大时 i_C 仅略有变化。",
+      "difficulty": "基础",
+      "tags": [
+        "共射输出特性",
+        "放大区",
+        "i_B"
+      ]
+    },
+    {
+      "id": "Q-CH02-0012",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "multiple",
+      "stem": "关于共射输出特性曲线和三个工作区，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "放大区发射结正偏、集电结反偏"
+        },
+        {
+          "key": "B",
+          "text": "饱和区两结均正偏，U_CE 很小"
+        },
+        {
+          "key": "C",
+          "text": "截止区两结均反偏，i_B≈0"
+        },
+        {
+          "key": "D",
+          "text": "饱和区 i_C 仍严格等于 βi_B"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "放大区发射结正偏、集电结反偏；饱和区两结均正偏且 U_CE 很小；截止区两结反偏、电流近乎为零。饱和后 i_C 不再按 βi_B 线性增长。",
+      "difficulty": "综合",
+      "tags": [
+        "工作区",
+        "饱和区",
+        "截止区"
+      ]
+    },
+    {
+      "id": "Q-CH02-0013",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "fill",
+      "stem": "共射输出特性曲线通常以____为参变量，画出不同基极电流下 i_C 随 u_CE 变化的一族曲线。",
+      "options": [],
+      "answer": [
+        "i_B",
+        "IB",
+        "Ib",
+        "基极电流"
+      ],
+      "explanation": "输出特性以 i_B 为参变量，固定一个 i_B 可得一条 i_C–u_CE 曲线。",
+      "difficulty": "基础",
+      "tags": [
+        "共射输出特性",
+        "i_B",
+        "参变量"
+      ]
+    },
+    {
+      "id": "Q-CH02-0014",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "fill",
+      "stem": "温度升高时，晶体管的共射输入特性曲线通常向____移动，即相同 i_B 所需的 u_BE 减小。",
+      "options": [],
+      "answer": [
+        "左",
+        "左移",
+        "左侧"
+      ],
+      "explanation": "温度升高，发射结正向压降减小，相同 i_B 下所需 u_BE 降低，输入特性曲线左移。",
+      "difficulty": "基础",
+      "tags": [
+        "温度特性",
+        "输入特性",
+        "u_BE"
+      ]
+    },
+    {
+      "id": "Q-CH02-0015",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "fill",
+      "stem": "NPN 晶体管处于截止区时，发射结和集电结均处于____偏置，i_B≈0、i_C≈0。",
+      "options": [],
+      "answer": [
+        "反",
+        "反向",
+        "反偏",
+        "反向偏置"
+      ],
+      "explanation": "截止区两个 PN 结均反向偏置，只有很小的反向漏电流，i_B、i_C 近似为零。",
+      "difficulty": "基础",
+      "tags": [
+        "截止区",
+        "偏置条件"
+      ]
+    },
+    {
+      "id": "Q-CH02-0016",
+      "chapter": 2,
+      "section": "2.1",
+      "knowledge_card_id": "KC-02-02",
+      "type": "fill",
+      "stem": "使用晶体管时，集电极最大允许电流、最大耗散功率和反向击穿电压等都属于____参数，工作时常需留有裕量。",
+      "options": [],
+      "answer": [
+        "极限",
+        "极限参数",
+        "极限值"
+      ],
+      "explanation": "这些是晶体管的极限参数，超过可能造成过热或击穿损坏，选型和电路设计时应保留安全裕量。",
+      "difficulty": "基础",
+      "tags": [
+        "晶体管参数",
+        "极限参数",
+        "安全裕量"
+      ]
+    },
+    {
+      "id": "Q-CH02-0017",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "single",
+      "stem": "共射放大电路中，基极偏置电阻 R_B 的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "隔断直流电源"
+        },
+        {
+          "key": "B",
+          "text": "把发射极交流短路"
+        },
+        {
+          "key": "C",
+          "text": "提供合适的静态基极电流，配合 V_CC、R_C 建立放大区 Q 点"
+        },
+        {
+          "key": "D",
+          "text": "直接向负载提供交流功率"
+        }
+      ],
+      "answer": "C",
+      "explanation": "R_B 与 V_CC 决定基极静态电流，再由 β 和 R_C 确定 I_CQ、U_CEQ，使晶体管工作在放大区。",
+      "difficulty": "基础",
+      "tags": [
+        "共射放大电路",
+        "偏置电阻",
+        "Q点"
+      ]
+    },
+    {
+      "id": "Q-CH02-0018",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "single",
+      "stem": "共射放大电路中，集电极电阻 R_C 的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把受基极电流控制的集电极电流变化转换为输出电压变化"
+        },
+        {
+          "key": "B",
+          "text": "直接向基极提供交流信号"
+        },
+        {
+          "key": "C",
+          "text": "隔断直流量"
+        },
+        {
+          "key": "D",
+          "text": "旁路发射极电阻"
+        }
+      ],
+      "answer": "A",
+      "explanation": "i_C 变化在 R_C 上产生压降变化，使 u_CE=V_CC−i_C R_C 随之变化，从而把电流变化转换为电压输出。",
+      "difficulty": "中等",
+      "tags": [
+        "共射放大电路",
+        "集电极电阻",
+        "电压转换"
+      ]
+    },
+    {
+      "id": "Q-CH02-0019",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "single",
+      "stem": "共射放大电路的 Q 点位于放大区。当输入电压使 u_BE 增大时，下列信号变化顺序和输出相位正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "i_B↑→i_C↑→u_RC↑→u_CE↓，输出反相"
+        },
+        {
+          "key": "B",
+          "text": "i_B↓→i_C↓→u_RC↓→u_CE↑，输出反相"
+        },
+        {
+          "key": "C",
+          "text": "i_B↑→i_C↓→u_RC↓→u_CE↑，输出同相"
+        },
+        {
+          "key": "D",
+          "text": "i_B↑→i_C↑→u_RC↓→u_CE↑，输出同相"
+        }
+      ],
+      "answer": "A",
+      "explanation": "u_BE 增大使 i_B 增大，i_C 随之增大，R_C 上压降增大，U_CE=V_CC−i_C R_C 减小，因此输出与输入反相。",
+      "difficulty": "综合",
+      "tags": [
+        "放大原理",
+        "反相",
+        "信号流程"
+      ]
+    },
+    {
+      "id": "Q-CH02-0020",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "multiple",
+      "stem": "关于共射放大电路中的耦合电容和旁路电容，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "耦合电容隔离直流量、传递交流信号"
+        },
+        {
+          "key": "B",
+          "text": "旁路电容为交流信号提供低阻通路，减小发射极电阻对交流增益的影响"
+        },
+        {
+          "key": "C",
+          "text": "在中频段可近似视为短路"
+        },
+        {
+          "key": "D",
+          "text": "它们会使直流电源直接短路到地"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "耦合电容隔直通交；发射极旁路电容使交流电流绕过 R_E，中频段电容容抗很小可视为短路；它们并非把直流电源短路。",
+      "difficulty": "基础",
+      "tags": [
+        "耦合电容",
+        "旁路电容",
+        "隔直通交"
+      ]
+    },
+    {
+      "id": "Q-CH02-0021",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "fill",
+      "stem": "共射放大电路画交流通路时，直流电源 V_CC 应视为交流____。",
+      "options": [],
+      "answer": [
+        "地",
+        "接地",
+        "零电位",
+        "交流地"
+      ],
+      "explanation": "直流电源内阻很小，对交流信号相当于短接到地，因此画交流通路时把 V_CC 视为交流地。",
+      "difficulty": "基础",
+      "tags": [
+        "交流通路",
+        "V_CC",
+        "交流地"
+      ]
+    },
+    {
+      "id": "Q-CH02-0022",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "fill",
+      "stem": "共射放大电路画交流通路时，中频段大容量耦合电容和旁路电容可近似视为____。",
+      "options": [],
+      "answer": [
+        "短路",
+        "短接"
+      ],
+      "explanation": "中频段耦合、旁路电容容抗远小于相关电阻抗，可近似短路；频率偏低时才需保留其影响。",
+      "difficulty": "中等",
+      "tags": [
+        "交流通路",
+        "耦合电容",
+        "旁路电容"
+      ]
+    },
+    {
+      "id": "Q-CH02-0023",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "fill",
+      "stem": "共射放大电路的输出电压与输入电压相位关系是____（填“同相”或“反相”）。",
+      "options": [],
+      "answer": [
+        "反相",
+        "相反",
+        "反相位",
+        "倒相"
+      ],
+      "explanation": "共射电路集电极输出电压与基极输入电压反相，中频小信号电压增益带负号。",
+      "difficulty": "基础",
+      "tags": [
+        "共射放大电路",
+        "反相"
+      ]
+    },
+    {
+      "id": "Q-CH02-0024",
+      "chapter": 2,
+      "section": "2.2",
+      "knowledge_card_id": "KC-02-03",
+      "type": "fill",
+      "stem": "共射放大电路将交流信号放大的能量最终来自____，输入信号只起控制作用。",
+      "options": [],
+      "answer": [
+        "直流电源",
+        "电源",
+        "V_CC",
+        "VCC"
+      ],
+      "explanation": "输入信号通过基极电流控制集电极电流，把直流电源 V_CC 提供的能量转换为输出交流信号的能量，输入端只提供较小的控制能量。",
+      "difficulty": "中等",
+      "tags": [
+        "放大本质",
+        "直流电源",
+        "能量"
+      ]
+    },
+    {
+      "id": "Q-CH02-0025",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "fill",
+      "stem": "固定偏置共射电路中 V_CC=12 V、R_B=300 kΩ、U_BEQ≈0.7 V，则 I_BQ 约为____μA（保留三位有效数字）。",
+      "options": [],
+      "answer": [
+        "37.7",
+        "37.7μA",
+        "37.7 μA"
+      ],
+      "explanation": "I_BQ=(V_CC−U_BEQ)/R_B=(12−0.7)V/300 kΩ≈37.7 μA。",
+      "difficulty": "中等",
+      "tags": [
+        "固定偏置",
+        "I_BQ",
+        "Q点估算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0026",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "single",
+      "stem": "固定偏置共射电路 V_CC=12 V，R_B=200 kΩ，R_C=1 kΩ，β̄=100，取 U_BEQ≈0.7 V。估算 U_CEQ 约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "5.65 V"
+        },
+        {
+          "key": "B",
+          "text": "0.7 V"
+        },
+        {
+          "key": "C",
+          "text": "6.35 V"
+        },
+        {
+          "key": "D",
+          "text": "11.3 V"
+        }
+      ],
+      "answer": "C",
+      "explanation": "I_BQ=(12−0.7)/200 kΩ=56.5 μA；I_CQ=β̄I_BQ=5.65 mA；U_CEQ=V_CC−I_CQ R_C=12−5.65=6.35 V。",
+      "difficulty": "综合",
+      "tags": [
+        "固定偏置",
+        "U_CEQ",
+        "Q点估算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0027",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "single",
+      "stem": "固定偏置共射电路中，若仅增大 R_B（其他参数不变，晶体管仍处于放大区），静态工作点将如何移动？",
+      "options": [
+        {
+          "key": "A",
+          "text": "I_BQ 减小，I_CQ 减小，U_CEQ 增大"
+        },
+        {
+          "key": "B",
+          "text": "I_BQ 增大，I_CQ 增大，U_CEQ 减小"
+        },
+        {
+          "key": "C",
+          "text": "I_BQ、I_CQ、U_CEQ 均不变"
+        },
+        {
+          "key": "D",
+          "text": "I_BQ 减小，I_CQ 增大，U_CEQ 增大"
+        }
+      ],
+      "answer": "A",
+      "explanation": "R_B 增大使 I_BQ=(V_CC−U_BEQ)/R_B 减小，I_CQ≈β̄I_BQ 随之减小，R_C 上压降减小，故 U_CEQ=V_CC−I_CQ R_C 增大。",
+      "difficulty": "中等",
+      "tags": [
+        "固定偏置",
+        "R_B",
+        "Q点移动"
+      ]
+    },
+    {
+      "id": "Q-CH02-0028",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "single",
+      "stem": "用估算法求得某固定偏置共射电路的 U_CEQ=0.2 V，已知饱和压降约为 0.3 V。下列判断最合理的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一定处于放大区，因为 U_CEQ 仍为正"
+        },
+        {
+          "key": "B",
+          "text": "已进入饱和区，不能再直接用 I_CQ=β̄I_BQ 的放大区关系"
+        },
+        {
+          "key": "C",
+          "text": "一定处于截止区"
+        },
+        {
+          "key": "D",
+          "text": "说明该晶体管的 β̄ 一定为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "U_CEQ 已低于饱和压降，晶体管实际上进入饱和区，放大区电流关系不再成立，需要重新分析饱和状态。",
+      "difficulty": "综合",
+      "tags": [
+        "饱和区",
+        "Q点校核",
+        "放大区条件"
+      ]
+    },
+    {
+      "id": "Q-CH02-0029",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "multiple",
+      "stem": "关于固定偏置共射电路的直流负载线和 Q 点，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "输出直流负载线方程为 u_CE=V_CC−i_C R_C"
+        },
+        {
+          "key": "B",
+          "text": "负载线在 u_CE 轴上的截距为 V_CC，在 i_C 轴上的截距为 V_CC/R_C"
+        },
+        {
+          "key": "C",
+          "text": "负载线与某条 i_B 曲线的交点就是静态工作点 Q"
+        },
+        {
+          "key": "D",
+          "text": "负载线的位置由输入信号频率决定"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "直流负载线由输出回路方程 u_CE=V_CC−i_C R_C 确定，其与对应 i_B 输出特性曲线的交点即 Q 点，与信号频率无关。",
+      "difficulty": "中等",
+      "tags": [
+        "直流负载线",
+        "Q点",
+        "图解法"
+      ]
+    },
+    {
+      "id": "Q-CH02-0030",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "fill",
+      "stem": "画直流通路时，大容量耦合电容和旁路电容应视为____。",
+      "options": [],
+      "answer": [
+        "开路",
+        "断开",
+        "断路"
+      ],
+      "explanation": "电容隔直，直流分析时电容电流为零，可将耦合、旁路电容视为开路。",
+      "difficulty": "基础",
+      "tags": [
+        "直流通路",
+        "耦合电容",
+        "旁路电容"
+      ]
+    },
+    {
+      "id": "Q-CH02-0031",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "fill",
+      "stem": "固定偏置共射电路中，U_CEQ=V_CC−____·R_C。",
+      "options": [],
+      "answer": [
+        "I_CQ",
+        "ICQ",
+        "I_C",
+        "IC"
+      ],
+      "explanation": "集电极回路满足 U_CEQ=V_CC−I_CQ R_C，其中 I_CQ 由基极偏置和电流放大系数决定。",
+      "difficulty": "基础",
+      "tags": [
+        "固定偏置",
+        "U_CEQ",
+        "输出回路"
+      ]
+    },
+    {
+      "id": "Q-CH02-0032",
+      "chapter": 2,
+      "section": "2.3",
+      "knowledge_card_id": "KC-02-04",
+      "type": "fill",
+      "stem": "若固定偏置共射电路的 β̄ 实际值比估算所用值大，而其他条件不变，则 I_CQ 将____（在放大区范围内）。",
+      "options": [],
+      "answer": [
+        "增大",
+        "变大",
+        "增加",
+        "上升"
+      ],
+      "explanation": "I_BQ 由 V_CC、U_BEQ 和 R_B 决定，几乎不变；β̄ 增大使 I_CQ=β̄I_BQ 增大，U_CEQ 相应减小。",
+      "difficulty": "中等",
+      "tags": [
+        "β",
+        "I_CQ",
+        "Q点"
+      ]
+    },
+    {
+      "id": "Q-CH02-0033",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "single",
+      "stem": "在简化 H 参数微变等效模型中，晶体管输入电阻 h_ie 通常近似等于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "β"
+        },
+        {
+          "key": "B",
+          "text": "r_be"
+        },
+        {
+          "key": "C",
+          "text": "r_bb′"
+        },
+        {
+          "key": "D",
+          "text": "R_C"
+        }
+      ],
+      "answer": "B",
+      "explanation": "h_ie 近似为共射输入电阻 r_be，简化模型中输入回路用 r_be 等效。",
+      "difficulty": "基础",
+      "tags": [
+        "H参数",
+        "h_ie",
+        "r_be"
+      ]
+    },
+    {
+      "id": "Q-CH02-0034",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "single",
+      "stem": "已知晶体管 I_EQ=1 mA、β=100、r_bb′≈300 Ω，取 U_T≈26 mV，则 r_be≈r_bb′+(1+β)U_T/I_EQ 约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.63 kΩ"
+        },
+        {
+          "key": "B",
+          "text": "2.93 kΩ"
+        },
+        {
+          "key": "C",
+          "text": "300 Ω"
+        },
+        {
+          "key": "D",
+          "text": "26 kΩ"
+        }
+      ],
+      "answer": "B",
+      "explanation": "r_be≈300 Ω+(1+100)×26 mV/1 mA=300 Ω+2626 Ω≈2.93 kΩ。",
+      "difficulty": "综合",
+      "tags": [
+        "r_be",
+        "小信号模型",
+        "计算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0035",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "single",
+      "stem": "其他条件不变，若静态发射极电流 I_EQ 增大，则 r_be 将如何变化？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增大"
+        },
+        {
+          "key": "B",
+          "text": "减小"
+        },
+        {
+          "key": "C",
+          "text": "不变"
+        },
+        {
+          "key": "D",
+          "text": "变为负值"
+        }
+      ],
+      "answer": "B",
+      "explanation": "由 r_be≈r_bb′+(1+β)U_T/I_EQ 可见，I_EQ 增大时后项减小，r_be 减小；该关系只在小信号条件下使用。",
+      "difficulty": "中等",
+      "tags": [
+        "r_be",
+        "I_EQ",
+        "小信号模型"
+      ]
+    },
+    {
+      "id": "Q-CH02-0036",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "single",
+      "stem": "简化 H 参数模型中，h_fe≈β 表示的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "小信号输入电阻"
+        },
+        {
+          "key": "B",
+          "text": "输出电导"
+        },
+        {
+          "key": "C",
+          "text": "共射小信号电流放大系数，体现 i_b 对 i_c 的控制作用"
+        },
+        {
+          "key": "D",
+          "text": "反向电压传输比"
+        }
+      ],
+      "answer": "C",
+      "explanation": "h_fe 是共射小信号电流放大系数，简化模型中近似等于 β，表示 i_b 对 i_c 的控制能力。",
+      "difficulty": "中等",
+      "tags": [
+        "H参数",
+        "h_fe",
+        "电流放大系数"
+      ]
+    },
+    {
+      "id": "Q-CH02-0037",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "multiple",
+      "stem": "在画晶体管小信号等效电路时，下列处理正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "先由直流通路求出 Q 点"
+        },
+        {
+          "key": "B",
+          "text": "直流电压源在交流通路中视为交流地"
+        },
+        {
+          "key": "C",
+          "text": "中频耦合、旁路电容在交流通路中视为短路"
+        },
+        {
+          "key": "D",
+          "text": "可以直接用小信号模型计算静态工作点"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "微变模型是在 Q 点附近的线性化模型，必须先求 Q 点，再令直流电源为零、中频电容短路进行交流分析；它不能用来计算静态工作点。",
+      "difficulty": "中等",
+      "tags": [
+        "小信号等效电路",
+        "Q点",
+        "交流通路"
+      ]
+    },
+    {
+      "id": "Q-CH02-0038",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "judge",
+      "stem": "H 参数微变等效模型是在 Q 点附近对晶体管特性作线性化近似得到的，因此可以直接用于大信号开关过程分析。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该模型只适用于 Q 点附近的小信号、低频线性近似；大信号、开关状态、深度饱和或高频分析必须采用相应的大信号或高频模型。",
+      "difficulty": "综合",
+      "tags": [
+        "小信号模型",
+        "适用条件",
+        "大信号"
+      ]
+    },
+    {
+      "id": "Q-CH02-0039",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "fill",
+      "stem": "晶体管 H 参数微变模型中，r_be 的估算式为 r_be≈r_bb′+(1+β)U_T/____。",
+      "options": [],
+      "answer": [
+        "I_EQ",
+        "IEQ",
+        "IeQ"
+      ],
+      "explanation": "r_be 的估算式为 r_be≈r_bb′+(1+β)U_T/I_EQ，其中 I_EQ 为静态发射极电流。",
+      "difficulty": "基础",
+      "tags": [
+        "r_be",
+        "H参数",
+        "公式"
+      ]
+    },
+    {
+      "id": "Q-CH02-0040",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-05",
+      "type": "fill",
+      "stem": "简化 H 参数模型中常忽略 h_re 和 h_oe；其中 h_oe 表示输出端的交流____。",
+      "options": [],
+      "answer": [
+        "电导",
+        "导纳",
+        "输出电导"
+      ],
+      "explanation": "h_oe 是输出电导（输出导纳），h_re 是反向电压传输比；简化模型中两者通常忽略。",
+      "difficulty": "中等",
+      "tags": [
+        "H参数",
+        "h_oe",
+        "输出电导"
+      ]
+    },
+    {
+      "id": "Q-CH02-0041",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "single",
+      "stem": "共射放大电路在简化 H 参数模型下，电压增益的表达式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "β(R_C∥R_L)/r_be"
+        },
+        {
+          "key": "B",
+          "text": "−β(R_C∥R_L)/r_be"
+        },
+        {
+          "key": "C",
+          "text": "−βR_C/R_L"
+        },
+        {
+          "key": "D",
+          "text": "−(R_C∥R_L)/r_be"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A_u=−β(R_C∥R_L)/r_be，负号表示输出与输入反相，R_C 与 R_L 并联作为集电极交流负载。",
+      "difficulty": "基础",
+      "tags": [
+        "共射放大电路",
+        "电压增益",
+        "反相"
+      ]
+    },
+    {
+      "id": "Q-CH02-0042",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "single",
+      "stem": "某共射放大电路 β=100、r_be=2 kΩ、R_C=3 kΩ、R_L=6 kΩ，则电压增益 A_u 约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "−50"
+        },
+        {
+          "key": "B",
+          "text": "100"
+        },
+        {
+          "key": "C",
+          "text": "−150"
+        },
+        {
+          "key": "D",
+          "text": "−100"
+        }
+      ],
+      "answer": "D",
+      "explanation": "R_C∥R_L=3 kΩ∥6 kΩ=2 kΩ；A_u=−β(R_C∥R_L)/r_be=−100×2 kΩ/2 kΩ=−100。",
+      "difficulty": "综合",
+      "tags": [
+        "电压增益",
+        "交流负载",
+        "计算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0043",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "single",
+      "stem": "共射放大电路中，若只减小负载电阻 R_L（其他参数不变），电压增益的绝对值将？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增大"
+        },
+        {
+          "key": "B",
+          "text": "减小"
+        },
+        {
+          "key": "C",
+          "text": "不变"
+        },
+        {
+          "key": "D",
+          "text": "变为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A_u 的绝对值与交流负载 R_C∥R_L 成正比；R_L 减小时并联值减小，电压增益绝对值减小。",
+      "difficulty": "中等",
+      "tags": [
+        "负载电阻",
+        "电压增益",
+        "交流负载"
+      ]
+    },
+    {
+      "id": "Q-CH02-0044",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "multiple",
+      "stem": "关于共射放大电路的输入电阻和输出电阻，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "R_i=R_B∥r_be"
+        },
+        {
+          "key": "B",
+          "text": "当 R_B≫r_be 时，R_i≈r_be"
+        },
+        {
+          "key": "C",
+          "text": "R_o≈R_C（负载开路、独立源置零时）"
+        },
+        {
+          "key": "D",
+          "text": "R_o≈R_L"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "输入电阻为 R_B 与 r_be 并联，R_B 很大时可近似为 r_be；输出电阻在负载开路、独立源置零时为 R_C，不包括 R_L。",
+      "difficulty": "基础",
+      "tags": [
+        "输入电阻",
+        "输出电阻",
+        "共射放大电路"
+      ]
+    },
+    {
+      "id": "Q-CH02-0045",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "fill",
+      "stem": "共射放大电路的输出电阻 R_o 是在输入信号源置零、负载____时，从输出端看入的等效电阻。",
+      "options": [],
+      "answer": [
+        "开路",
+        "断开",
+        "断掉"
+      ],
+      "explanation": "按输出电阻定义，令独立信号源为零并断开负载，从输出端看入，简化模型中 R_o≈R_C。",
+      "difficulty": "基础",
+      "tags": [
+        "输出电阻",
+        "定义",
+        "共射放大电路"
+      ]
+    },
+    {
+      "id": "Q-CH02-0046",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "fill",
+      "stem": "共射放大电路中 R_i=R_B∥r_be；若 R_B 不远大于 r_be，则不能把 R_i 近似为____。",
+      "options": [],
+      "answer": [
+        "r_be",
+        "rbe"
+      ],
+      "explanation": "R_B 与 r_be 并联，只有 R_B≫r_be 时并联结果才近似等于 r_be，否则必须保留并联计算。",
+      "difficulty": "中等",
+      "tags": [
+        "输入电阻",
+        "R_B",
+        "近似条件"
+      ]
+    },
+    {
+      "id": "Q-CH02-0047",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "fill",
+      "stem": "共射放大电路电压增益 A_u 的负号表示输出与输入相位相差____。",
+      "options": [],
+      "answer": [
+        "180°",
+        "180",
+        "180度",
+        "π"
+      ],
+      "explanation": "负号表示中频小信号输出电压与输入电压反相，相位相差 180°（或 π rad）。",
+      "difficulty": "基础",
+      "tags": [
+        "相位关系",
+        "反相",
+        "电压增益"
+      ]
+    },
+    {
+      "id": "Q-CH02-0048",
+      "chapter": 2,
+      "section": "2.4",
+      "knowledge_card_id": "KC-02-06",
+      "type": "fill",
+      "stem": "某共射放大电路 R_B=100 kΩ、r_be=1 kΩ，则输入电阻 R_i=R_B∥r_be≈____kΩ。",
+      "options": [],
+      "answer": [
+        "0.99",
+        "0.990",
+        "0.99kΩ",
+        "≈0.99"
+      ],
+      "explanation": "R_i=100 kΩ×1 kΩ/(100 kΩ+1 kΩ)≈0.99 kΩ，可见 R_B 较大时 R_i 主要由 r_be 决定。",
+      "difficulty": "中等",
+      "tags": [
+        "输入电阻",
+        "并联计算",
+        "R_i"
+      ]
+    },
+    {
+      "id": "Q-CH02-0049",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "single",
+      "stem": "分压式偏置共射电路中，发射极电阻 R_E 对直流量起什么作用？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提供交流正反馈"
+        },
+        {
+          "key": "B",
+          "text": "引入直流电流串联负反馈，稳定 Q 点"
+        },
+        {
+          "key": "C",
+          "text": "隔离直流电源"
+        },
+        {
+          "key": "D",
+          "text": "使输出电阻趋于无穷"
+        }
+      ],
+      "answer": "B",
+      "explanation": "R_E 把 I_E 的变化转化为 U_E 的同向变化，经 U_BE=U_B−U_E 反作用于 I_B，形成直流电流串联负反馈，稳定 Q 点。",
+      "difficulty": "基础",
+      "tags": [
+        "分压式偏置",
+        "发射极电阻",
+        "负反馈"
+      ]
+    },
+    {
+      "id": "Q-CH02-0050",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "single",
+      "stem": "分压式偏置电路中，若在发射极电阻 R_E 两端并联旁路电容，则下列判断正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "直流 Q 点完全消失"
+        },
+        {
+          "key": "B",
+          "text": "只旁路交流，直流负反馈仍存在，Q 点仍基本稳定"
+        },
+        {
+          "key": "C",
+          "text": "直流电源被旁路，晶体管截止"
+        },
+        {
+          "key": "D",
+          "text": "交流通路也失去发射极回路"
+        }
+      ],
+      "answer": "B",
+      "explanation": "旁路电容为交流信号提供低阻通路，减小 R_E 对交流增益的影响；直流时电容开路，R_E 的直流负反馈仍然存在。",
+      "difficulty": "中等",
+      "tags": [
+        "旁路电容",
+        "直流负反馈",
+        "Q点稳定"
+      ]
+    },
+    {
+      "id": "Q-CH02-0051",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "single",
+      "stem": "温度升高使某分压式偏置电路 I_C 有增大趋势时，发射极电阻 R_E 的负反馈过程是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "I_E↑→U_E↓→U_BE↑→I_B↑→I_C↑"
+        },
+        {
+          "key": "B",
+          "text": "I_E↓→U_E↓→U_BE↑→I_B↑→I_C↑"
+        },
+        {
+          "key": "C",
+          "text": "I_E↑→U_E↑→U_BE↓→I_B↓→I_C↓"
+        },
+        {
+          "key": "D",
+          "text": "U_E↑→U_B↑→U_BE↑→I_B↑→I_C↑"
+        }
+      ],
+      "answer": "C",
+      "explanation": "I_C 有增大趋势时 I_E 增大，U_E 升高；基极电位 U_B 基本固定，故 U_BE=U_B−U_E 减小，I_B 减小，从而抑制 I_C 增大。",
+      "difficulty": "综合",
+      "tags": [
+        "Q点稳定",
+        "负反馈过程",
+        "分压式偏置"
+      ]
+    },
+    {
+      "id": "Q-CH02-0052",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "multiple",
+      "stem": "关于分压式偏置电路及其 Q 点稳定，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "基极电位近似由分压电阻决定，要求分压支路电流远大于基极电流"
+        },
+        {
+          "key": "B",
+          "text": "温度或 β 变化时，R_E 的负反馈可减小 I_C 的漂移"
+        },
+        {
+          "key": "C",
+          "text": "R_E 会消耗直流压降，可能减小最大不失真输出摆幅"
+        },
+        {
+          "key": "D",
+          "text": "Q 点稳定后可完全消除温度漂移"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "分压支路电流远大于 I_B 时 U_B 基本固定，R_E 的直流负反馈减小 I_C 漂移；R_E 上的直流压降会压缩输出摆幅，且稳定作用不能完全消除漂移。",
+      "difficulty": "中等",
+      "tags": [
+        "分压式偏置",
+        "Q点稳定",
+        "工程近似"
+      ]
+    },
+    {
+      "id": "Q-CH02-0053",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "fill",
+      "stem": "在发射极电阻 R_E 两端并联旁路电容，可减小 R_E 对交流增益的影响，但不会改变直流的负反馈，因此 Q 点仍能保持____。",
+      "options": [],
+      "answer": [
+        "稳定",
+        "基本稳定",
+        "稳定状态"
+      ],
+      "explanation": "旁路电容只改变交流通路，直流负反馈依然存在，所以 Q 点仍基本稳定。",
+      "difficulty": "基础",
+      "tags": [
+        "旁路电容",
+        "Q点稳定",
+        "交直流通路"
+      ]
+    },
+    {
+      "id": "Q-CH02-0054",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "fill",
+      "stem": "分压式偏置电路中，通常要求分压支路的电流远大于基极电流，其目的是使基极电位基本由分压电阻决定，即基极电位基本____。",
+      "options": [],
+      "answer": [
+        "固定",
+        "不变",
+        "恒定",
+        "稳定"
+      ],
+      "explanation": "分压支路电流远大于 I_B 时，I_B 对分压的影响很小，U_B 基本固定，Q 点才主要由电阻比值和 R_E 决定。",
+      "difficulty": "中等",
+      "tags": [
+        "分压式偏置",
+        "基极电位",
+        "近似条件"
+      ]
+    },
+    {
+      "id": "Q-CH02-0055",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "fill",
+      "stem": "分压式偏置电路中，流过发射极电阻的电流 I_E 与基极电位关系为 U_BE=U_B−____。",
+      "options": [],
+      "answer": [
+        "U_E",
+        "UE",
+        "Ue",
+        "U_E（发射极电压）"
+      ],
+      "explanation": "发射极电位 U_E≈I_E R_E，而 U_BE=U_B−U_E；当 I_E 增大使 U_E 升高时，U_BE 减小，形成负反馈。",
+      "difficulty": "中等",
+      "tags": [
+        "分压式偏置",
+        "U_BE",
+        "U_E"
+      ]
+    },
+    {
+      "id": "Q-CH02-0056",
+      "chapter": 2,
+      "section": "2.5",
+      "knowledge_card_id": "KC-02-07",
+      "type": "fill",
+      "stem": "分压式偏置电路中，U_B≈4.7 V，U_BE≈0.7 V，R_E=2 kΩ，忽略基极电流对分压的影响，则 I_E≈____mA。",
+      "options": [],
+      "answer": [
+        "2",
+        "2mA",
+        "2.0",
+        "2 mA"
+      ],
+      "explanation": "U_E=U_B−U_BE=4.7−0.7=4.0 V，I_E=U_E/R_E=4.0 V/2 kΩ=2 mA。",
+      "difficulty": "综合",
+      "tags": [
+        "分压式偏置",
+        "I_E",
+        "计算"
+      ]
+    },
+    {
+      "id": "Q-CH02-0057",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "single",
+      "stem": "共集电极放大电路（射极跟随器）的电压增益和相位特性是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "略小于 1，输出与输入同相"
+        },
+        {
+          "key": "B",
+          "text": "略大于 1，输出与输入同相"
+        },
+        {
+          "key": "C",
+          "text": "很大，输出与输入反相"
+        },
+        {
+          "key": "D",
+          "text": "约等于 0，输出与输入反相"
+        }
+      ],
+      "answer": "A",
+      "explanation": "共集电路电压增益略小于 1 且输出与输入同相，输出电压跟随输入电压，故称射极跟随器。",
+      "difficulty": "基础",
+      "tags": [
+        "共集电极",
+        "射极跟随器",
+        "电压增益"
+      ]
+    },
+    {
+      "id": "Q-CH02-0058",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "single",
+      "stem": "共基极放大电路的输入信号和输出信号分别取自哪个电极？",
+      "options": [
+        {
+          "key": "A",
+          "text": "基极输入、发射极输出"
+        },
+        {
+          "key": "B",
+          "text": "基极输入、集电极输出"
+        },
+        {
+          "key": "C",
+          "text": "发射极输入、集电极输出"
+        },
+        {
+          "key": "D",
+          "text": "集电极输入、基极输出"
+        }
+      ],
+      "answer": "C",
+      "explanation": "共基极电路以基极为公共端，信号从发射极输入、从集电极输出；它具有输入电阻低、高频性能好的特点。",
+      "difficulty": "中等",
+      "tags": [
+        "共基极",
+        "输入电极",
+        "输出电极"
+      ]
+    },
+    {
+      "id": "Q-CH02-0059",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "single",
+      "stem": "若需要高输入电阻、低输出电阻的缓冲隔离级，应优先选用哪种组态？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共射极"
+        },
+        {
+          "key": "B",
+          "text": "共集电极"
+        },
+        {
+          "key": "C",
+          "text": "共基极"
+        },
+        {
+          "key": "D",
+          "text": "共射—共基组合中的共基级"
+        }
+      ],
+      "answer": "B",
+      "explanation": "共集电极电路输入电阻高、输出电阻低、电压增益接近 1，适合作缓冲隔离级。",
+      "difficulty": "基础",
+      "tags": [
+        "共集电极",
+        "缓冲隔离",
+        "组态选择"
+      ]
+    },
+    {
+      "id": "Q-CH02-0060",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "single",
+      "stem": "某放大级的输入信号加在发射极、输出取自集电极，基极交流接地。下列关于该电路的判断正确的是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共集电极电路，电压增益略小于 1"
+        },
+        {
+          "key": "B",
+          "text": "共射极电路，输出与输入反相"
+        },
+        {
+          "key": "C",
+          "text": "共基极电路，电压增益较高、输出与输入同相，输入电阻较低"
+        },
+        {
+          "key": "D",
+          "text": "共集电极电路，输出电阻很高"
+        }
+      ],
+      "answer": "C",
+      "explanation": "信号从发射极输入、集电极输出，基极为公共端，是共基极电路；它电压增益较高、同相，输入电阻低，高频性能较好。",
+      "difficulty": "综合",
+      "tags": [
+        "共基极",
+        "组态识别",
+        "组态特点"
+      ]
+    },
+    {
+      "id": "Q-CH02-0061",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "multiple",
+      "stem": "关于三种基本组态的比较，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "共射电路电压增益高且输出与输入反相"
+        },
+        {
+          "key": "B",
+          "text": "共集电路电压增益接近 1 且同相，输入电阻高、输出电阻低"
+        },
+        {
+          "key": "C",
+          "text": "共基电路输入电阻低，高频性能较好"
+        },
+        {
+          "key": "D",
+          "text": "三种组态的输入电阻都近似相同且很高"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "共射反相且电压增益高；共集同相、电压增益略小于 1、高输入低输出；共基同相、电压增益较高、低输入电阻、高频性能好。",
+      "difficulty": "中等",
+      "tags": [
+        "组态比较",
+        "共射",
+        "共集与共基"
+      ]
+    },
+    {
+      "id": "Q-CH02-0062",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "judge",
+      "stem": "共集电极放大电路的电压增益通常略大于 1，因此常用来获得高电压增益。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "共集电极电路电压增益略小于 1，但输入电阻高、输出电阻低，主要用于缓冲隔离和电流放大作用；需要高电压增益时应选共射电路。",
+      "difficulty": "中等",
+      "tags": [
+        "共集电极",
+        "电压增益",
+        "组态选择"
+      ]
+    },
+    {
+      "id": "Q-CH02-0063",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "fill",
+      "stem": "共集电极放大电路又称射极跟随器，其输出电压与输入电压相位____。",
+      "options": [],
+      "answer": [
+        "相同",
+        "同相",
+        "一致"
+      ],
+      "explanation": "共集电极电路输出电压跟随输入电压，二者同相，电压增益为略小于 1 的正值。",
+      "difficulty": "基础",
+      "tags": [
+        "共集电极",
+        "射极跟随器",
+        "相位"
+      ]
+    },
+    {
+      "id": "Q-CH02-0064",
+      "chapter": 2,
+      "section": "2.6",
+      "knowledge_card_id": "KC-02-08",
+      "type": "fill",
+      "stem": "共基极放大电路通常具有输入电阻____、输出电阻高、高频性能较好的特点。",
+      "options": [],
+      "answer": [
+        "低",
+        "较低",
+        "小",
+        "很小"
+      ],
+      "explanation": "共基极电路输入电阻通常很低，输出电阻高；其高频性能较好，但不宜当作高输入电阻级使用。",
+      "difficulty": "中等",
+      "tags": [
+        "共基极",
+        "输入电阻",
+        "高频性能"
+      ]
+    },
+    {
+      "id": "Q-CH02-0065",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "single",
+      "stem": "多级放大电路的总电压增益与各级电压增益的关系是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "等于各级电压增益之和"
+        },
+        {
+          "key": "B",
+          "text": "等于各级电压增益的算术平均"
+        },
+        {
+          "key": "C",
+          "text": "等于各级电压增益的乘积（各增益已计入相应负载）"
+        },
+        {
+          "key": "D",
+          "text": "只由第一级电压增益决定"
+        }
+      ],
+      "answer": "C",
+      "explanation": "多级放大电路总电压增益等于各级电压增益的乘积，用分贝表示时等于各级增益分贝数之和。",
+      "difficulty": "基础",
+      "tags": [
+        "多级放大",
+        "总电压增益",
+        "级联"
+      ]
+    },
+    {
+      "id": "Q-CH02-0066",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "single",
+      "stem": "多级放大电路的总输入电阻和总输出电阻分别主要由哪一级决定？",
+      "options": [
+        {
+          "key": "A",
+          "text": "第一级输入电阻、末级输出电阻"
+        },
+        {
+          "key": "B",
+          "text": "末级输入电阻、第一级输出电阻"
+        },
+        {
+          "key": "C",
+          "text": "均为第一级对应电阻"
+        },
+        {
+          "key": "D",
+          "text": "均为末级对应电阻"
+        }
+      ],
+      "answer": "A",
+      "explanation": "总输入电阻由第一级决定，总输出电阻由末级决定；但计算各级增益时必须计入级间负载效应。",
+      "difficulty": "基础",
+      "tags": [
+        "多级放大",
+        "输入电阻",
+        "输出电阻"
+      ]
+    },
+    {
+      "id": "Q-CH02-0067",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "single",
+      "stem": "两级放大电路每级电压增益均为 20 dB，则总电压增益为多少 dB、对应电压放大倍数约为多少？",
+      "options": [
+        {
+          "key": "A",
+          "text": "40 dB，40 倍"
+        },
+        {
+          "key": "B",
+          "text": "40 dB，100 倍"
+        },
+        {
+          "key": "C",
+          "text": "20 dB，20 倍"
+        },
+        {
+          "key": "D",
+          "text": "400 dB，400 倍"
+        }
+      ],
+      "answer": "B",
+      "explanation": "总增益分贝数为 20 dB+20 dB=40 dB；电压放大倍数为 10^(40/20)=100 倍。",
+      "difficulty": "综合",
+      "tags": [
+        "多级放大",
+        "分贝",
+        "电压增益"
+      ]
+    },
+    {
+      "id": "Q-CH02-0068",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "multiple",
+      "stem": "关于多级放大电路的耦合方式和级间负载，下列说法正确的有哪些？（多选）",
+      "options": [
+        {
+          "key": "A",
+          "text": "计算前级电压增益时，应把后级输入电阻作为前级的负载"
+        },
+        {
+          "key": "B",
+          "text": "总电压增益等于各级电压增益的乘积，且各增益已计入相应负载"
+        },
+        {
+          "key": "C",
+          "text": "直接耦合会传递并放大零点漂移"
+        },
+        {
+          "key": "D",
+          "text": "阻容耦合不存在低频带宽限制"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "前级增益须计入后级输入电阻的负载效应；总增益为各级增益乘积；直接耦合会传递并放大零点漂移，阻容耦合受低频带宽限制。",
+      "difficulty": "中等",
+      "tags": [
+        "级间负载",
+        "耦合方式",
+        "零点漂移"
+      ]
+    },
+    {
+      "id": "Q-CH02-0069",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "fill",
+      "stem": "多级放大电路用分贝表示总增益时，总增益 dB 等于各级增益 dB 之____。",
+      "options": [],
+      "answer": [
+        "和",
+        "总和",
+        "和值"
+      ],
+      "explanation": "分级增益相乘对应分贝数相加，即 A_u(dB)=ΣA_uk(dB)。",
+      "difficulty": "基础",
+      "tags": [
+        "多级放大",
+        "分贝",
+        "总增益"
+      ]
+    },
+    {
+      "id": "Q-CH02-0070",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "fill",
+      "stem": "在多级放大电路中，若后级输入电阻较小，则它对前级的负载效应较____（显著/不显著）。",
+      "options": [],
+      "answer": [
+        "显著",
+        "明显",
+        "较显著"
+      ],
+      "explanation": "后级输入电阻与前级输出电阻形成分压或并联负载，输入电阻越小，对前级增益的降低越明显。",
+      "difficulty": "中等",
+      "tags": [
+        "级间负载",
+        "输入电阻",
+        "负载效应"
+      ]
+    },
+    {
+      "id": "Q-CH02-0071",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "fill",
+      "stem": "直接耦合放大电路能够放大直流和缓慢变化的信号，但存在____逐级被放大的问题。",
+      "options": [],
+      "answer": [
+        "零点漂移",
+        "零点",
+        "零漂"
+      ],
+      "explanation": "直接耦合没有隔直电容，各级直流工作点相互影响，温度等引起的零点漂移会逐级传递并被放大。",
+      "difficulty": "中等",
+      "tags": [
+        "直接耦合",
+        "零点漂移",
+        "多级放大"
+      ]
+    },
+    {
+      "id": "Q-CH02-0072",
+      "chapter": 2,
+      "section": "2.7",
+      "knowledge_card_id": "KC-02-09",
+      "type": "fill",
+      "stem": "某两级放大电路第一级电压增益为 −10，第二级电压增益为 −20（均已计入级间负载），则总电压增益为____。",
+      "options": [],
+      "answer": [
+        "200",
+        "200倍",
+        "+200"
+      ],
+      "explanation": "总电压增益为两级增益乘积：A_u=(−10)×(−20)=200，两级反相合起来总输出与输入同相。",
+      "difficulty": "综合",
+      "tags": [
+        "多级放大",
+        "总电压增益",
+        "相位"
+      ]
+    }
+  ]
+}

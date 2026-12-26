@@ -2,14 +2,13 @@
   "schema_version": "1.0",
   "status": "in_progress",
   "target_total": 600,
-  "total_written": 30,
-  "completed_chapters": [],
-  "in_progress_chapters": [
-    1
-  ],
-  "pending_chapters": [
+  "total_written": 144,
+  "completed_chapters": [
     1,
-    2,
+    2
+  ],
+  "in_progress_chapters": [],
+  "pending_chapters": [
     3,
     4,
     5,
@@ -21,8 +20,8 @@
     11
   ],
   "counts": {
-    "1": 30,
-    "2": 0,
+    "1": 72,
+    "2": 72,
     "3": 0,
     "4": 0,
     "5": 0,
@@ -45,9 +44,19 @@
       "note": "第1章30题 AI 自拟样例题已写入，等待前端接入验证。",
       "total_after": 30,
       "completed_after": []
+    },
+    {
+      "at": "2026-12-26T10:49:12.842Z",
+      "action": "chapter-batch",
+      "note": "第1章补足为72题；第2章新增72题（AI自拟自测）。",
+      "total_after": 144,
+      "completed_after": [
+        1,
+        2
+      ]
     }
   ],
-  "updated_at": "2026-12-26T10:40:27.600Z",
-  "notes": "第1章30题 AI 自拟样例题已写入，等待前端接入验证。",
+  "updated_at": "2026-12-26T10:49:16.245Z",
+  "notes": "第1章补足为72题；第2章新增72题（AI自拟自测）。",
   "questions_sha256": "C74EC3B0391C878B2F415D3885693DF4CBB4A7B4DAA3B86D8BB3E5A316574AA2"
 }
