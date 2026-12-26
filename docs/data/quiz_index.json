@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "title": "模拟电子技术基础 · AI 自拟自测题索引",
   "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
-  "total": 244,
+  "total": 340,
   "target_total": 600,
-  "generated_at": "2026-12-26T10:49:19.871Z",
+  "generated_at": "2026-12-26T10:49:23.482Z",
   "validated": true,
   "file_format": "每章 JSON 对象：{schema_version,chapter,title,disclaimer,count,questions[]}",
   "files": {
@@ -81,28 +81,28 @@
       "chapter": 5,
       "title": "放大电路的频率特性",
       "target": 46,
-      "count": 0,
-      "status": "pending",
+      "count": 46,
+      "status": "completed",
       "file": "data/quiz/CH05.json",
       "types": {
-        "single": 0,
-        "multiple": 0,
-        "fill": 0,
-        "judge": 0
+        "single": 19,
+        "multiple": 6,
+        "fill": 19,
+        "judge": 2
       }
     },
     "6": {
       "chapter": 6,
       "title": "反馈和负反馈放大电路",
       "target": 50,
-      "count": 0,
-      "status": "pending",
+      "count": 50,
+      "status": "completed",
       "file": "data/quiz/CH06.json",
       "types": {
-        "single": 0,
-        "multiple": 0,
-        "fill": 0,
-        "judge": 0
+        "single": 21,
+        "multiple": 6,
+        "fill": 21,
+        "judge": 2
       }
     },
     "7": {
@@ -739,6 +739,201 @@
         "Q-CH04-0049",
         "Q-CH04-0050"
       ]
+    },
+    "KC-05-01": {
+      "count": 12,
+      "types": {
+        "single": 5,
+        "multiple": 2,
+        "fill": 4,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH05-0001",
+        "Q-CH05-0002",
+        "Q-CH05-0003",
+        "Q-CH05-0004",
+        "Q-CH05-0005",
+        "Q-CH05-0006",
+        "Q-CH05-0007",
+        "Q-CH05-0008",
+        "Q-CH05-0009",
+        "Q-CH05-0010",
+        "Q-CH05-0011",
+        "Q-CH05-0012"
+      ]
+    },
+    "KC-05-02": {
+      "count": 12,
+      "types": {
+        "single": 5,
+        "multiple": 2,
+        "fill": 4,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH05-0013",
+        "Q-CH05-0014",
+        "Q-CH05-0015",
+        "Q-CH05-0016",
+        "Q-CH05-0017",
+        "Q-CH05-0018",
+        "Q-CH05-0019",
+        "Q-CH05-0020",
+        "Q-CH05-0021",
+        "Q-CH05-0022",
+        "Q-CH05-0023",
+        "Q-CH05-0024"
+      ]
+    },
+    "KC-05-03": {
+      "count": 11,
+      "types": {
+        "single": 5,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH05-0025",
+        "Q-CH05-0026",
+        "Q-CH05-0027",
+        "Q-CH05-0028",
+        "Q-CH05-0029",
+        "Q-CH05-0030",
+        "Q-CH05-0031",
+        "Q-CH05-0032",
+        "Q-CH05-0033",
+        "Q-CH05-0034",
+        "Q-CH05-0035"
+      ]
+    },
+    "KC-05-04": {
+      "count": 11,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 6,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH05-0036",
+        "Q-CH05-0037",
+        "Q-CH05-0038",
+        "Q-CH05-0039",
+        "Q-CH05-0040",
+        "Q-CH05-0041",
+        "Q-CH05-0042",
+        "Q-CH05-0043",
+        "Q-CH05-0044",
+        "Q-CH05-0045",
+        "Q-CH05-0046"
+      ]
+    },
+    "KC-06-01": {
+      "count": 10,
+      "types": {
+        "single": 5,
+        "multiple": 1,
+        "fill": 3,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH06-0001",
+        "Q-CH06-0002",
+        "Q-CH06-0003",
+        "Q-CH06-0004",
+        "Q-CH06-0005",
+        "Q-CH06-0006",
+        "Q-CH06-0007",
+        "Q-CH06-0008",
+        "Q-CH06-0009",
+        "Q-CH06-0010"
+      ]
+    },
+    "KC-06-02": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 2,
+        "fill": 4,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH06-0011",
+        "Q-CH06-0012",
+        "Q-CH06-0013",
+        "Q-CH06-0014",
+        "Q-CH06-0015",
+        "Q-CH06-0016",
+        "Q-CH06-0017",
+        "Q-CH06-0018",
+        "Q-CH06-0019",
+        "Q-CH06-0020"
+      ]
+    },
+    "KC-06-03": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH06-0021",
+        "Q-CH06-0022",
+        "Q-CH06-0023",
+        "Q-CH06-0024",
+        "Q-CH06-0025",
+        "Q-CH06-0026",
+        "Q-CH06-0027",
+        "Q-CH06-0028",
+        "Q-CH06-0029",
+        "Q-CH06-0030"
+      ]
+    },
+    "KC-06-04": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH06-0031",
+        "Q-CH06-0032",
+        "Q-CH06-0033",
+        "Q-CH06-0034",
+        "Q-CH06-0035",
+        "Q-CH06-0036",
+        "Q-CH06-0037",
+        "Q-CH06-0038",
+        "Q-CH06-0039",
+        "Q-CH06-0040"
+      ]
+    },
+    "KC-06-05": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 4,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH06-0041",
+        "Q-CH06-0042",
+        "Q-CH06-0043",
+        "Q-CH06-0044",
+        "Q-CH06-0045",
+        "Q-CH06-0046",
+        "Q-CH06-0047",
+        "Q-CH06-0048",
+        "Q-CH06-0049",
+        "Q-CH06-0050"
+      ]
     }
   },
   "progress_file": "data/quiz/_progress.json",
@@ -748,8 +943,8 @@
     "2": 72,
     "3": 50,
     "4": 50,
-    "5": 0,
-    "6": 0,
+    "5": 46,
+    "6": 50,
     "7": 0,
     "8": 0,
     "9": 0,

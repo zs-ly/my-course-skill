@@ -1,0 +1,1291 @@
+{
+  "schema_version": "1.0",
+  "chapter": 5,
+  "title": "放大电路的频率特性",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "count": 46,
+  "questions": [
+    {
+      "id": "Q-CH05-0001",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "single",
+      "stem": "在阻容耦合共射放大电路中，主要决定下限截止频率 f_L 的电容是哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "耦合电容和旁路电容"
+        },
+        {
+          "key": "B",
+          "text": "晶体管极间电容和负载电容"
+        },
+        {
+          "key": "C",
+          "text": "只有电源滤波电容"
+        },
+        {
+          "key": "D",
+          "text": "只有分布电感"
+        }
+      ],
+      "answer": "A",
+      "explanation": "耦合、旁路电容容量大，低频时容抗增大，使增益下降，主要限制下限截止频率；极间与负载电容主要影响高频。",
+      "difficulty": "基础",
+      "tags": [
+        "下限截止频率",
+        "耦合旁路电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0002",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "single",
+      "stem": "放大电路的上限截止频率 f_H，通常定义为中频电压增益下降到中频值的多少倍时所对应的频率？",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.5"
+        },
+        {
+          "key": "B",
+          "text": "0.707"
+        },
+        {
+          "key": "C",
+          "text": "0.9"
+        },
+        {
+          "key": "D",
+          "text": "0.1"
+        }
+      ],
+      "answer": "B",
+      "explanation": "上限截止频率处电压增益约为中频值的 0.707 倍，即下降 3 dB；该频率处的输出功率约为中频时的一半。",
+      "difficulty": "基础",
+      "tags": [
+        "上限截止频率",
+        "3dB"
+      ]
+    },
+    {
+      "id": "Q-CH05-0003",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "single",
+      "stem": "已知放大电路的上限截止频率为 f_H、下限截止频率为 f_L，则通频带 f_BW 等于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "f_H+f_L"
+        },
+        {
+          "key": "B",
+          "text": "f_H−f_L"
+        },
+        {
+          "key": "C",
+          "text": "f_H·f_L"
+        },
+        {
+          "key": "D",
+          "text": "f_H/f_L"
+        }
+      ],
+      "answer": "B",
+      "explanation": "通频带是 f_L 与 f_H 之间的频率范围，即 f_BW=f_H−f_L；当 f_H≫f_L 时常用 f_H 近似。",
+      "difficulty": "基础",
+      "tags": [
+        "通频带",
+        "截止频率"
+      ]
+    },
+    {
+      "id": "Q-CH05-0004",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "single",
+      "stem": "由放大电路频率特性不均匀所引起的幅频失真和相频失真，统称为什么失真？",
+      "options": [
+        {
+          "key": "A",
+          "text": "非线性失真"
+        },
+        {
+          "key": "B",
+          "text": "线性失真"
+        },
+        {
+          "key": "C",
+          "text": "饱和失真"
+        },
+        {
+          "key": "D",
+          "text": "交越失真"
+        }
+      ],
+      "answer": "B",
+      "explanation": "这类失真是由线性电抗元件对不同频率信号的增益和相移不同造成的，属于线性失真，应与大信号非线性失真区分。",
+      "difficulty": "基础",
+      "tags": [
+        "线性失真",
+        "频率失真"
+      ]
+    },
+    {
+      "id": "Q-CH05-0005",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "single",
+      "stem": "研究放大电路频率响应的稳态法中，通常使用下列哪组指标？",
+      "options": [
+        {
+          "key": "A",
+          "text": "上升时间和平顶降落"
+        },
+        {
+          "key": "B",
+          "text": "幅频特性、相频特性及截止频率"
+        },
+        {
+          "key": "C",
+          "text": "静态工作点和最大不失真输出电压"
+        },
+        {
+          "key": "D",
+          "text": "仅用非线性失真系数"
+        }
+      ],
+      "answer": "B",
+      "explanation": "稳态法用幅频、相频特性描述，并以 f_L、f_H 和 f_BW 等指标概括；上升时间、平顶降落属于瞬态法指标。",
+      "difficulty": "中等",
+      "tags": [
+        "稳态法",
+        "频率响应"
+      ]
+    },
+    {
+      "id": "Q-CH05-0006",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "multiple",
+      "stem": "关于放大电路的频率响应，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "耦合电容和旁路电容主要影响低频响应"
+        },
+        {
+          "key": "B",
+          "text": "极间电容和负载电容主要影响高频响应"
+        },
+        {
+          "key": "C",
+          "text": "频率特性不均匀可能同时造成幅频失真和相频失真"
+        },
+        {
+          "key": "D",
+          "text": "通频带等于 f_H 与 f_L 之和"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "大电容影响低频，小电容影响高频；增益和相移随频率变化分别引起幅频、相频失真。通频带应为 f_H−f_L，故 D 错误。",
+      "difficulty": "中等",
+      "tags": [
+        "频率响应",
+        "电容影响"
+      ]
+    },
+    {
+      "id": "Q-CH05-0007",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "multiple",
+      "stem": "关于频率响应的稳态分析法与瞬态分析法，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "稳态法用幅频、相频特性描述，常用 f_L、f_H、f_BW 等指标"
+        },
+        {
+          "key": "B",
+          "text": "瞬态法可用上升时间、平顶降落等指标描述"
+        },
+        {
+          "key": "C",
+          "text": "两种方法从不同侧面描述同一频率响应特性"
+        },
+        {
+          "key": "D",
+          "text": "瞬态法分析时不必要求放大电路工作在线性小信号范围"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "稳态法侧重频域指标，瞬态法侧重时域波形指标，二者相互联系；讨论线性频率响应仍以线性小信号为前提，故 D 错误。",
+      "difficulty": "中等",
+      "tags": [
+        "稳态与瞬态",
+        "线性小信号"
+      ]
+    },
+    {
+      "id": "Q-CH05-0008",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "judge",
+      "stem": "放大电路只要不出现截止失真、饱和失真等大信号非线性失真，其幅频特性和相频特性不均匀也不会产生波形失真。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "即使工作在线性区，不同频率分量的增益和相位不一致也会造成线性失真，因此该说法错误。",
+      "difficulty": "中等",
+      "tags": [
+        "线性失真",
+        "频率响应"
+      ]
+    },
+    {
+      "id": "Q-CH05-0009",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "fill",
+      "stem": "在中频区分析时，耦合电容和旁路电容一般可视为____。",
+      "options": [],
+      "answer": [
+        "短路",
+        "短接"
+      ],
+      "explanation": "中频时耦合、旁路电容容抗很小，可视为短路；极间电容和负载电容容抗很大，可视为开路。",
+      "difficulty": "基础",
+      "tags": [
+        "中频区",
+        "电容处理"
+      ]
+    },
+    {
+      "id": "Q-CH05-0010",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "fill",
+      "stem": "某放大电路中频电压增益为 1000，在 f_H 处的电压增益约为____dB（取整数）。",
+      "options": [],
+      "answer": [
+        "57",
+        "57dB",
+        "57 dB"
+      ],
+      "explanation": "中频增益 1000 对应 60 dB，f_H 处下降 3 dB，约为 57 dB；也可由 20lg(0.707×1000)≈57 dB 得到。",
+      "difficulty": "综合",
+      "tags": [
+        "上限截止频率",
+        "分贝"
+      ]
+    },
+    {
+      "id": "Q-CH05-0011",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "fill",
+      "stem": "由耦合电容和旁路电容引起的增益下降，主要发生在放大电路的____频区。",
+      "options": [],
+      "answer": [
+        "低",
+        "低频",
+        "低频率",
+        "低频区"
+      ],
+      "explanation": "低频时大电容的容抗不可忽略，使信号衰减并产生附加相移。",
+      "difficulty": "基础",
+      "tags": [
+        "低频响应",
+        "耦合电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0012",
+      "chapter": 5,
+      "section": "5.1",
+      "knowledge_card_id": "KC-05-01",
+      "type": "fill",
+      "stem": "瞬态法中，描述矩形脉冲顶部随时间逐渐下降的指标是____。",
+      "options": [],
+      "answer": [
+        "平顶降落",
+        "顶部降落",
+        "平顶下降"
+      ],
+      "explanation": "平顶降落反映放大器对低频分量放大不足，与下限截止频率相关。",
+      "difficulty": "中等",
+      "tags": [
+        "瞬态法",
+        "平顶降落"
+      ]
+    },
+    {
+      "id": "Q-CH05-0013",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "single",
+      "stem": "在晶体管高频混合 π 模型中，跨接在输入与输出回路之间、产生密勒效应的主要电容是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "C_b′e（发射结电容）"
+        },
+        {
+          "key": "B",
+          "text": "C_b′c（集电结电容）"
+        },
+        {
+          "key": "C",
+          "text": "耦合电容 C1"
+        },
+        {
+          "key": "D",
+          "text": "负载电容 C_L"
+        }
+      ],
+      "answer": "B",
+      "explanation": "C_b′c 跨接在 b′ 与 c 之间，构成输入与输出之间的反馈通路，是密勒效应的主要来源；C_b′e 在输入侧对地。",
+      "difficulty": "基础",
+      "tags": [
+        "混合π模型",
+        "集电结电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0014",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "single",
+      "stem": "密勒定理处理跨接在输入、输出之间的阻抗时，把它等效为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "输入侧和输出侧各自对地的并联阻抗"
+        },
+        {
+          "key": "B",
+          "text": "输入回路中的一个串联阻抗"
+        },
+        {
+          "key": "C",
+          "text": "输出回路中的一个串联阻抗"
+        },
+        {
+          "key": "D",
+          "text": "一个与信号源串联的理想电压源"
+        }
+      ],
+      "answer": "A",
+      "explanation": "密勒等效把跨接阻抗拆成输入、输出两个对地并联等效阻抗，从而把电路化为两个 RC 回路估算。",
+      "difficulty": "中等",
+      "tags": [
+        "密勒定理",
+        "等效电路"
+      ]
+    },
+    {
+      "id": "Q-CH05-0015",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "single",
+      "stem": "共射放大器中频电压增益 A_u=−100，跨接电容 C_b′c=2 pF。按密勒近似，输入端的等效电容约为多少？",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 pF"
+        },
+        {
+          "key": "B",
+          "text": "100 pF"
+        },
+        {
+          "key": "C",
+          "text": "202 pF"
+        },
+        {
+          "key": "D",
+          "text": "198 pF"
+        }
+      ],
+      "answer": "C",
+      "explanation": "输入端密勒电容 C_M=(1+|A_u|)C_b′c=(1+100)×2 pF=202 pF，共射反相增益使输入电容显著增大。",
+      "difficulty": "中等",
+      "tags": [
+        "密勒电容",
+        "共射"
+      ]
+    },
+    {
+      "id": "Q-CH05-0016",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "single",
+      "stem": "某放大电路高频输入回路的等效电阻 R′=2 kΩ、等效电容 C′=50 pF，若该回路为单时间常数，则对应的上限截止频率约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "159 kHz"
+        },
+        {
+          "key": "B",
+          "text": "1.59 MHz"
+        },
+        {
+          "key": "C",
+          "text": "15.9 MHz"
+        },
+        {
+          "key": "D",
+          "text": "3.18 MHz"
+        }
+      ],
+      "answer": "B",
+      "explanation": "τ=R′C′=2×10³ Ω×50×10⁻¹² F=100 ns，f_H=1/(2πτ)≈1.59 MHz。",
+      "difficulty": "中等",
+      "tags": [
+        "时间常数",
+        "上限截止频率"
+      ]
+    },
+    {
+      "id": "Q-CH05-0017",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "single",
+      "stem": "某共射放大器 |A_u|=80，C_b′c=3 pF，C_b′e=100 pF（视为输入端对地电容）。按密勒近似，输入端总等效电容约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "103 pF"
+        },
+        {
+          "key": "B",
+          "text": "243 pF"
+        },
+        {
+          "key": "C",
+          "text": "343 pF"
+        },
+        {
+          "key": "D",
+          "text": "767 pF"
+        }
+      ],
+      "answer": "C",
+      "explanation": "C_in≈C_b′e+(1+|A_u|)C_b′c=100 pF+81×3 pF=343 pF，密勒电容是主要部分。",
+      "difficulty": "综合",
+      "tags": [
+        "密勒近似",
+        "输入电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0018",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "multiple",
+      "stem": "关于晶体管高频混合 π 模型，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "模型中含有 r_bb′、r_b′e、g_m 等参数"
+        },
+        {
+          "key": "B",
+          "text": "模型中含有发射结电容 C_b′e 和集电结电容 C_b′c"
+        },
+        {
+          "key": "C",
+          "text": "C_b′c 跨接在输入与输出之间，会引入反馈作用"
+        },
+        {
+          "key": "D",
+          "text": "高频分析时耦合电容和旁路电容起主要作用"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "混合 π 模型用 r_bb′、r_b′e、g_m 及 C_b′e、C_b′c 等描述高频小信号工作；高频时极间电容不可忽略，大容量的耦合、旁路电容可视为短路，故 D 错误。",
+      "difficulty": "中等",
+      "tags": [
+        "混合π模型",
+        "高频等效"
+      ]
+    },
+    {
+      "id": "Q-CH05-0019",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "multiple",
+      "stem": "关于密勒等效及其适用条件，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "把跨接阻抗等效为输入、输出两端各自对地的并联阻抗"
+        },
+        {
+          "key": "B",
+          "text": "等效时通常采用中频电压增益近似"
+        },
+        {
+          "key": "C",
+          "text": "忽略了通过跨接电容的直接前馈作用"
+        },
+        {
+          "key": "D",
+          "text": "它是精确等效，对任何频率和任何组态都严格成立"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "密勒等效是依据中频增益的近似，忽略了跨接电容的直接前馈；不同组态等效电容的大小甚至符号可能不同，不能无条件套用。",
+      "difficulty": "综合",
+      "tags": [
+        "密勒定理",
+        "近似条件"
+      ]
+    },
+    {
+      "id": "Q-CH05-0020",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "judge",
+      "stem": "用密勒定理处理 C_b′c 后，可把原来跨接在输入、输出之间的电容化为两个对地电容，并忽略该电容的直接前馈作用；因此这是一种近似分析。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "密勒等效依赖中频增益近似并忽略直接前馈，并不是精确等效；得到两个 RC 回路后便可估算上限频率。",
+      "difficulty": "中等",
+      "tags": [
+        "密勒等效",
+        "近似分析"
+      ]
+    },
+    {
+      "id": "Q-CH05-0021",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "fill",
+      "stem": "在共射放大器中，C_b′c 经密勒等效后，输入端的等效电容显著____。",
+      "options": [],
+      "answer": [
+        "增大",
+        "变大",
+        "增加"
+      ],
+      "explanation": "共射级反相且电压增益较大，使输入端密勒电容约为 (1+|A_u|)C_b′c。",
+      "difficulty": "基础",
+      "tags": [
+        "密勒效应",
+        "输入电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0022",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "fill",
+      "stem": "密勒等效中输出端等效电容为 C_b′c(1+1/|A_u|)。若 |A_u|=100、C_b′c=2 pF，则输出端等效电容约为____pF（保留两位小数）。",
+      "options": [],
+      "answer": [
+        "2.02",
+        "2.02pF",
+        "2.02 pF"
+      ],
+      "explanation": "2 pF×(1+1/100)=2.02 pF，远小于输入端密勒电容 202 pF。",
+      "difficulty": "中等",
+      "tags": [
+        "密勒等效",
+        "输出电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0023",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "fill",
+      "stem": "密勒等效后，分别比较输入、输出回路的时间常数；上限截止频率主要受时间常数较____的那个回路限制。",
+      "options": [],
+      "answer": [
+        "大",
+        "较大",
+        "最大"
+      ],
+      "explanation": "时间常数越大的回路对应越低的转折频率，通常输入回路因密勒电容增大成为主要限制。",
+      "difficulty": "中等",
+      "tags": [
+        "时间常数",
+        "上限截止频率"
+      ]
+    },
+    {
+      "id": "Q-CH05-0024",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-02",
+      "type": "fill",
+      "stem": "估算密勒等效电容时，通常采用放大器的____电压增益。",
+      "options": [],
+      "answer": [
+        "中频",
+        "中频区",
+        "中频电压增益"
+      ],
+      "explanation": "密勒等效以中频电压增益近似，忽略通过跨接电容的直接前馈。",
+      "difficulty": "中等",
+      "tags": [
+        "密勒近似",
+        "中频增益"
+      ]
+    },
+    {
+      "id": "Q-CH05-0025",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "single",
+      "stem": "晶体管特征频率 f_T 是指下列哪个频率？",
+      "options": [
+        {
+          "key": "A",
+          "text": "电流放大系数 |β| 下降到 1 时的频率"
+        },
+        {
+          "key": "B",
+          "text": "电流放大系数下降到低频值 0.707 倍时的频率"
+        },
+        {
+          "key": "C",
+          "text": "电压增益下降到 1 时的频率"
+        },
+        {
+          "key": "D",
+          "text": "放大电路下限截止频率"
+        }
+      ],
+      "answer": "A",
+      "explanation": "特征频率 f_T 是电流放大系数 |β| 下降为 1 时的工作频率；β 下降为低频值 0.707 倍对应的是 β 的截止频率 f_β。",
+      "difficulty": "基础",
+      "tags": [
+        "特征频率",
+        "β截止频率"
+      ]
+    },
+    {
+      "id": "Q-CH05-0026",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "single",
+      "stem": "阻容耦合单管共射放大电路的下限截止频率主要受哪些元件限制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "耦合电容和发射极旁路电容"
+        },
+        {
+          "key": "B",
+          "text": "结电容 C_b′e 与 C_b′c"
+        },
+        {
+          "key": "C",
+          "text": "负载电容"
+        },
+        {
+          "key": "D",
+          "text": "电源内阻"
+        }
+      ],
+      "answer": "A",
+      "explanation": "耦合、旁路电容容量大，低频容抗增大导致下限截止；极间电容和负载电容主要限制上限频率。",
+      "difficulty": "基础",
+      "tags": [
+        "下限频率",
+        "耦合旁路"
+      ]
+    },
+    {
+      "id": "Q-CH05-0027",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "single",
+      "stem": "单管共射放大电路的高频上限主要受哪些因素限制？",
+      "options": [
+        {
+          "key": "A",
+          "text": "耦合电容的容抗"
+        },
+        {
+          "key": "B",
+          "text": "旁路电容的容抗"
+        },
+        {
+          "key": "C",
+          "text": "晶体管的极间电容（尤其是密勒等效电容）和负载电容"
+        },
+        {
+          "key": "D",
+          "text": "直流电源的电动势"
+        }
+      ],
+      "answer": "C",
+      "explanation": "高频时极间电容、负载电容的容抗不可忽略；共射级 C_b′c 经密勒倍增后使上限频率明显降低。",
+      "difficulty": "基础",
+      "tags": [
+        "上限频率",
+        "极间电容"
+      ]
+    },
+    {
+      "id": "Q-CH05-0028",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "single",
+      "stem": "与共射组态相比，共基组态高频上限较高的主要原因是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共基电路没有结电容"
+        },
+        {
+          "key": "B",
+          "text": "共基电路不存在密勒倍增，C_b′c 接在输出端与交流地之间"
+        },
+        {
+          "key": "C",
+          "text": "共基电路的电流放大系数不随频率下降"
+        },
+        {
+          "key": "D",
+          "text": "共基电路的电压增益为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "共基电路基极交流接地，C_b′c 成为输出端对地电容，不再跨接在反相高增益的输入输出之间，密勒倍增很小，故高频特性较好。",
+      "difficulty": "中等",
+      "tags": [
+        "共基",
+        "高频特性",
+        "密勒效应"
+      ]
+    },
+    {
+      "id": "Q-CH05-0029",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "single",
+      "stem": "某晶体管低频电流放大系数 β0=100，β 的截止频率 f_β=20 kHz。若 β 的幅频特性近似为单极点形式，则其特征频率 f_T 约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 kHz"
+        },
+        {
+          "key": "B",
+          "text": "200 kHz"
+        },
+        {
+          "key": "C",
+          "text": "2 MHz"
+        },
+        {
+          "key": "D",
+          "text": "20 MHz"
+        }
+      ],
+      "answer": "C",
+      "explanation": "单极点近似下 f_T≈β0 f_β=100×20 kHz=2 MHz，该频率处 |β|≈1。",
+      "difficulty": "中等",
+      "tags": [
+        "特征频率",
+        "数值计算"
+      ]
+    },
+    {
+      "id": "Q-CH05-0030",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "multiple",
+      "stem": "关于共射、共基、共漏三种组态的高频特性，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共射电压增益高，但密勒效应显著，高频上限通常较低"
+        },
+        {
+          "key": "B",
+          "text": "共基没有密勒倍增，高频特性通常较好"
+        },
+        {
+          "key": "C",
+          "text": "共漏（源极跟随器）电压增益接近 1，高频特性通常也较好"
+        },
+        {
+          "key": "D",
+          "text": "共基的高频特性通常比共射差"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "共射的密勒效应使输入电容增大，频带较窄；共基与共漏（源极输出）通常具有更好的高频特性，因此 D 错误。",
+      "difficulty": "综合",
+      "tags": [
+        "组态比较",
+        "高频特性"
+      ]
+    },
+    {
+      "id": "Q-CH05-0031",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "fill",
+      "stem": "晶体管电流放大系数 β 的幅值下降到低频值的 0.707 倍时所对应的频率称为 β 的____。",
+      "options": [],
+      "answer": [
+        "截止频率",
+        "β截止频率",
+        "f_β",
+        "fβ"
+      ],
+      "explanation": "该频率为 β 的截止频率 f_β；f_T 则是 |β|=1 的频率，二者不要混淆。",
+      "difficulty": "基础",
+      "tags": [
+        "β截止频率",
+        "频率参数"
+      ]
+    },
+    {
+      "id": "Q-CH05-0032",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "fill",
+      "stem": "阻容耦合共射放大电路中，耦合电容和旁路电容的容量越小，下限截止频率越____。",
+      "options": [],
+      "answer": [
+        "高",
+        "大"
+      ],
+      "explanation": "容量越小，低频回路时间常数越小，对应的下限截止频率越高，低频性能变差。",
+      "difficulty": "中等",
+      "tags": [
+        "下限截止频率",
+        "电容容量"
+      ]
+    },
+    {
+      "id": "Q-CH05-0033",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "fill",
+      "stem": "在共射、共基、共漏三种组态中，高频特性通常优于共射的是共基和____电路。",
+      "options": [],
+      "answer": [
+        "共漏",
+        "源极跟随器",
+        "共漏极",
+        "共漏组态"
+      ],
+      "explanation": "共基没有密勒倍增，共漏电压增益接近 1 且极间反馈小，二者高频特性通常优于共射。",
+      "difficulty": "基础",
+      "tags": [
+        "共基",
+        "共漏",
+        "高频特性"
+      ]
+    },
+    {
+      "id": "Q-CH05-0034",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "fill",
+      "stem": "某共射放大器中，耦合电容所在回路的时间常数 τ=3.18 ms。该回路单独决定的下限截止频率约为____Hz（保留一位小数）。",
+      "options": [],
+      "answer": [
+        "50.0",
+        "50",
+        "50Hz",
+        "50 Hz"
+      ],
+      "explanation": "f_L=1/(2πτ)=1/(2π×3.18×10⁻³ s)≈50.0 Hz。",
+      "difficulty": "中等",
+      "tags": [
+        "下限截止频率",
+        "时间常数"
+      ]
+    },
+    {
+      "id": "Q-CH05-0035",
+      "chapter": 5,
+      "section": "5.2",
+      "knowledge_card_id": "KC-05-03",
+      "type": "fill",
+      "stem": "某放大器输入回路时间常数 τ_in=80 ns，输出回路时间常数 τ_out=20 ns。若上限频率由时间常数较大的回路决定，则 f_H 约为____MHz（保留两位小数）。",
+      "options": [],
+      "answer": [
+        "1.99",
+        "1.99MHz",
+        "1.99 MHz"
+      ],
+      "explanation": "时间常数较大的输入回路限制更强，f_H≈1/(2π×80×10⁻⁹ s)≈1.99 MHz。",
+      "difficulty": "综合",
+      "tags": [
+        "上限截止频率",
+        "时间常数"
+      ]
+    },
+    {
+      "id": "Q-CH05-0036",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "single",
+      "stem": "在近似条件 f_H≫f_L 下，单管放大器的增益带宽积 GBP 通常表示为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "A_ums·f_BW≈A_ums·f_H"
+        },
+        {
+          "key": "B",
+          "text": "A_ums+f_BW"
+        },
+        {
+          "key": "C",
+          "text": "A_ums/f_BW"
+        },
+        {
+          "key": "D",
+          "text": "f_BW/A_ums"
+        }
+      ],
+      "answer": "A",
+      "explanation": "增益带宽积是增益与通频带的乘积，在 f_H≫f_L 时 f_BW≈f_H，所以 GBP≈A_ums f_H。",
+      "difficulty": "基础",
+      "tags": [
+        "增益带宽积",
+        "GBP"
+      ]
+    },
+    {
+      "id": "Q-CH05-0037",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "single",
+      "stem": "某单管放大器中频源电压增益 A_ums=50，上限截止频率 f_H=200 kHz，且 f_H≫f_L。其增益带宽积约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 kHz"
+        },
+        {
+          "key": "B",
+          "text": "1 MHz"
+        },
+        {
+          "key": "C",
+          "text": "10 MHz"
+        },
+        {
+          "key": "D",
+          "text": "100 MHz"
+        }
+      ],
+      "answer": "C",
+      "explanation": "GBP≈A_ums f_H=50×200 kHz=10 000 kHz=10 MHz。",
+      "difficulty": "中等",
+      "tags": [
+        "增益带宽积",
+        "数值计算"
+      ]
+    },
+    {
+      "id": "Q-CH05-0038",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "single",
+      "stem": "两级放大器的高频独立上限频率分别为 f_H1=200 kHz、f_H2=300 kHz。按 f_H≈0.9(Σf_Hi⁻²)^(−1/2) 估算，总上限频率约为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "120 kHz"
+        },
+        {
+          "key": "B",
+          "text": "150 kHz"
+        },
+        {
+          "key": "C",
+          "text": "250 kHz"
+        },
+        {
+          "key": "D",
+          "text": "360 kHz"
+        }
+      ],
+      "answer": "B",
+      "explanation": "1/f_H1²+1/f_H2²=(1/200²+1/300²) kHz⁻²=13/360000 kHz⁻²；f_H≈0.9×√(360000/13) kHz≈150 kHz。",
+      "difficulty": "综合",
+      "tags": [
+        "多级频响",
+        "上限频率合成"
+      ]
+    },
+    {
+      "id": "Q-CH05-0039",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "single",
+      "stem": "在增益带宽积近似不变的条件下，提高单管放大器的中频增益，通常会带来什么结果？",
+      "options": [
+        {
+          "key": "A",
+          "text": "上限截止频率降低，通频带变窄"
+        },
+        {
+          "key": "B",
+          "text": "上限截止频率升高，通频带变宽"
+        },
+        {
+          "key": "C",
+          "text": "通频带不变"
+        },
+        {
+          "key": "D",
+          "text": "下限截止频率降为零"
+        }
+      ],
+      "answer": "A",
+      "explanation": "GBP≈A_ums f_H 近似不变，增益提高会使上限截止频率降低，体现增益与带宽的相互制约。",
+      "difficulty": "基础",
+      "tags": [
+        "增益带宽积",
+        "增益带宽折中"
+      ]
+    },
+    {
+      "id": "Q-CH05-0040",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "multiple",
+      "stem": "关于多级放大电路的频率响应和增益带宽积，下列说法正确的有哪些？",
+      "options": [
+        {
+          "key": "A",
+          "text": "多级级联后，总下限频率高于各级独立的下限频率"
+        },
+        {
+          "key": "B",
+          "text": "多级级联后，总上限频率低于各级独立的上限频率"
+        },
+        {
+          "key": "C",
+          "text": "在 GBP 近似不变的单管放大条件下，提高中频增益通常会使带宽变窄"
+        },
+        {
+          "key": "D",
+          "text": "多级级联后总通频带一定比组成它的任一单级宽"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "多级级联使下限频率升高、上限频率降低，通频带变窄；GBP 近似不变时增益与带宽相互制约，故 D 错误。",
+      "difficulty": "综合",
+      "tags": [
+        "多级频响",
+        "增益带宽积"
+      ]
+    },
+    {
+      "id": "Q-CH05-0041",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "当 f_H≫f_L 时，通频带 f_BW=f_H−f_L≈____。",
+      "options": [],
+      "answer": [
+        "f_H",
+        "fH",
+        "上限截止频率"
+      ],
+      "explanation": "上限远高于下限时，f_L 相对 f_H 可忽略，通频带近似等于上限截止频率。",
+      "difficulty": "基础",
+      "tags": [
+        "通频带",
+        "近似条件"
+      ]
+    },
+    {
+      "id": "Q-CH05-0042",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "两级相同放大器的独立下限频率均为 10 Hz。按 f_L≈1.1(Σf_Li²)^(1/2) 估算，总下限频率约为____Hz（保留一位小数）。",
+      "options": [],
+      "answer": [
+        "15.6",
+        "15.6Hz",
+        "15.6 Hz"
+      ],
+      "explanation": "f_L≈1.1×√(10²+10²) Hz≈15.6 Hz，级联后下限频率升高。",
+      "difficulty": "综合",
+      "tags": [
+        "下限频率合成",
+        "多级频响"
+      ]
+    },
+    {
+      "id": "Q-CH05-0043",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "四级的独立上限频率均为 f_Hi。按 f_H≈0.9(Σf_Hi⁻²)^(−1/2) 估算，总上限频率约为单级上限的____倍（保留两位小数）。",
+      "options": [],
+      "answer": [
+        "0.45",
+        "0.45倍"
+      ],
+      "explanation": "f_H≈0.9 f_Hi/√4=0.45 f_Hi，级联后上限频率降低。",
+      "difficulty": "综合",
+      "tags": [
+        "上限频率合成",
+        "多级频响"
+      ]
+    },
+    {
+      "id": "Q-CH05-0044",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "某单管放大器的增益带宽积约为 10 MHz，上限截止频率为 250 kHz，且 f_H≫f_L。其中频源电压增益 A_ums 约为____。",
+      "options": [],
+      "answer": [
+        "40",
+        "40倍"
+      ],
+      "explanation": "A_ums≈GBP/f_H=10×10⁶ Hz/(250×10³ Hz)=40。",
+      "difficulty": "中等",
+      "tags": [
+        "增益带宽积",
+        "数值计算"
+      ]
+    },
+    {
+      "id": "Q-CH05-0045",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "增益带宽积近似为常量的结论，一般____（填“能”或“不能”）无条件推广到所有放大电路。",
+      "options": [],
+      "answer": [
+        "不能",
+        "不可以",
+        "不可"
+      ],
+      "explanation": "GBP 近似常量只在原书规定的单管放大器和近似条件下成立，补偿、不同组态或新器件可能使其偏离。",
+      "difficulty": "基础",
+      "tags": [
+        "增益带宽积",
+        "适用条件"
+      ]
+    },
+    {
+      "id": "Q-CH05-0046",
+      "chapter": 5,
+      "section": "5.3",
+      "knowledge_card_id": "KC-05-04",
+      "type": "fill",
+      "stem": "多级放大电路的上限截止频率主要取决于各级独立上限频率中____的那一级。",
+      "options": [],
+      "answer": [
+        "最低",
+        "最小",
+        "最低的",
+        "最小的"
+      ],
+      "explanation": "总上限频率低于各级独立上限，其中最低的独立上限对总上限影响最大。",
+      "difficulty": "基础",
+      "tags": [
+        "多级频响",
+        "上限频率"
+      ]
+    }
+  ]
+}
