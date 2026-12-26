@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "title": "模拟电子技术基础 · AI 自拟自测题索引",
   "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
-  "total": 540,
+  "total": 600,
   "target_total": 600,
-  "generated_at": "2026-12-26T10:49:30.491Z",
+  "generated_at": "2026-12-26T10:49:35.227Z",
   "validated": true,
   "file_format": "每章 JSON 对象：{schema_version,chapter,title,disclaimer,count,questions[]}",
   "files": {
@@ -165,14 +165,14 @@
       "chapter": 11,
       "title": "直流稳压电源",
       "target": 60,
-      "count": 0,
-      "status": "pending",
+      "count": 60,
+      "status": "completed",
       "file": "data/quiz/CH11.json",
       "types": {
-        "single": 0,
-        "multiple": 0,
-        "fill": 0,
-        "judge": 0
+        "single": 25,
+        "multiple": 8,
+        "fill": 25,
+        "judge": 2
       }
     }
   },
@@ -1354,6 +1354,132 @@
         "Q-CH10-0049",
         "Q-CH10-0050"
       ]
+    },
+    "KC-11-01": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 2,
+        "fill": 3,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH11-0001",
+        "Q-CH11-0002",
+        "Q-CH11-0003",
+        "Q-CH11-0004",
+        "Q-CH11-0005",
+        "Q-CH11-0006",
+        "Q-CH11-0007",
+        "Q-CH11-0008",
+        "Q-CH11-0009",
+        "Q-CH11-0010"
+      ]
+    },
+    "KC-11-02": {
+      "count": 10,
+      "types": {
+        "single": 5,
+        "multiple": 2,
+        "fill": 3,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH11-0011",
+        "Q-CH11-0012",
+        "Q-CH11-0013",
+        "Q-CH11-0014",
+        "Q-CH11-0015",
+        "Q-CH11-0016",
+        "Q-CH11-0017",
+        "Q-CH11-0018",
+        "Q-CH11-0019",
+        "Q-CH11-0020"
+      ]
+    },
+    "KC-11-03": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH11-0021",
+        "Q-CH11-0022",
+        "Q-CH11-0023",
+        "Q-CH11-0024",
+        "Q-CH11-0025",
+        "Q-CH11-0026",
+        "Q-CH11-0027",
+        "Q-CH11-0028",
+        "Q-CH11-0029",
+        "Q-CH11-0030"
+      ]
+    },
+    "KC-11-04": {
+      "count": 10,
+      "types": {
+        "single": 3,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 1
+      },
+      "ids": [
+        "Q-CH11-0031",
+        "Q-CH11-0032",
+        "Q-CH11-0033",
+        "Q-CH11-0034",
+        "Q-CH11-0035",
+        "Q-CH11-0036",
+        "Q-CH11-0037",
+        "Q-CH11-0038",
+        "Q-CH11-0039",
+        "Q-CH11-0040"
+      ]
+    },
+    "KC-11-05": {
+      "count": 10,
+      "types": {
+        "single": 5,
+        "multiple": 1,
+        "fill": 4,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH11-0041",
+        "Q-CH11-0042",
+        "Q-CH11-0043",
+        "Q-CH11-0044",
+        "Q-CH11-0045",
+        "Q-CH11-0046",
+        "Q-CH11-0047",
+        "Q-CH11-0048",
+        "Q-CH11-0049",
+        "Q-CH11-0050"
+      ]
+    },
+    "KC-11-06": {
+      "count": 10,
+      "types": {
+        "single": 4,
+        "multiple": 1,
+        "fill": 5,
+        "judge": 0
+      },
+      "ids": [
+        "Q-CH11-0051",
+        "Q-CH11-0052",
+        "Q-CH11-0053",
+        "Q-CH11-0054",
+        "Q-CH11-0055",
+        "Q-CH11-0056",
+        "Q-CH11-0057",
+        "Q-CH11-0058",
+        "Q-CH11-0059",
+        "Q-CH11-0060"
+      ]
     }
   },
   "progress_file": "data/quiz/_progress.json",
@@ -1369,6 +1495,6 @@
     "8": 50,
     "9": 50,
     "10": 50,
-    "11": 0
+    "11": 60
   }
 }
