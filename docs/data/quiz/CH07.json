@@ -1,0 +1,800 @@
+{
+  "schema_version": "1.0",
+  "chapter": 7,
+  "title": "集成运放组成的运算电路",
+  "disclaimer": "AI 自拟自测题，非原书习题、非原书答案。",
+  "count": 50,
+  "questions": [
+    {
+      "id": "Q-CH07-0001",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "single",
+      "stem": "理想运算放大器工作在线性区、可近似使用虚短和虚断的条件是？",
+      "options": [
+        { "key": "A", "text": "运放处于开环状态，输出接近饱和" },
+        { "key": "B", "text": "运放引入深度负反馈，且输出未进入饱和" },
+        { "key": "C", "text": "运放只引入正反馈且输出饱和" },
+        { "key": "D", "text": "运放无反馈，输入电阻无穷大" }
+      ],
+      "answer": "B",
+      "explanation": "深度负反馈使运放两输入端电位近似相等（虚短），理想运放输入电流近似为零（虚断）；若输出饱和，线性关系不再成立。",
+      "difficulty": "基础",
+      "tags": ["理想运放", "虚短", "虚断"]
+    },
+    {
+      "id": "Q-CH07-0002",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "single",
+      "stem": "反相输入加法电路取 R1=R2=10 kΩ、R_F=20 kΩ，输入 u_i1=0.5 V、u_i2=0.3 V，则输出电压 u_o 为？",
+      "options": [
+        { "key": "A", "text": "−1.6 V" },
+        { "key": "B", "text": "1.6 V" },
+        { "key": "C", "text": "−0.8 V" },
+        { "key": "D", "text": "0.8 V" }
+      ],
+      "answer": "A",
+      "explanation": "u_o=−[(R_F/R1)u_i1+(R_F/R2)u_i2]=−[2×0.5+2×0.3] V=−1.6 V。",
+      "difficulty": "中等",
+      "tags": ["反相加法", "虚地"]
+    },
+    {
+      "id": "Q-CH07-0003",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "single",
+      "stem": "与反相输入加法电路相比，同相输入加法电路的特点是哪一项？",
+      "options": [
+        { "key": "A", "text": "输出与输入反相，反相端为虚地" },
+        { "key": "B", "text": "输出与输入同相，输入电阻较高，但各输入之间会相互影响" },
+        { "key": "C", "text": "输出与输入同相，输入电阻很低，各输入彼此独立" },
+        { "key": "D", "text": "输出与输入反相，各输入电阻的取值完全互不影响" }
+      ],
+      "answer": "B",
+      "explanation": "同相输入加法器输出与输入同相，输入电阻较高；各输入经电阻汇总到同相端，彼此会影响节点电位，电阻匹配比反相式复杂。",
+      "difficulty": "中等",
+      "tags": ["同相加法", "输入电阻"]
+    },
+    {
+      "id": "Q-CH07-0004",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "single",
+      "stem": "某同相输入加法器中，u_i1、u_i2 分别经 R1=R2=10 kΩ 接同相端，同相端再经 R3=10 kΩ 接地；反相端经 R_g=10 kΩ 接地，反馈电阻 R_F=10 kΩ。理想运放时输出 u_o 为？",
+      "options": [
+        { "key": "A", "text": "(2/3)(u_i1+u_i2)" },
+        { "key": "B", "text": "u_i1+u_i2" },
+        { "key": "C", "text": "−(u_i1+u_i2)" },
+        { "key": "D", "text": "(1/3)(u_i1+u_i2)" }
+      ],
+      "answer": "A",
+      "explanation": "同相端节点电流平衡得 u_+=(u_i1+u_i2)/3；同相比例放大倍数为 1+R_F/R_g=2，故 u_o=(2/3)(u_i1+u_i2)。",
+      "difficulty": "综合",
+      "tags": ["同相加法", "叠加原理", "计算"]
+    },
+    {
+      "id": "Q-CH07-0005",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "single",
+      "stem": "反相输入加法电路中 R1=R2=10 kΩ、R_F=20 kΩ；为减小输入偏置电流引起的误差，同相端所接平衡电阻约为？",
+      "options": [
+        { "key": "A", "text": "4 kΩ" },
+        { "key": "B", "text": "5 kΩ" },
+        { "key": "C", "text": "10 kΩ" },
+        { "key": "D", "text": "40 kΩ" }
+      ],
+      "answer": "A",
+      "explanation": "反相求和时同相端平衡电阻取 R1∥R2∥R_F=1/(1/10+1/10+1/20) kΩ=4 kΩ。",
+      "difficulty": "中等",
+      "tags": ["平衡电阻", "输入偏置电流"]
+    },
+    {
+      "id": "Q-CH07-0006",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "multiple",
+      "stem": "关于反相输入加法电路的设计与应用，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "反相端近似为虚地，各输入支路可看作相互独立地向反馈支路注入电流" },
+        { "key": "B", "text": "若需要同相的输出电压，可在反相求和电路之后再接一级反相器" },
+        { "key": "C", "text": "同相端接 R1、R2 与 R_F 的并联平衡电阻，有助于减小输入偏置电流导致的误差" },
+        { "key": "D", "text": "只要取 R1=R2=R_F，输出就为 u_o=u_i1+u_i2" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "反相求和利用虚地使各支路加权独立，输出反相；需同相输出可再加反相器。平衡电阻取各输入电阻与反馈电阻的并联值。R1=R2=R_F 时输出应为 −(u_i1+u_i2)，符号不符。",
+      "difficulty": "综合",
+      "tags": ["反相加法", "虚地", "平衡电阻"]
+    },
+    {
+      "id": "Q-CH07-0007",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "judge",
+      "stem": "在反相输入加法电路中，反相输入端近似为 0 V（虚地），各输入支路的电流在反馈电阻上汇总。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "A",
+      "explanation": "反相端通过 R_F 接输出，深度负反馈使反相端电位近似等于同相端地电位，形成虚地；由虚断，输入支路电流几乎全部流过反馈电阻。",
+      "difficulty": "基础",
+      "tags": ["反相加法", "虚地"]
+    },
+    {
+      "id": "Q-CH07-0008",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "fill",
+      "stem": "理想运放在深度负反馈且未饱和时，两输入端电位近似相等，这一特性称为____。",
+      "options": [],
+      "answer": ["虚短", "虚短现象", "虚假短路"],
+      "explanation": "深度负反馈使 u_+≈u_−，称为虚短；它并不表示两输入端真正短路，输入电流仍近似为零。",
+      "difficulty": "基础",
+      "tags": ["虚短", "理想运放"]
+    },
+    {
+      "id": "Q-CH07-0009",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "fill",
+      "stem": "理想运放两输入端的电流近似为零，这一特性称为____。",
+      "options": [],
+      "answer": ["虚断", "虚断现象", "虚假断路"],
+      "explanation": "理想运放输入电阻无穷大，输入电流近似为零，称为虚断；分析时仍要保留输入端与外部支路的电压关系。",
+      "difficulty": "基础",
+      "tags": ["虚断", "理想运放"]
+    },
+    {
+      "id": "Q-CH07-0010",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-01",
+      "type": "fill",
+      "stem": "反相求和电路中 R1=R2=10 kΩ、R_F=30 kΩ，输入 u_i1=0.2 V、u_i2=0.4 V，则 u_o=____V。",
+      "options": [],
+      "answer": ["−1.8", "-1.8"],
+      "explanation": "u_o=−(30/10)(0.2+0.4) V=−1.8 V。",
+      "difficulty": "中等",
+      "tags": ["反相加法", "计算"]
+    },
+    {
+      "id": "Q-CH07-0011",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "single",
+      "stem": "差分比例运算电路中，u_i1 经 R1 接反相端、u_i2 经 R3 接同相端，R2 为反馈电阻，R4 由同相端接地。使 u_o=(R2/R1)(u_i2−u_i1) 成立的电阻条件是？",
+      "options": [
+        { "key": "A", "text": "R1=R2，R3=R4" },
+        { "key": "B", "text": "R1=R3，R2=R4" },
+        { "key": "C", "text": "R1=R4，R2=R3" },
+        { "key": "D", "text": "四个电阻必须全部相等" }
+      ],
+      "answer": "B",
+      "explanation": "一般式为 u_o=[R4/(R3+R4)](1+R2/R1)u_i2−(R2/R1)u_i1；令 R1=R3、R2=R4 时化简为 u_o=(R2/R1)(u_i2−u_i1)。",
+      "difficulty": "基础",
+      "tags": ["差分比例", "电阻匹配"]
+    },
+    {
+      "id": "Q-CH07-0012",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "single",
+      "stem": "差分比例电路取 R1=R3=10 kΩ、R2=R4=20 kΩ，输入 u_i1=1.0 V、u_i2=2.5 V，则 u_o 为？",
+      "options": [
+        { "key": "A", "text": "1.5 V" },
+        { "key": "B", "text": "−1.5 V" },
+        { "key": "C", "text": "3.0 V" },
+        { "key": "D", "text": "−3.0 V" }
+      ],
+      "answer": "C",
+      "explanation": "满足匹配条件时 u_o=(R2/R1)(u_i2−u_i1)=2×(2.5−1.0) V=3.0 V。",
+      "difficulty": "中等",
+      "tags": ["差分比例", "差模增益"]
+    },
+    {
+      "id": "Q-CH07-0013",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "single",
+      "stem": "差分比例电路中 R1=R3=10 kΩ、R4=20 kΩ、R2=20 kΩ 时匹配良好；若 R2 实际为 21 kΩ，其余不变，且 u_i1=u_i2=1 V，则输出 u_o 约为？",
+      "options": [
+        { "key": "A", "text": "0 V" },
+        { "key": "B", "text": "−0.033 V" },
+        { "key": "C", "text": "0.033 V" },
+        { "key": "D", "text": "−0.1 V" }
+      ],
+      "answer": "B",
+      "explanation": "代入一般式 u_o=[R4/(R3+R4)](1+R2/R1)u_i2−(R2/R1)u_i1=(2/3)×3.1−2.1≈−0.033 V。原本为零的共模输出因电阻失配产生误差，共模抑制变差。",
+      "difficulty": "综合",
+      "tags": ["差分比例", "电阻失配", "共模抑制"]
+    },
+    {
+      "id": "Q-CH07-0014",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "single",
+      "stem": "用叠加原理分析差分比例电路时，令 u_i2=0、仅 u_i1 作用，电路等效为哪种电路？其输出贡献为？",
+      "options": [
+        { "key": "A", "text": "反相比例电路，贡献为 −(R2/R1)u_i1" },
+        { "key": "B", "text": "同相比例电路，贡献为 (1+R2/R1)u_i1" },
+        { "key": "C", "text": "反相比例电路，贡献为 (R2/R1)u_i1" },
+        { "key": "D", "text": "电压跟随器，贡献为 u_i1" }
+      ],
+      "answer": "A",
+      "explanation": "u_i2=0 时同相端经 R3、R4 接地，理想运放输入电流为零，u_+=0，电路成为反相比例电路，u_i1 的贡献为 −(R2/R1)u_i1。",
+      "difficulty": "基础",
+      "tags": ["差分比例", "叠加原理"]
+    },
+    {
+      "id": "Q-CH07-0015",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "multiple",
+      "stem": "关于差分比例运算电路的共模抑制，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "满足 R1=R3、R2=R4 时，输出电压只与差模分量 u_i2−u_i1 有关" },
+        { "key": "B", "text": "电阻失配会把共模输入转化为差模输出误差" },
+        { "key": "C", "text": "运放有限的共模抑制比和共模输入范围会影响实际共模抑制效果" },
+        { "key": "D", "text": "两组电阻比例稍有失配时，输出仍能完全抑制共模信号" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "匹配时共模互相抵消，输出仅反映差模；失配使共模转为差模误差，加之运放共模抑制比有限和共模范围受限，实际不可能完全抑制共模。",
+      "difficulty": "中等",
+      "tags": ["差分比例", "共模抑制", "电阻匹配"]
+    },
+    {
+      "id": "Q-CH07-0016",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "judge",
+      "stem": "差分比例电路中只要 u_i1=u_i2，无论四个电阻是否匹配，输出电压都严格为零。",
+      "options": [
+        { "key": "A", "text": "正确" },
+        { "key": "B", "text": "错误" }
+      ],
+      "answer": "B",
+      "explanation": "共模输入能否抵消取决于 R1=R3、R2=R4 的匹配条件；失配时共模电压会产生差模输出误差，输出不为零。",
+      "difficulty": "基础",
+      "tags": ["差分比例", "共模信号"]
+    },
+    {
+      "id": "Q-CH07-0017",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "fill",
+      "stem": "R1=R3、R2=R4 时，差分比例电路的输出 u_o=(R2/R1)(u_i2−u_i1)，即输出正比于两输入之____。",
+      "options": [],
+      "answer": ["差", "差值", "差模电压"],
+      "explanation": "匹配条件下共模分量抵消，输出只与差模输入 u_i2−u_i1 成正比，比例系数为 R2/R1。",
+      "difficulty": "基础",
+      "tags": ["差分比例", "差模"]
+    },
+    {
+      "id": "Q-CH07-0018",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "fill",
+      "stem": "差分比例电路取 R1=R3=5 kΩ、R2=R4=25 kΩ，u_i1=0.4 V、u_i2=1.0 V，则 u_o=____V。",
+      "options": [],
+      "answer": ["3", "3.0"],
+      "explanation": "u_o=(25/5)(1.0−0.4) V=5×0.6 V=3 V。",
+      "difficulty": "中等",
+      "tags": ["差分比例", "计算"]
+    },
+    {
+      "id": "Q-CH07-0019",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "fill",
+      "stem": "差分比例电路的两组电阻匹配被破坏后，原本被抑制的共模电压会转化为____输出电压，导致共模抑制比下降。",
+      "options": [],
+      "answer": ["差模", "差模误差", "差模信号"],
+      "explanation": "电阻失配使两路传输不再对称，共模输入不能完全抵消，出现差模输出误差，等效共模抑制比降低。",
+      "difficulty": "中等",
+      "tags": ["差分比例", "电阻失配", "共模抑制"]
+    },
+    {
+      "id": "Q-CH07-0020",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-02",
+      "type": "fill",
+      "stem": "差分比例电路取 R1=R3=10 kΩ、R2=R4=50 kΩ，其差模电压增益的大小为____。",
+      "options": [],
+      "answer": ["5", "5倍", "5 倍"],
+      "explanation": "匹配时 u_o=(R2/R1)(u_i2−u_i1)，差模增益为 R2/R1=50/10=5。",
+      "difficulty": "综合",
+      "tags": ["差分比例", "差模增益"]
+    },
+    {
+      "id": "Q-CH07-0021",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "single",
+      "stem": "反相积分器中输入电阻为 R、反馈电容为 C，设 t0 时输出为 u_o(t0)，则输出电压与输入的关系为？",
+      "options": [
+        { "key": "A", "text": "u_o=−(1/RC)∫u_i dt+u_o(t0)" },
+        { "key": "B", "text": "u_o=(1/RC)∫u_i dt+u_o(t0)" },
+        { "key": "C", "text": "u_o=−RC·du_i/dt" },
+        { "key": "D", "text": "u_o=RC·du_i/dt" }
+      ],
+      "answer": "A",
+      "explanation": "反相端虚地使 i_C=u_i/R，u_C=(1/C)∫i_C dt；输出与电容电压反号，并叠加初始输出 u_o(t0)，得 u_o=−(1/RC)∫u_i dt+u_o(t0)。",
+      "difficulty": "基础",
+      "tags": ["积分运算", "积分时间常数"]
+    },
+    {
+      "id": "Q-CH07-0022",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "single",
+      "stem": "反相积分器 R=10 kΩ、C=0.1 μF，电容初始电压为零。t=0 起输入恒定 u_i=2 V，则 t=1 ms 时 u_o 为？",
+      "options": [
+        { "key": "A", "text": "2 V" },
+        { "key": "B", "text": "−2 V" },
+        { "key": "C", "text": "−0.2 V" },
+        { "key": "D", "text": "−20 V" }
+      ],
+      "answer": "B",
+      "explanation": "RC=10 kΩ×0.1 μF=1 ms，u_o=−(1/RC)∫u_i dt=−(2 V/1 ms)×1 ms=−2 V。",
+      "difficulty": "中等",
+      "tags": ["积分运算", "阶跃输入"]
+    },
+    {
+      "id": "Q-CH07-0023",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "single",
+      "stem": "反相微分器中输入支路为电容 C、反馈支路为电阻 R，其输出电压 u_o 与输入 u_i 的关系是？",
+      "options": [
+        { "key": "A", "text": "u_o=−RC·du_i/dt" },
+        { "key": "B", "text": "u_o=RC·du_i/dt" },
+        { "key": "C", "text": "u_o=−(1/RC)∫u_i dt" },
+        { "key": "D", "text": "u_o=(1/RC)∫u_i dt" }
+      ],
+      "answer": "A",
+      "explanation": "电容电流 i_C=C du_i/dt，该电流流过反馈电阻 R，输出为 u_o=−i_C R=−RC du_i/dt。",
+      "difficulty": "基础",
+      "tags": ["微分运算", "虚地"]
+    },
+    {
+      "id": "Q-CH07-0024",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "single",
+      "stem": "实用反相积分器常在积分电容两端并联一个大电阻，其主要作用是？",
+      "options": [
+        { "key": "A", "text": "提供直流负反馈，限制低频增益，避免失调或偏置电流被持续积分而使输出饱和" },
+        { "key": "B", "text": "提高积分时间常数，使积分更精确" },
+        { "key": "C", "text": "降低运放的输入电阻" },
+        { "key": "D", "text": "把积分器变成微分器" }
+      ],
+      "answer": "A",
+      "explanation": "电容对直流开路，若不并联大电阻，失调电压和偏置电流会持续对电容充电直至输出饱和；并联大电阻可提供直流通路并限制低频增益。",
+      "difficulty": "中等",
+      "tags": ["积分运算", "实用补偿"]
+    },
+    {
+      "id": "Q-CH07-0025",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "single",
+      "stem": "实用反相微分器常在输入电容支路串联一个小电阻，并在反馈电阻两端并联小电容，其目的是？",
+      "options": [
+        { "key": "A", "text": "限制高频增益，抑制高频噪声和可能的高频自激" },
+        { "key": "B", "text": "增大直流放大倍数，提高精度" },
+        { "key": "C", "text": "提供直流偏置，使输出反相" },
+        { "key": "D", "text": "增大时间常数，把微分器变为积分器" }
+      ],
+      "answer": "A",
+      "explanation": "微分器增益随频率升高，易放大高频噪声甚至自激；输入串小电阻可限制高频电流，反馈并小电容可压低高频增益，改善稳定性。",
+      "difficulty": "中等",
+      "tags": ["微分运算", "实用补偿"]
+    },
+    {
+      "id": "Q-CH07-0026",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "multiple",
+      "stem": "关于实用积分电路和微分电路的补偿与使用，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "积分电容两端并联大电阻，可限制低频增益并泄放失调引起的积累" },
+        { "key": "B", "text": "微分器输入电容串联小电阻，可限制高频噪声并改善稳定性" },
+        { "key": "C", "text": "微分器反馈电阻两端并联小电容，可压低高频增益、防止高频自激" },
+        { "key": "D", "text": "积分电容两端并联大电阻后，积分时间常数会变为零，电路不再具有积分功能" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "A、B、C 分别是积分器和微分器常用的实用补偿方法。积分电容并联大电阻只是限制直流和低频增益、提供直流通路，不会使时间常数变为零，主要积分功能仍保留。",
+      "difficulty": "综合",
+      "tags": ["积分运算", "微分运算", "实用补偿"]
+    },
+    {
+      "id": "Q-CH07-0027",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "fill",
+      "stem": "反相积分器的积分时间常数为 τ=____（用 R、C 表示）。",
+      "options": [],
+      "answer": ["RC", "R·C", "R×C", "R C"],
+      "explanation": "积分时间常数 τ=RC，其量纲为时间；τ 越大，相同输入电压下输出变化越慢。",
+      "difficulty": "基础",
+      "tags": ["积分运算", "积分时间常数"]
+    },
+    {
+      "id": "Q-CH07-0028",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "fill",
+      "stem": "反相积分器输入恒定正电压时，在未饱和的情况下，输出随时间近似线性____。",
+      "options": [],
+      "answer": ["下降", "减小", "降低"],
+      "explanation": "u_o=−(1/RC)∫u_i dt，输入为恒定正电压时输出随时间线性下降（斜率为负）。",
+      "difficulty": "基础",
+      "tags": ["积分运算", "阶跃响应"]
+    },
+    {
+      "id": "Q-CH07-0029",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "fill",
+      "stem": "反相积分器取 R=20 kΩ、C=0.05 μF，初始输出为零，从 t=0 起输入 u_i=−1 V。t=2 ms 时 u_o=____V。",
+      "options": [],
+      "answer": ["2", "2.0"],
+      "explanation": "RC=20 kΩ×0.05 μF=1 ms，u_o=−(1/RC)∫u_i dt=−(−1 V/1 ms)×2 ms=2 V。",
+      "difficulty": "中等",
+      "tags": ["积分运算", "计算"]
+    },
+    {
+      "id": "Q-CH07-0030",
+      "chapter": 7,
+      "section": "7.1",
+      "knowledge_card_id": "KC-07-03",
+      "type": "fill",
+      "stem": "反相微分器取 R=10 kΩ、C=0.01 μF，输入电压的变化率为 2 V/ms，则输出电压 u_o=____V。",
+      "options": [],
+      "answer": ["−0.2", "-0.2"],
+      "explanation": "RC=10 kΩ×0.01 μF=0.1 ms，u_o=−RC·du_i/dt=−0.1 ms×2 V/ms=−0.2 V。",
+      "difficulty": "综合",
+      "tags": ["微分运算", "计算"]
+    },
+    {
+      "id": "Q-CH07-0031",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "single",
+      "stem": "对数运算电路能够对输入电压取对数，所利用的半导体器件特性是？",
+      "options": [
+        { "key": "A", "text": "PN 结（发射结）电流随电压近似指数变化的特性" },
+        { "key": "B", "text": "电容电压不能突变的特性" },
+        { "key": "C", "text": "稳压管反向击穿的特性" },
+        { "key": "D", "text": "电阻温度系数近似为零的特性" }
+      ],
+      "answer": "A",
+      "explanation": "晶体管发射结电流与电压近似为指数关系 i_C≈I_S e^(u_BE/U_T)，对其取对数即可得到与 ln u_i 成正比的输出。",
+      "difficulty": "基础",
+      "tags": ["对数运算", "PN结特性"]
+    },
+    {
+      "id": "Q-CH07-0032",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "single",
+      "stem": "NPN 晶体管构成的对数运算电路，输入电压经电阻接反相端（晶体管集电极），基极接地。为使发射结正向偏置，输入电压 u_i 应满足？",
+      "options": [
+        { "key": "A", "text": "u_i>0" },
+        { "key": "B", "text": "u_i<0" },
+        { "key": "C", "text": "u_i 可正可负" },
+        { "key": "D", "text": "u_i 必须为零" }
+      ],
+      "answer": "A",
+      "explanation": "正输入经电阻产生流入反相端的电流，晶体管发射结正偏并工作于放大区，集电极电流随 u_i 增大，输出电压随 ln u_i 反相变化。",
+      "difficulty": "中等",
+      "tags": ["对数运算", "输入极性"]
+    },
+    {
+      "id": "Q-CH07-0033",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "single",
+      "stem": "反对数（指数）运算电路的结构特点是？",
+      "options": [
+        { "key": "A", "text": "反馈支路含晶体管发射结，输入支路为电阻" },
+        { "key": "B", "text": "输入支路含晶体管发射结，反馈支路为电阻" },
+        { "key": "C", "text": "输入支路和反馈支路都只含电阻" },
+        { "key": "D", "text": "输入支路为电感，反馈支路为电容" }
+      ],
+      "answer": "B",
+      "explanation": "反对数电路把发射结放在输入支路，利用其指数伏安特性产生与 e^(u_i/U_T) 成正比的电流，再经反馈电阻转换成输出电压。",
+      "difficulty": "基础",
+      "tags": ["反对数运算", "指数运算"]
+    },
+    {
+      "id": "Q-CH07-0034",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "multiple",
+      "stem": "关于对数、反对数运算电路的温度补偿与使用条件，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "反向饱和电流 I_S 对温度敏感，会造成运算误差" },
+        { "key": "B", "text": "热电压 U_T 随温度变化，也会影响对数运算关系" },
+        { "key": "C", "text": "可采用特性匹配的对管和热敏电阻等措施进行温度补偿" },
+        { "key": "D", "text": "只要采用精密电阻，I_S 和 U_T 的温度漂移就自动消失" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "I_S 和 U_T 都与温度有关，会带来温漂；工程上常用匹配对管抵消 I_S 影响、用热敏电阻补偿 U_T 等。精密电阻不能消除器件参数的温度漂移。",
+      "difficulty": "中等",
+      "tags": ["对数运算", "温度补偿"]
+    },
+    {
+      "id": "Q-CH07-0035",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "multiple",
+      "stem": "关于变跨导模拟乘法器与吉尔伯特（Gilbert）乘法器，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "变跨导乘法器利用一个输入电压改变差分对的尾电流，从而改变其跨导" },
+        { "key": "B", "text": "另一个输入电压借助变化的跨导对输出电流进行调制，实现乘法作用" },
+        { "key": "C", "text": "基本变跨导电路受尾电流源输入端极性的限制，通常为两象限乘法器" },
+        { "key": "D", "text": "采用两个并联差分对的吉尔伯特结构可实现四象限乘法，而且输入幅度可以任意大而仍保持线性" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "变跨导乘法器由尾电流控制 gm、另一输入调制电流来实现相乘；基本结构受尾电流极性限制只能两象限。吉尔伯特双差分对可四象限工作，但差分对小信号线性条件要求输入幅度足够小，并非任意大。",
+      "difficulty": "综合",
+      "tags": ["变跨导", "吉尔伯特电路", "模拟乘法器"]
+    },
+    {
+      "id": "Q-CH07-0036",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "single",
+      "stem": "用“对数—相加—反对数”方法构成的模拟乘法器，若两输入中有一个为负电压，通常会怎样？",
+      "options": [
+        { "key": "A", "text": "仍能按 u_o=K u_X u_Y 精确工作，且可四象限乘法" },
+        { "key": "B", "text": "不能直接对该负输入取对数，需改用可处理相应极性的方案或四象限乘法器" },
+        { "key": "C", "text": "输出自动变为零，不受影响" },
+        { "key": "D", "text": "负输入会使晶体管截止，但电路仍能给出正确乘积" }
+      ],
+      "answer": "B",
+      "explanation": "对数运算要求晶体管发射结正偏，基本对数乘法器只允许两输入为同一正极性，只能单象限工作；输入为负时无法直接取对数，需改用绝对值、极性处理或四象限乘法器。",
+      "difficulty": "综合",
+      "tags": ["模拟乘法器", "对数乘法", "单象限"]
+    },
+    {
+      "id": "Q-CH07-0037",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "fill",
+      "stem": "对数运算电路利用晶体管发射结的____伏安特性，把输入电流转换为与之成对数的电压。",
+      "options": [],
+      "answer": ["指数", "指数型", "指数规律"],
+      "explanation": "发射结电流与电压近似为指数关系，取对数后得到与 ln i 成正比的电压，这是对数运算的物理基础。",
+      "difficulty": "基础",
+      "tags": ["对数运算", "PN结特性"]
+    },
+    {
+      "id": "Q-CH07-0038",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "fill",
+      "stem": "基本对数乘法器要求两个输入均为____值，因此只能实现单象限乘法。",
+      "options": [],
+      "answer": ["正", "正值", "正的"],
+      "explanation": "对数运算要求发射结正偏、输入为同一极性，通常两输入都取正，只能实现单象限乘法。",
+      "difficulty": "基础",
+      "tags": ["模拟乘法器", "单象限"]
+    },
+    {
+      "id": "Q-CH07-0039",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "fill",
+      "stem": "变跨导乘法器中，一输入电压改变差分对的尾电流，从而改变差分对的____，另一输入再对输出电流进行调制。",
+      "options": [],
+      "answer": ["跨导", "互导", "gm", "g_m"],
+      "explanation": "差分对跨导近似与尾电流成正比；用一输入控制尾电流以改变 gm，再用另一输入调制，即可得到相乘项。",
+      "difficulty": "中等",
+      "tags": ["变跨导", "模拟乘法器"]
+    },
+    {
+      "id": "Q-CH07-0040",
+      "chapter": 7,
+      "section": "7.2",
+      "knowledge_card_id": "KC-07-04",
+      "type": "fill",
+      "stem": "为补偿对数运算电路中 I_S 和 U_T 的温度漂移，常采用特性匹配的对管和____电阻。",
+      "options": [],
+      "answer": ["热敏", "热敏电阻", "温度补偿"],
+      "explanation": "匹配对管可抵消 I_S 的影响，热敏电阻等可补偿 U_T 随温度的变化；具体补偿网络需按器件特性设计。",
+      "difficulty": "中等",
+      "tags": ["对数运算", "温度补偿"]
+    },
+    {
+      "id": "Q-CH07-0041",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "single",
+      "stem": "选择集成运算放大器时，下列哪一组因素需要综合考虑？",
+      "options": [
+        { "key": "A", "text": "只考虑开环电压增益是否最大" },
+        { "key": "B", "text": "增益带宽、失调与噪声、共模和输出范围、功耗以及负载能力" },
+        { "key": "C", "text": "只考虑封装形式是否便于安装" },
+        { "key": "D", "text": "只考虑电源电压是否为单电源" }
+      ],
+      "answer": "B",
+      "explanation": "运放选型要按信号范围、精度、速度、噪声、输入偏置电流、输出电流与电源条件综合决定，并为共模输入范围和输出摆幅留裕量。",
+      "difficulty": "基础",
+      "tags": ["运放选型", "非理想特性"]
+    },
+    {
+      "id": "Q-CH07-0042",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "single",
+      "stem": "利用调零引脚外接网络补偿运放的输入失调电压，下列说法正确的是？",
+      "options": [
+        { "key": "A", "text": "可以补偿输入失调电压，但不能补偿失调随温度变化产生的温漂" },
+        { "key": "B", "text": "可以补偿温漂，但不能补偿输入失调电压" },
+        { "key": "C", "text": "既能补偿失调电压，也能把温漂完全消除" },
+        { "key": "D", "text": "可以同时提高运放的增益带宽积" }
+      ],
+      "answer": "A",
+      "explanation": "调零网络用于抵消常温下的输入失调电压；它不能补偿失调电压随温度、时间等产生的漂移，也不能提高增益带宽积。",
+      "difficulty": "中等",
+      "tags": ["调零", "输入失调", "温漂"]
+    },
+    {
+      "id": "Q-CH07-0043",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "single",
+      "stem": "把双电源运放改为单电源供电、用于交流放大时，通常应如何设置静态工作点？",
+      "options": [
+        { "key": "A", "text": "把同相端偏置到电源电压中间的直流电平（交流虚地），输入端和输出端用隔直电容" },
+        { "key": "B", "text": "把同相端直接接地，输入输出不需要隔直" },
+        { "key": "C", "text": "反相端接负电源，同相端悬空" },
+        { "key": "D", "text": "单电源运放不能放大任何交流信号" }
+      ],
+      "answer": "A",
+      "explanation": "单电源时需建立约在电源电压一半的中间直流偏置，使交流信号围绕该点上下摆动；隔直电容隔离直流，避免信号源和负载影响工作点。",
+      "difficulty": "基础",
+      "tags": ["单电源供电", "直流偏置"]
+    },
+    {
+      "id": "Q-CH07-0044",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "multiple",
+      "stem": "关于集成运放的消振、去耦与保护，下列说法正确的有哪些？（多选）",
+      "options": [
+        { "key": "A", "text": "应按具体型号和手册要求进行相位补偿，防止高频自激" },
+        { "key": "B", "text": "电源引脚就近接入去耦电容，可减小电源引线交流阻抗、抑制电源耦合" },
+        { "key": "C", "text": "输入或输出可加限幅、限流和保护二极管，但会引入额外压降、漏电或电容，需评估其对精度和高频特性的影响" },
+        { "key": "D", "text": "只要接上调零网络，就可以省去相位补偿和输出限流保护" }
+      ],
+      "answer": ["A", "B", "C"],
+      "explanation": "相位补偿、电源去耦、地线布局和保护都是实际使用运放的必要环节；保护元件有副作用，需按电路要求权衡。调零只针对输入失调，不能代替消振和限流保护。",
+      "difficulty": "综合",
+      "tags": ["消振", "去耦", "保护"]
+    },
+    {
+      "id": "Q-CH07-0045",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "运放改为单电源供电时，常把同相端的静态偏置设在电源电压的约____处，作为交流信号的虚地。",
+      "options": [],
+      "answer": ["一半", "1/2", "50%", "二分之一"],
+      "explanation": "单电源时通常把静态工作点设在电源电压的一半左右，使交流信号能围绕它上下摆动，并留出输出摆幅裕量。",
+      "difficulty": "基础",
+      "tags": ["单电源供电", "虚地"]
+    },
+    {
+      "id": "Q-CH07-0046",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "为防止输入差模电压过大损坏运放，可在两输入端之间反向并联____进行限幅。",
+      "options": [],
+      "answer": ["二极管", "保护二极管", "限幅二极管"],
+      "explanation": "两输入端之间反向并联的二极管在差模电压超过其导通压降时导通限幅；也可在输入端串限流电阻，但需评估附加影响。",
+      "difficulty": "基础",
+      "tags": ["输入保护", "限幅"]
+    },
+    {
+      "id": "Q-CH07-0047",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "运放电源引脚就近接入去耦电容，主要是为了减小电源引线的交流____、抑制电源耦合引起的自激。",
+      "options": [],
+      "answer": ["阻抗", "内阻", "电阻"],
+      "explanation": "去耦电容为高频电流提供低阻通路，降低电源引线的交流阻抗，防止级间通过电源耦合而产生自激或干扰。",
+      "difficulty": "中等",
+      "tags": ["电源去耦", "消振"]
+    },
+    {
+      "id": "Q-CH07-0048",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "调零电路可以补偿运放的输入失调电压，但不能补偿失调电压随温度变化引起的____。",
+      "options": [],
+      "answer": ["温漂", "温度漂移", "温度系数"],
+      "explanation": "调零只在特定温度下抵消失调，温度变化仍会使失调电压漂移；温漂需靠低漂移、低温度系数的运放或外部补偿措施控制。",
+      "difficulty": "中等",
+      "tags": ["调零", "温漂"]
+    },
+    {
+      "id": "Q-CH07-0049",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "单电源运放的输出通常不能达到电源轨，设置直流偏置时应按实际的输出____范围留出裕量，避免交流信号削波。",
+      "options": [],
+      "answer": ["摆幅", "电压摆幅", "动态范围"],
+      "explanation": "非轨到轨运放输出与电源轨之间有饱和压降，输入共模范围也有限；偏置点应使信号峰峰值不超过实际输出摆幅。",
+      "difficulty": "中等",
+      "tags": ["单电源供电", "输出摆幅"]
+    },
+    {
+      "id": "Q-CH07-0050",
+      "chapter": 7,
+      "section": "7.4",
+      "knowledge_card_id": "KC-07-05",
+      "type": "fill",
+      "stem": "某单电源运放电路电源 V_CC=12 V，输出静态偏置为 6 V，运放输出距电源轨至少需 1 V。忽略负载与输入范围限制时，输出可提供的最大对称交流峰值约为____V。",
+      "options": [],
+      "answer": ["5", "5.0"],
+      "explanation": "输出可在 1 V 至 11 V 之间摆动，静态 6 V 时向上、向下各只有 5 V；故最大对称峰值约为 5 V。",
+      "difficulty": "综合",
+      "tags": ["单电源供电", "输出摆幅"]
+    }
+  ]
+}
