@@ -1,0 +1,201 @@
+[
+  {
+    "question_id": "CH01-EX-001",
+    "chapter": 1,
+    "section": "1.3.5",
+    "original_number": "例1.3.1",
+    "page": 20,
+    "type": "分析题",
+    "stem": "某硅二极管电路如图1.3.7（a）、（c）所示。试分析两个电路中的二极管是否导通。若二极管导通，试分别用合适的二极管模型计算电压 $U_{\\mathrm{AB}}$ 的值。",
+    "options": [],
+    "figure_ref": "图1.3.7",
+    "assets": [
+      "assets/CH01/fig1-3-7.png"
+    ],
+    "knowledge_tags": [
+      "KC-01-06"
+    ],
+    "has_answer_in_book": true,
+    "answer_location": "原书随题解答，第20页",
+    "notes": "题图位于印刷页21。"
+  },
+  {
+    "question_id": "CH03-PR-001",
+    "chapter": 3,
+    "section": "章末",
+    "original_number": "习题3.1",
+    "page": 116,
+    "type": "简答题",
+    "stem": "场效应管有哪些类型？它们在结构和特性上各有什么特点？",
+    "options": [],
+    "figure_ref": null,
+    "assets": [],
+    "knowledge_tags": [
+      "KC-03-01",
+      "KC-03-02"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH04-PR-022",
+    "chapter": 4,
+    "section": "章末",
+    "original_number": "习题4.22",
+    "page": 158,
+    "type": "证明题",
+    "stem": "电路如题4.22图所示，试证明\n$$I_{C2}\\approx\\frac{U_T}{R_E}\\ln\\frac{I_R}{I_S}$$",
+    "options": [],
+    "figure_ref": "题4.22图",
+    "assets": [
+      "assets/CH04/ex4-22.png"
+    ],
+    "knowledge_tags": [
+      "KC-04-02"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH05-PR-005",
+    "chapter": 5,
+    "section": "章末",
+    "original_number": "习题5.5",
+    "page": 181,
+    "type": "分析题",
+    "stem": "一放大器的中频增益 $A_{um}=40\\,\\mathrm{dB}$，上限截止频率 $f_H=2\\,\\mathrm{MHz}$，下限截止频率 $f_L=100\\,\\mathrm{Hz}$，输出不失真的动态范围为 $U_{opp}=10\\,\\mathrm{V}$，试问在下列各种输入信号情况下会产生什么失真？\n（a）$u_i(t)=0.1\\sin(2\\pi\\times10^4t)\\,(\\mathrm{V})$\n（b）$u_i(t)=10\\sin(2\\pi\\times3\\times10^6t)\\,(\\mathrm{mV})$\n（c）$u_i(t)=\\left[10\\sin(2\\pi\\times400t)+10\\sin(2\\pi\\times10^6t)\\right]\\,(\\mathrm{mV})$\n（d）$u_i(t)=\\left[10\\sin(2\\pi\\times10t)+10\\sin(2\\pi\\times5\\times10^4t)\\right]\\,(\\mathrm{mV})$\n（e）$u_i(t)=\\left[10\\sin(2\\pi\\times10^3t)+10\\sin(2\\pi\\times10^7t)\\right]\\,(\\mathrm{mV})$",
+    "options": [],
+    "figure_ref": null,
+    "assets": [],
+    "knowledge_tags": [
+      "KC-05-01"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": "题干跨印刷页181–182"
+  },
+  {
+    "question_id": "CH06-PR-013",
+    "chapter": 6,
+    "section": "章末",
+    "original_number": "习题6.13",
+    "page": 221,
+    "type": "设计题",
+    "stem": "在题6.13图（a）、（b）电路中各引入什么反馈可使输出电压稳定？请把反馈电路补充完整。",
+    "options": [],
+    "figure_ref": "题6.13图",
+    "assets": [
+      "assets/CH06/ex6-13.png"
+    ],
+    "knowledge_tags": [
+      "KC-06-01",
+      "KC-06-03"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH07-PR-028",
+    "chapter": 7,
+    "section": "章末",
+    "original_number": "习题7.28",
+    "page": 251,
+    "type": "计算题",
+    "stem": "利用半导体二极管 D 作为温度传感器与运算放大器 A 可以构成如题7.28图所示的测温电路。图中硅二极管的正向压降 $U_D$ 的温度系数大约是 $-2\\,\\mathrm{mV}/^{\\circ}\\mathrm{C}$。试求温度从 $10\\sim40\\,^{\\circ}\\mathrm{C}$ 变化时，输出电压 $U_O$ 的变化量。",
+    "options": [],
+    "figure_ref": "题7.28图",
+    "assets": [
+      "assets/CH07/ex7-28.png"
+    ],
+    "knowledge_tags": [
+      "待关联"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH08-EX-001",
+    "chapter": 8,
+    "section": "8.5",
+    "original_number": "例8.5.1",
+    "page": 284,
+    "type": "作图题",
+    "stem": "在图8.5.5（a）所示电路中，已知 $R_2=50\\,\\mathrm{k\\Omega}$，$R_3=100\\,\\mathrm{k\\Omega}$，稳压管的稳定电压 $\\pm U_Z=\\pm9\\,\\mathrm{V}$，输入电压 $u_i$ 的波形如图8.5.9（a）所示，试画出 $u_o$ 的波形。",
+    "options": [],
+    "figure_ref": "图8.5.5（a）；图8.5.9（a）",
+    "assets": [
+      "assets/CH08/fig8-5-5a.png",
+      "assets/CH08/fig8-5-9a.png"
+    ],
+    "knowledge_tags": [
+      "KC-08-05"
+    ],
+    "has_answer_in_book": true,
+    "answer_location": "原书随题解答，第284–285页",
+    "notes": ""
+  },
+  {
+    "question_id": "CH09-PR-009",
+    "chapter": 9,
+    "section": "章末",
+    "original_number": "习题9.9",
+    "page": 327,
+    "type": "作图题",
+    "stem": "试将题9.9图所示电路合理连线，组成RC桥式正弦波振荡电路。",
+    "options": [],
+    "figure_ref": "题9.9图",
+    "assets": [
+      "assets/CH09/ex9-9.png"
+    ],
+    "knowledge_tags": [
+      "KC-09-02"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH10-PR-010",
+    "chapter": 10,
+    "section": "章末",
+    "original_number": "习题10.10",
+    "page": 353,
+    "type": "综合题",
+    "stem": "功率放大电路如题10.10图所示，假设运放为理想器件，电源电压为 $\\pm12\\ \\mathrm{V}$。\n(a) 试分析 $R_2$ 引入的反馈类型；\n(b) 试求 $A_{uf}=U_o/U_i$ 的值；\n(c) 试求 $u_i=\\sin\\omega t\\ \\mathrm{V}$ 时的输出功率 $P_o$、电源供给功率 $P_V$ 及能量转换效率 $\\eta$ 的值。",
+    "options": [],
+    "figure_ref": "题10.10图",
+    "assets": [
+      "assets/CH10/ex10-10.png"
+    ],
+    "knowledge_tags": [
+      "KC-10-04",
+      "KC-10-03",
+      "KC-06-01"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  },
+  {
+    "question_id": "CH11-PR-001",
+    "chapter": 11,
+    "section": "章末",
+    "original_number": "习题11.1",
+    "page": 378,
+    "type": "简答题",
+    "stem": "直流稳压电源由哪些单元电路组成？试简述各单元电路的作用。",
+    "options": [],
+    "figure_ref": null,
+    "assets": [],
+    "knowledge_tags": [
+      "KC-11-01"
+    ],
+    "has_answer_in_book": false,
+    "answer_location": "",
+    "notes": ""
+  }
+]

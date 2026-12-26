@@ -1,0 +1,5635 @@
+{
+  "meta": {
+    "source_book": "我上传的课程教材",
+    "repo": "https://github.com/zs-ly/my-course-skill",
+    "copyright_note": "仅限个人学习检索，不提供答案",
+    "book_title": "模拟电子技术基础（第3版）",
+    "authors": [
+      "赵进全",
+      "杨拴科"
+    ],
+    "publisher": "高等教育出版社",
+    "schema_version": "1.0",
+    "compiled_on": "2026-12-26",
+    "page_convention": "题目的 page 为教材印刷页码；本扫描 PDF 页序号 = 印刷页码 + 18。",
+    "scope": "全部例题题干与章末“思考题及习题”编号题；不含答案、解答、解析或提示。",
+    "total_questions": 284,
+    "example_count": 48,
+    "exercise_count": 236
+  },
+  "questions": [
+    {
+      "question_id": "CH01-EX-001",
+      "chapter": 1,
+      "section": "1.3.5",
+      "original_number": "例1.3.1",
+      "page": 20,
+      "type": "分析题",
+      "stem": "某硅二极管电路如图1.3.7（a）、（c）所示。试分析两个电路中的二极管是否导通。若二极管导通，试分别用合适的二极管模型计算电压 $U_{\\mathrm{AB}}$ 的值。",
+      "options": [],
+      "figure_ref": "图1.3.7",
+      "assets": [
+        "assets/CH01/fig1-3-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第20页",
+      "notes": "题图位于印刷页21。"
+    },
+    {
+      "question_id": "CH01-EX-002",
+      "chapter": 1,
+      "section": "1.3.5",
+      "original_number": "例1.3.2",
+      "page": 21,
+      "type": "计算题",
+      "stem": "电路如图1.3.8所示，二极管导通电压 $U_{\\mathrm{D}}=0.7\\ \\mathrm{V}$，直流电源电压 $V=2\\ \\mathrm{V}$，电容 $C$ 对交流信号可视为短路；$u_{\\mathrm{i}}$ 为正弦波，有效值为 10 mV。试求二极管中流过的交流电流有效值。",
+      "options": [],
+      "figure_ref": "图1.3.8",
+      "assets": [
+        "assets/CH01/fig1-3-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第21页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-EX-003",
+      "chapter": 1,
+      "section": "1.4.4",
+      "original_number": "例1.4.1",
+      "page": 24,
+      "type": "计算题",
+      "stem": "在图1.4.5所示的电路中，输入电压 $u_{\\mathrm{A}}=3\\ \\mathrm{V}$，$u_{\\mathrm{B}}=0\\ \\mathrm{V}$，二极管为锗管，试求输出电压 $u_{\\mathrm{o}}$ 的值。",
+      "options": [],
+      "figure_ref": "图1.4.5",
+      "assets": [
+        "assets/CH01/fig1-4-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-07"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第24页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-EX-004",
+      "chapter": 1,
+      "section": "1.5.1",
+      "original_number": "例1.5.1",
+      "page": 28,
+      "type": "计算题",
+      "stem": "在图1.5.5示电路中，已知输入电压 $U_{\\mathrm{I}}=15(1\\pm10\\%)\\ \\mathrm{V}$，$R_{\\mathrm{L}}=500\\ \\Omega$，稳压管的稳定电压 $U_{\\mathrm{Z}}=6\\ \\mathrm{V}$，稳定电流的最小值 $I_{\\mathrm{Zmin}}=5\\ \\mathrm{mA}$，最大功耗 $P_{\\mathrm{ZM}}=150\\ \\mathrm{mW}$。试求电阻 $R$ 的取值范围。",
+      "options": [],
+      "figure_ref": "图1.5.5",
+      "assets": [
+        "assets/CH01/fig1-5-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第28页",
+      "notes": "原句印作“在图1.5.5示电路中”；题图位于印刷页28。"
+    },
+    {
+      "question_id": "CH01-PR-001",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.1",
+      "page": 30,
+      "type": "计算题",
+      "stem": "一个硅二极管的反向饱和电流为 10 pA，设 $U_{\\mathrm{T}}=26\\ \\mathrm{mV}$。试求 $U_{\\mathrm{D}}$ 等于 $-2\\ \\mathrm{V}$、$0\\ \\mathrm{V}$、$+0.6\\ \\mathrm{V}$ 时的电流 $I_{\\mathrm{D}}$ 及 $I_{\\mathrm{D}}=2\\ \\mathrm{A}$ 时的正向压降 $U_{\\mathrm{D}}$ 值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-01-03",
+        "KC-01-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-002",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.2",
+      "page": 30,
+      "type": "分析题",
+      "stem": "在题1.2图所示的电路中，交流电源的电压 $U$ 为 220 V，现有三只半导体二极管 $D_1$、$D_2$、$D_3$ 和三只 220 V、40 W 灯泡 $L_1$、$L_2$、$L_3$ 接在该电源上。试问哪只（或哪些）灯泡发光最亮？哪只（或哪些）二极管承受的反向电压最大？",
+      "options": [],
+      "figure_ref": "题1.2图",
+      "assets": [
+        "assets/CH01/ex1-2.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-05",
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-003",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.3",
+      "page": 30,
+      "type": "计算题",
+      "stem": "在题1.3图所示电路中，正弦波电源电压 $u$ 的幅值为 2 V，二极管可采用恒压降模型，其导通电压 $U_{\\mathrm{on}}$ 为 0.7 V。试求在正弦波电源的一个周期 $T$ 中各二极管导通时间占 $T$ 的几分之几。在这两个电路中，二极管承受的反向电压峰值各为多大？",
+      "options": [],
+      "figure_ref": "题1.3图",
+      "assets": [
+        "assets/CH01/ex1-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-004",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.4",
+      "page": 30,
+      "type": "作图题",
+      "stem": "电路如题1.4图所示，$U_{\\mathrm{REF}}$ 为基准电压，输入电压 $u_{\\mathrm{i}}$ 为正弦波（其幅值 $U_{\\mathrm{m}}>U_{\\mathrm{REF}}$），二极管的性能理想，试画出输出电压 $u_{\\mathrm{o}}$ 的波形图，并注明其幅值。",
+      "options": [],
+      "figure_ref": "题1.4图",
+      "assets": [
+        "assets/CH01/ex1-4.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06",
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-005",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.5",
+      "page": 31,
+      "type": "简答题",
+      "stem": "用万用表测量二极管的正向直流电阻 $R_{\\mathrm{F}}$，选用的量程不同，测得的电阻值相差很大。现用 MF30 型万用表测量某二极管的正向电阻，结果如下表，试分析所得阻值不同的原因。\n\n| 电阻量程 | ×1 | ×10 | ×100 | ×1 k |\n| --- | --- | --- | --- | --- |\n| 测得电阻值 | 31 Ω | 210 Ω | 1.1 kΩ | 11.5 kΩ |",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-01-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-006",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.6",
+      "page": 31,
+      "type": "计算题",
+      "stem": "在题1.6图中，$u$ 为正弦交流电压，幅值为 100 V，$R=100\\ \\Omega$，设二极管 D 性能理想。试求 $R$ 两端电压的直流分量及 $R$ 中所消耗的功率。",
+      "options": [],
+      "figure_ref": "题1.6图",
+      "assets": [
+        "assets/CH01/ex1-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06",
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-007",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.7",
+      "page": 31,
+      "type": "综合题",
+      "stem": "有一三相半波整流电路如题1.7图所示。设三相交流电压 $u_{\\mathrm{A}}$、$u_{\\mathrm{B}}$、$u_{\\mathrm{C}}$ 对称，各二极管性能理想。各二极管在交流电压的一个周期 $T$ 中，导通时间对应的相位角（即导电角）为多少度？画出一个周期中输出电压的波形。",
+      "options": [],
+      "figure_ref": "题1.7图",
+      "assets": [
+        "assets/CH01/ex1-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-008",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.8",
+      "page": 31,
+      "type": "计算题",
+      "stem": "设某一二极管允许流过 5 A 的电流不致烧坏，其 $I_{\\mathrm{S}}=0.1\\ \\mathrm{pA}$；$U_{\\mathrm{T}}=26\\ \\mathrm{mV}$。试采用二极管方程 $i_{\\mathrm{D}}=I_{\\mathrm{S}}(\\mathrm{e}^{u_{\\mathrm{D}}/U_{\\mathrm{T}}}-1)$ 计算下列各值。\n（a）$U_{\\mathrm{D}}=-0.8\\ \\mathrm{V}$ 时的 $I_{\\mathrm{D}}$；\n（b）$U_{\\mathrm{D}}=+0.6\\ \\mathrm{V}$ 时的 $I_{\\mathrm{D}}$ 及该二极管的直流电阻 $R_{\\mathrm{D}}$ 和交流电阻 $r_{\\mathrm{d}}$；\n（c）$U_{\\mathrm{D}}=+0.8\\ \\mathrm{V}$ 时的 $I_{\\mathrm{D}}$、$R_{\\mathrm{D}}$ 和 $r_{\\mathrm{d}}$。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-01-03",
+        "KC-01-05",
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-009",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.9",
+      "page": 31,
+      "type": "计算题",
+      "stem": "在题1.9图中，$u_{\\mathrm{s}}$ 为幅值 10 mV 的正弦交流电压，其频率足够高，使电容 $C$ 的容抗很小，可视为短路。求流过硅二极管的电流交流分量。",
+      "options": [],
+      "figure_ref": "题1.9图",
+      "assets": [
+        "assets/CH01/ex1-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-010",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.10",
+      "page": 31,
+      "type": "计算题",
+      "stem": "电路如题1.10图所示，直流电源 $V_{\\mathrm{D}}=10\\ \\mathrm{V}$。\n（a）利用硅二极管恒压降模型求电路的 $I_{\\mathrm{D}}$ 和 $U_{\\mathrm{O}}$ 值（设 $U_{\\mathrm{on}}=0.7\\ \\mathrm{V}$）；\n（b）若 $V_{\\mathrm{D}}$ 有 $\\pm10\\%$ 的变化，利用二极管的小信号模型求 $U_{\\mathrm{O}}$ 的变化范围。",
+      "options": [],
+      "figure_ref": "题1.10图",
+      "assets": [
+        "assets/CH01/ex1-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干印作 $V_{\\mathrm{D}}=10\\ \\mathrm{V}$，题图标注为 $+V_{\\mathrm{D}}(12\\ \\mathrm{V})$，原书两处数值不一致。"
+    },
+    {
+      "question_id": "CH01-PR-011",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.11",
+      "page": 32,
+      "type": "分析题",
+      "stem": "设题1.11图所示电路中的各个二极管性能理想。试判断各电路中的二极管是导通还是截止，并求出 A、B 两点之间的电压 $U_{\\mathrm{AB}}$ 值。",
+      "options": [],
+      "figure_ref": "题1.11图",
+      "assets": [
+        "assets/CH01/ex1-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-012",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.12",
+      "page": 32,
+      "type": "计算题",
+      "stem": "电路如题1.12图所示。设电源变压器二次绕组的输出电压有效值 $U_2$ 为 20 V，二极管 D 的性能理想，负载 $R_{\\mathrm{L}}=1\\ \\mathrm{k}\\Omega$。试求 $R_{\\mathrm{L}}$ 两端电压 $u_{\\mathrm{o}}$ 的平均值 $U_{\\mathrm{O(AV)}}$、流过二极管的电流平均值 $I_{\\mathrm{O(AV)}}$ 及二极管承受的反向电压峰值 $U_{\\mathrm{DRM}}$ 值。",
+      "options": [],
+      "figure_ref": "题1.12图",
+      "assets": [
+        "assets/CH01/ex1-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-013",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.13",
+      "page": 32,
+      "type": "作图题",
+      "stem": "限幅电路如题1.13图所示。设 $D_1$、$D_2$ 的性能均理想，输入电压 $u_{\\mathrm{i}}$ 的变化范围为 0～30 V。试画出该电路的电压传输特性曲线，即以 $u_{\\mathrm{o}}$ 为纵坐标、以 $u_{\\mathrm{i}}$ 为横坐标的 $u_{\\mathrm{o}}$ 与 $u_{\\mathrm{i}}$ 关系曲线。",
+      "options": [],
+      "figure_ref": "题1.13图",
+      "assets": [
+        "assets/CH01/ex1-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06",
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-014",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.14",
+      "page": 32,
+      "type": "计算题",
+      "stem": "电路如题1.14图所示。其中限流电阻 $R=2\\ \\mathrm{k}\\Omega$；硅稳压管 $D_{\\mathrm{Z1}}$、$D_{\\mathrm{Z2}}$ 的稳定电压 $U_{\\mathrm{Z1}}$、$U_{\\mathrm{Z2}}$ 分别为 6 V 和 8 V，正向压降为 0.7 V，动态电阻可以忽略。试求各电路输出端 A、B 两端之间电压 $U_{\\mathrm{AB}}$ 的值。",
+      "options": [],
+      "figure_ref": "题1.14图",
+      "assets": [
+        "assets/CH01/ex1-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页33。"
+    },
+    {
+      "question_id": "CH01-PR-015",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.15",
+      "page": 32,
+      "type": "计算题",
+      "stem": "硅稳压管稳压电路如题1.15图所示。其中硅稳压管 $D_{\\mathrm{Z}}$ 的稳定电压 $U_{\\mathrm{Z}}=8\\ \\mathrm{V}$、动态电阻 $r_{\\mathrm{z}}$ 可以忽略，$U_{\\mathrm{I}}=20\\ \\mathrm{V}$。试求：\n（a）$U_{\\mathrm{O}}$、$I_{\\mathrm{O}}$、$I$ 及 $I_{\\mathrm{Z}}$ 的值；\n（b）当 $U_{\\mathrm{I}}$ 降低为 15 V 时的 $U_{\\mathrm{O}}$、$I_{\\mathrm{O}}$、$I$ 及 $I_{\\mathrm{Z}}$ 值。",
+      "options": [],
+      "figure_ref": "题1.15图",
+      "assets": [
+        "assets/CH01/ex1-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页32–33；题图位于印刷页33。"
+    },
+    {
+      "question_id": "CH01-PR-016",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.16",
+      "page": 33,
+      "type": "综合题",
+      "stem": "电路如题1.16图所示。其中未经稳定的直流输入电压 $U_{\\mathrm{I}}$ 值可变，稳压管 $D_{\\mathrm{Z}}$ 采用 2CW58 型硅稳压二极管，在管子的稳压范围内，当 $I_{\\mathrm{Z}}$ 为 5 mA 时，其端电压 $U_{\\mathrm{Z}}$ 为 10 V，$r_{\\mathrm{z}}$ 为 $20\\ \\Omega$，且该管的 $I_{\\mathrm{ZM}}$ 为 26 mA。\n（a）试求当该稳压管用图1.5.3（b）所示模型等效时的 $U_{\\mathrm{Z0}}$ 值；\n（b）当 $U_{\\mathrm{O}}=10\\ \\mathrm{V}$ 时，$U_{\\mathrm{I}}$ 应为多大？\n（c）若 $U_{\\mathrm{I}}$ 在上面求得的数值基础上变化 $\\pm10\\%$，即从 $0.9U_{\\mathrm{I}}$ 变到 $1.1U_{\\mathrm{I}}$，问 $U_{\\mathrm{O}}$ 将从多少变化到多少？相对于原来的 10 V，输出电压变化了百分之几？在这种条件下，$I_{\\mathrm{Z}}$ 变化范围为多大？\n（d）若 $U_{\\mathrm{I}}$ 值上升到使 $I_{\\mathrm{Z}}=I_{\\mathrm{ZM}}$，而 $r_{\\mathrm{z}}$ 值始终为 $20\\ \\Omega$，这时的 $U_{\\mathrm{I}}$ 和 $U_{\\mathrm{O}}$ 分别为多少？\n（e）若 $U_{\\mathrm{I}}$ 值在 6～9 V 间可调，$U_{\\mathrm{O}}$ 将怎样变化？",
+      "options": [],
+      "figure_ref": "题1.16图；图1.5.3",
+      "assets": [
+        "assets/CH01/ex1-16.png",
+        "assets/CH01/fig1-5-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干另引用印刷页26的图1.5.3（b）模型，已将该图完整裁入 assets/CH01/fig1-5-3.png。"
+    },
+    {
+      "question_id": "CH01-PR-017",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.17",
+      "page": 33,
+      "type": "设计题",
+      "stem": "电路如题1.17图所示，已知负载电流变化范围为 0～20 mA，输出电压 $U_{\\mathrm{O}}=10\\ \\mathrm{V}$，输入电压 $U_{\\mathrm{I}}=15\\ \\mathrm{V}$。试计算所需 $R$ 值和硅稳压二极管的最大功率损耗 $P_{\\max}$。",
+      "options": [],
+      "figure_ref": "题1.17图",
+      "assets": [
+        "assets/CH01/ex1-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页34。"
+    },
+    {
+      "question_id": "CH01-PR-018",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.18",
+      "page": 34,
+      "type": "作图题",
+      "stem": "有一种硅稳压管，管芯由两只硅稳压管 $D_{\\mathrm{Z1}}$、$D_{\\mathrm{Z2}}$ 串联而成，接法如题1.18图（a）所示。设 $D_{\\mathrm{Z1}}$、$D_{\\mathrm{Z2}}$ 的伏安特性曲线均如题1.18图（b）所示。试画出该双向稳压管的电路模型。",
+      "options": [],
+      "figure_ref": "题1.18图",
+      "assets": [
+        "assets/CH01/ex1-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-08",
+        "KC-01-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH01-PR-019",
+      "chapter": 1,
+      "section": "章末",
+      "original_number": "习题1.19",
+      "page": 34,
+      "type": "作图题",
+      "stem": "幅值为 10 V、频率为 1 kHz 的矩形波（如题1.19图（a）所示）加在如题1.19图（b）所示电路的输入端，设二极管的性能理想，试画出在 $RC\\gg0.5\\ \\mathrm{ms}$ 和 $RC\\ll0.5\\ \\mathrm{ms}$ 两种情况下输出电压的波形。",
+      "options": [],
+      "figure_ref": "题1.19图",
+      "assets": [
+        "assets/CH01/ex1-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-01-06",
+        "KC-01-07"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-EX-001",
+      "chapter": 2,
+      "section": "2.1",
+      "original_number": "例2.1.1",
+      "page": 45,
+      "type": "分析题",
+      "stem": "电路如图2.1.9所示，晶体管导通时 $U_{\\mathrm{BE}}=0.7\\,\\mathrm{V}$，$\\bar{\\beta}=100$。当 $U_{\\mathrm{I}}=-2\\,\\mathrm{V}$、$2\\,\\mathrm{V}$ 和 $6\\,\\mathrm{V}$ 时，试判断晶体管的工作状态。",
+      "options": [],
+      "figure_ref": "图2.1.9",
+      "assets": [
+        "assets/CH02/fig2-1-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第45页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-EX-002",
+      "chapter": 2,
+      "section": "2.2",
+      "original_number": "例2.2.1",
+      "page": 51,
+      "type": "计算题",
+      "stem": "有一放大电路，测得其输出开路电压的有效值 $U_{\\mathrm{o}\\infty}=4\\,\\mathrm{V}$，当接上 $R_{\\mathrm{L}}=6\\,\\mathrm{k\\Omega}$ 的负载时，其输出电压下降为 $U_{\\mathrm{oL}}=3\\,\\mathrm{V}$，试求该放大电路的输出电阻。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-02-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第51–52页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-EX-003",
+      "chapter": 2,
+      "section": "2.3.2",
+      "original_number": "例2.3.1",
+      "page": 56,
+      "type": "计算题",
+      "stem": "放大电路如图2.2.6（c）所示，已知 $V_{\\mathrm{CC}}=12\\,\\mathrm{V}$，$R_{\\mathrm{B}}=360\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{C}}=2\\,\\mathrm{k\\Omega}$，晶体管为硅管，其 $\\bar{\\beta}=100$。试求该电路的 $I_{\\mathrm{BQ}}$、$I_{\\mathrm{CQ}}$、$U_{\\mathrm{CEQ}}$，并说明晶体管的工作状态。",
+      "options": [],
+      "figure_ref": "图2.2.6(c)",
+      "assets": [
+        "assets/CH02/fig2-2-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第56页",
+      "notes": "图2.2.6位于印刷页54，整图含（a）–（c）分图。"
+    },
+    {
+      "question_id": "CH02-EX-004",
+      "chapter": 2,
+      "section": "2.4",
+      "original_number": "例2.4.1",
+      "page": 64,
+      "type": "计算题",
+      "stem": "电路如图2.4.12（a）所示。电路参数为：$-V_{\\mathrm{CC}}=-12\\,\\mathrm{V}$、$R_{\\mathrm{C}}=2\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{B}}=360\\,\\mathrm{k\\Omega}$；晶体管T为锗管，其 $\\bar{\\beta}=\\beta=60$，$r_{\\mathrm{bb}'}=300\\,\\mathrm{\\Omega}$；电容器 $C_1=C_2=10\\,\\mu\\mathrm{F}$，负载电阻 $R_{\\mathrm{L}}=2\\,\\mathrm{k\\Omega}$。试求：\n（a）静态时管子的 $I_{\\mathrm{BQ}}$、$I_{\\mathrm{CQ}}$ 及 $U_{\\mathrm{CEQ}}$ 值；\n（b）该放大电路的 $\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$、$R_{\\mathrm{o}}$ 及 $U_{\\mathrm{opp}}$ 值。",
+      "options": [],
+      "figure_ref": "图2.4.12(a)",
+      "assets": [
+        "assets/CH02/fig2-4-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-04",
+        "KC-02-05",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第64–65页",
+      "notes": "图2.4.12位于印刷页65，整图含（a）–（d）分图。"
+    },
+    {
+      "question_id": "CH02-EX-005",
+      "chapter": 2,
+      "section": "2.5",
+      "original_number": "例2.5.1",
+      "page": 68,
+      "type": "计算题",
+      "stem": "分压式偏置共射极放大电路如图2.5.3（a）所示。其中 $R_{\\mathrm{B1}}=39\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{B2}}=10\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{C}}=2.7\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{E}}=1\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{L}}=5.1\\,\\mathrm{k\\Omega}$，$C_1=C_2=10\\,\\mu\\mathrm{F}$，$C_{\\mathrm{E}}=47\\,\\mu\\mathrm{F}$，$V_{\\mathrm{CC}}=15\\,\\mathrm{V}$，晶体管T的 $\\bar{\\beta}=\\beta=100$，$r_{\\mathrm{bb}'}=300\\,\\mathrm{\\Omega}$，$U_{\\mathrm{BEQ}}$ 可取为 $0.7\\,\\mathrm{V}$。试求：\n（a）该放大电路的静态工作点的值；\n（b）$\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$、$R_{\\mathrm{o}}$ 的值。",
+      "options": [],
+      "figure_ref": "图2.5.3(a)",
+      "assets": [
+        "assets/CH02/fig2-5-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-07",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第68–69页",
+      "notes": "图2.5.3位于印刷页69，整图含（a）–（e）分图。"
+    },
+    {
+      "question_id": "CH02-EX-006",
+      "chapter": 2,
+      "section": "2.5",
+      "original_number": "例2.5.2",
+      "page": 69,
+      "type": "计算题",
+      "stem": "电路及参数与例2.5.1的相同，但断开射极旁路电容 $C_{\\mathrm{E}}$，再求放大电路在这种条件下 $Q$ 点及 $\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$、$R_{\\mathrm{o}}$ 的值。",
+      "options": [],
+      "figure_ref": "图2.5.3(a)",
+      "assets": [
+        "assets/CH02/fig2-5-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-07",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第70页",
+      "notes": "题干承接例2.5.1；所依赖的图2.5.3位于印刷页69，整图含（a）–（e）分图。"
+    },
+    {
+      "question_id": "CH02-EX-007",
+      "chapter": 2,
+      "section": "2.6",
+      "original_number": "例2.6.1",
+      "page": 73,
+      "type": "计算题",
+      "stem": "电路如图2.6.3（a）所示。已知：$R_{\\mathrm{B}}=300\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{E}}=5.1\\,\\mathrm{k\\Omega}$，负载电阻 $R_{\\mathrm{L}}=5.1\\,\\mathrm{k\\Omega}$，信号源内阻 $R_{\\mathrm{s}}=10\\,\\mathrm{k\\Omega}$，$-V_{\\mathrm{CC}}=-12\\,\\mathrm{V}$，$C_1$、$C_2$ 足够大，T为硅管，其 $r_{\\mathrm{bb}'}=100\\,\\mathrm{\\Omega}$，$\\bar{\\beta}=\\beta=50$。试求：\n（a）$Q$ 点的值；\n（b）$\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$、$\\dot{A}_{\\mathrm{us}}$（$=\\dot{U}_{\\mathrm{o}}/\\dot{U}_{\\mathrm{s}}$）的值；\n（c）$R_{\\mathrm{o}}$ 的值。",
+      "options": [],
+      "figure_ref": "图2.6.3(a)",
+      "assets": [
+        "assets/CH02/fig2-6-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-08"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第73–74页",
+      "notes": "图2.6.3整图含（a）–（d）分图。"
+    },
+    {
+      "question_id": "CH02-EX-008",
+      "chapter": 2,
+      "section": "2.7",
+      "original_number": "例2.7.1",
+      "page": 80,
+      "type": "计算题",
+      "stem": "放大电路如图2.7.5（a）所示，试求该电路的电压放大倍数、输入电阻和输出电阻。",
+      "options": [],
+      "figure_ref": "图2.7.5(a)",
+      "assets": [
+        "assets/CH02/fig2-7-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-09"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第80–81页",
+      "notes": "图2.7.5位于印刷页81，整图含（a）、（b）分图。"
+    },
+    {
+      "question_id": "CH02-EX-009",
+      "chapter": 2,
+      "section": "2.7",
+      "original_number": "例2.7.2",
+      "page": 82,
+      "type": "计算题",
+      "stem": "某放大电路原理图及其参数如图2.7.6所示，假设 $\\beta_1=\\beta_2=50$、$r_{\\mathrm{be1}}\\approx1.6\\,\\mathrm{k\\Omega}$、$r_{\\mathrm{be2}}\\approx1.25\\,\\mathrm{k\\Omega}$，试估算电路的电压放大倍数 $\\dot{A}_{\\mathrm{u}}$、输入电阻 $R_{\\mathrm{i}}$ 和输出电阻 $R_{\\mathrm{o}}$。",
+      "options": [],
+      "figure_ref": "图2.7.6",
+      "assets": [
+        "assets/CH02/fig2-7-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-09"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第82页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-001",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.1",
+      "page": 84,
+      "type": "计算题",
+      "stem": "已知某晶体管的 $I_{\\mathrm{CQ}}=1.02\\,\\mathrm{mA}$，$I_{\\mathrm{EQ}}=1.05\\,\\mathrm{mA}$，$I_{\\mathrm{CEO}}$ 可以忽略。试估算该晶体管的 $\\bar{\\alpha}$ 及 $\\bar{\\beta}$ 值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-02-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-002",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.2",
+      "page": 84,
+      "type": "计算题",
+      "stem": "若管子的集电极电流和发射极电流与题2.1相同，仍分别为 $1.02\\,\\mathrm{mA}$ 和 $1.05\\,\\mathrm{mA}$，但极间反向电流不能忽略，其 $I_{\\mathrm{CBO}}=20\\,\\mu\\mathrm{A}$，试求管子的 $\\bar{\\alpha}$ 及 $\\bar{\\beta}$ 值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-02-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-003",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.3",
+      "page": 84,
+      "type": "综合题",
+      "stem": "有两只晶体管，现测得它们两个电极的电流方向和大小如题2.3图（a）、（b）所示。\n（a）试求另一电极的电流大小，并标出该电流的实际流向；\n（b）判断这两个晶体管的三个电极各是什么电极；\n（c）若 $I_{\\mathrm{CBO}}$ 均为零，试求各管的 $\\bar{\\alpha}$ 及 $\\bar{\\beta}$ 值。",
+      "options": [],
+      "figure_ref": "题2.3图",
+      "assets": [
+        "assets/CH02/ex2-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-004",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.4",
+      "page": 84,
+      "type": "分析题",
+      "stem": "在工作正常的放大电路中，测得四只晶体管各电极相对于“地”的电压如题2.4图所示。试判断各管的三个管脚X、Y、Z各是什么电极；各晶体管分别是硅管还是锗管，是NPN型还是PNP型。",
+      "options": [],
+      "figure_ref": "题2.4图",
+      "assets": [
+        "assets/CH02/ex2-4.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-005",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.5",
+      "page": 84,
+      "type": "分析题",
+      "stem": "在题2.5图所示的电路中，当开关S放在1、2、3哪个位置时，$I_{\\mathrm{B}}$ 的值最大？哪个位置时，$I_{\\mathrm{B}}$ 的值最小？为什么？",
+      "options": [],
+      "figure_ref": "题2.5图",
+      "assets": [
+        "assets/CH02/ex2-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-006",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.6",
+      "page": 85,
+      "type": "分析题",
+      "stem": "在题2.6图所示电路中，当开关S放在1、2哪个位置时的 $I_{\\mathrm{C}}$ 值大？哪个位置时的管子耐压高？为什么？",
+      "options": [],
+      "figure_ref": "题2.6图",
+      "assets": [
+        "assets/CH02/ex2-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-007",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.7",
+      "page": 85,
+      "type": "分析题",
+      "stem": "测得各晶体管静态时三个电极相对于“地”的电压如题2.7图所示。问哪个（或哪些）管子处于放大状态？哪个（或哪些）管子处于截止、饱和或倒置状态？",
+      "options": [],
+      "figure_ref": "题2.7图",
+      "assets": [
+        "assets/CH02/ex2-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-008",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.8",
+      "page": 86,
+      "type": "分析题",
+      "stem": "在题2.8图所示的四个电路中，各晶体管均为硅管，试分析这四个电路中的管子各工作于放大、截止、饱和及倒置四种工作状态中的哪一种状态。",
+      "options": [],
+      "figure_ref": "题2.8图",
+      "assets": [
+        "assets/CH02/ex2-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-009",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.9",
+      "page": 86,
+      "type": "综合题",
+      "stem": "电路如题2.9图所示，设晶体管的 $U_{\\mathrm{BE}}=0.7\\,\\mathrm{V}$。试求：\n（a）静态时晶体管的 $I_{\\mathrm{BQ}}$、$I_{\\mathrm{CQ}}$、$U_{\\mathrm{CEQ}}$ 及管子功耗 $P_{\\mathrm{C}}$（$=I_{\\mathrm{CQ}}U_{\\mathrm{CEQ}}$）值；\n（b）当加入峰值为 $15\\,\\mathrm{mV}$ 的正弦波输入电压 $u_{\\mathrm{i}}$ 时的输出电压交流分量 $u_{\\mathrm{o}}$；\n（c）输入上述信号时管子的平均功耗 $P_{\\mathrm{C(AV)}}\\left(=\\frac{1}{T}\\int_0^T u_{\\mathrm{CE}}i_{\\mathrm{C}}\\,\\mathrm{d}t\\right)$ 值，并与静态时管子的功耗比较；\n（d）若将电路中的晶体管换成另一只 $\\beta=150$ 的管子，电路还能否正常放大信号？为什么？",
+      "options": [],
+      "figure_ref": "题2.9图",
+      "assets": [
+        "assets/CH02/ex2-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-04",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-010",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.10",
+      "page": 86,
+      "type": "综合题",
+      "stem": "电路如题2.10图所示。其中 $V_{\\mathrm{CC}}=15\\,\\mathrm{V}$、$R_{\\mathrm{B}}=1\\,\\mathrm{M\\Omega}$，要求 $I_{\\mathrm{CQ}}=1.5\\,\\mathrm{mA}$、$U_{\\mathrm{CEQ}}=7.5\\,\\mathrm{V}$，选用小功率高频硅管3DG4C，其 $\\bar{\\beta}=\\beta=100$、$r_{\\mathrm{bb}'}=60\\,\\mathrm{\\Omega}$。\n（a）选择集电极电阻 $R_{\\mathrm{C}}$ 的电阻值及其额定功率值；\n（b）计算电压放大倍数 $\\dot{A}_{\\mathrm{u}}=\\dfrac{\\dot{U}_{\\mathrm{o}}}{\\dot{U}_{\\mathrm{i}}}$ 值；\n（c）当 $R_{\\mathrm{B}}$ 值为多大时，电路中管子的静态工作点将刚好进入饱和区。",
+      "options": [],
+      "figure_ref": "题2.10图",
+      "assets": [
+        "assets/CH02/ex2-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-04",
+        "KC-02-05",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-011",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.11",
+      "page": 86,
+      "type": "计算题",
+      "stem": "题2.11图所示的电路中，晶体管的 $\\alpha=0.99$、$r_{\\mathrm{bb}'}=200\\,\\mathrm{\\Omega}$、$U_{\\mathrm{BEQ}}=-0.3\\,\\mathrm{V}$，$R_{\\mathrm{B}}=560\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{C}}=2\\,\\mathrm{k\\Omega}$。$-V_{\\mathrm{CC}}=-10\\,\\mathrm{V}$，电容 $C_1$、$C_2$ 的电容量均足够大。试求：\n（a）动态范围 $U_{\\mathrm{opp}}$ 值；\n（b）电压放大倍数 $A_{\\mathrm{u}}$ 及输入电阻 $R_{\\mathrm{i}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.11图",
+      "assets": [
+        "assets/CH02/ex2-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页87。"
+    },
+    {
+      "question_id": "CH02-PR-012",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.12",
+      "page": 86,
+      "type": "计算题",
+      "stem": "电路如题2.12图所示。其中 $-V_{\\mathrm{CC}}=-12\\,\\mathrm{V}$、$+V_{\\mathrm{EE}}=+12\\,\\mathrm{V}$、$R_{\\mathrm{C}}=5.1\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{E}}=12\\,\\mathrm{k\\Omega}$，T为3CG21型硅管，$\\bar{\\beta}=50$。若要求 $\\left|I_{\\mathrm{CQ}}\\right|=1\\,\\mathrm{mA}$，问 $R_{\\mathrm{B}}$ 值应取多大。",
+      "options": [],
+      "figure_ref": "题2.12图",
+      "assets": [
+        "assets/CH02/ex2-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页86–87；题图位于印刷页87。"
+    },
+    {
+      "question_id": "CH02-PR-013",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.13",
+      "page": 87,
+      "type": "综合题",
+      "stem": "放大电路如题2.13图（a）所示，晶体管的输出特性曲线以及放大电路的交、直流负载线如题2.13图（b）所示。设晶体管的 $\\beta=50$，$U_{\\mathrm{BE}}=0.7\\,\\mathrm{V}$。\n（a）计算 $R_{\\mathrm{B}}$、$R_{\\mathrm{C}}$、$R_{\\mathrm{L}}$；\n（b）计算放大电路的电压放大倍数 $\\dot{A}_{\\mathrm{u}}$、输入电阻 $R_{\\mathrm{i}}$ 和输出电阻 $R_{\\mathrm{o}}$；\n（c）试求电路的动态范围；\n（d）若不断加大输入正弦波电压的幅值，该电路先出现什么失真？怎样减小这种失真？\n（e）若电路中其他参数不变，只将三极管换一个 $\\beta$ 值小一半的管子，这时 $I_{\\mathrm{B}}$、$I_{\\mathrm{C}}$、$U_{\\mathrm{CE}}$ 以及 $A_{\\mathrm{u}}$、$R_{\\mathrm{i}}$ 和 $R_{\\mathrm{o}}$ 将如何变化？",
+      "options": [],
+      "figure_ref": "题2.13图",
+      "assets": [
+        "assets/CH02/ex2-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-02",
+        "KC-02-04",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-014",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.14",
+      "page": 87,
+      "type": "综合题",
+      "stem": "电路如题2.14图所示。其中 $R_{\\mathrm{B1}}=62\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{B2}}=15\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=3\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{E}}=3\\,\\mathrm{k\\Omega}$、负载电阻 $R_{\\mathrm{L}}=3\\,\\mathrm{k\\Omega}$、$C_1=C_2=10\\,\\mu\\mathrm{F}$、$C_{\\mathrm{e}}=47\\,\\mu\\mathrm{F}$、$V_{\\mathrm{CC}}=24\\,\\mathrm{V}$，设T为硅管，其 $\\bar{\\beta}=\\beta=50$、$r_{\\mathrm{bb}'}=100\\,\\mathrm{\\Omega}$。试计算：\n（a）$I_{\\mathrm{CQ}}$、$U_{\\mathrm{CQ}}$、$U_{\\mathrm{EQ}}$ 的值；\n（b）画出该电路的微变等效电路，并求出 $r_{\\mathrm{be}}$ 值；\n（c）电路的电压放大倍数 $A_{\\mathrm{u}}$、输入电阻 $R_{\\mathrm{i}}$ 及输出电阻 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.14图",
+      "assets": [
+        "assets/CH02/ex2-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-07",
+        "KC-02-05",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页88。"
+    },
+    {
+      "question_id": "CH02-PR-015",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.15",
+      "page": 87,
+      "type": "计算题",
+      "stem": "电路如题2.15图所示。其中 $V_{\\mathrm{CC}}=12\\,\\mathrm{V}$、$R_{\\mathrm{B1}}=50\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{B2}}=10\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=4.7\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{E}}=750\\,\\mathrm{\\Omega}$，负载电阻 $R_{\\mathrm{L}}=10\\,\\mathrm{k\\Omega}$，信号源的内阻 $R_{\\mathrm{s}}=5\\,\\mathrm{k\\Omega}$，各电容器的电容量均足够大，晶体管T的 $\\beta=99$、$r_{\\mathrm{be}}=1.6\\,\\mathrm{k\\Omega}$。试求：\n（a）电压放大倍数 $\\dot{A}_{\\mathrm{u}}\\left(=\\dfrac{\\dot{U}_{\\mathrm{o}}}{\\dot{U}_{\\mathrm{i}}}\\right)$ 及 $\\dot{A}_{\\mathrm{us}}\\left(=\\dfrac{\\dot{U}_{\\mathrm{o}}}{\\dot{U}_{\\mathrm{s}}}\\right)$ 值；\n（b）输入电阻 $R_{\\mathrm{i}}$ 及输出电阻 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.15图",
+      "assets": [
+        "assets/CH02/ex2-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-05",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页87–88；题图位于印刷页88。"
+    },
+    {
+      "question_id": "CH02-PR-016",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.16",
+      "page": 88,
+      "type": "综合题",
+      "stem": "电路如题2.16图所示。其中 $V_{\\mathrm{CC}}=24\\,\\mathrm{V}$、$R_{\\mathrm{B1}}=62\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{B2}}=15\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=3\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{E1}}=100\\,\\mathrm{\\Omega}$、$R_{\\mathrm{E2}}=1\\,\\mathrm{k\\Omega}$，负载电阻 $R_{\\mathrm{L}}=3\\,\\mathrm{k\\Omega}$，$C_1=C_2=10\\,\\mu\\mathrm{F}$、$C_{\\mathrm{E}}=47\\,\\mu\\mathrm{F}$，管子的 $\\bar{\\beta}=\\beta=50$、$r_{\\mathrm{be}}=1\\,\\mathrm{k\\Omega}$。\n（a）画出该电路的微变等效电路；\n（b）试求电路的电压放大倍数 $\\dot{A}_{\\mathrm{u}}$、输入电阻 $R_{\\mathrm{i}}$ 及输出电阻 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.16图",
+      "assets": [
+        "assets/CH02/ex2-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-07",
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-017",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.17",
+      "page": 88,
+      "type": "综合题",
+      "stem": "共集电极放大电路如题2.17图所示。其中，$-V_{\\mathrm{CC}}=-6\\,\\mathrm{V}$、$R_{\\mathrm{B}}=43\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=100\\,\\mathrm{\\Omega}$、$R_{\\mathrm{E}}=150\\,\\mathrm{\\Omega}$、负载电阻 $R_{\\mathrm{L}}=2\\,\\mathrm{k\\Omega}$、信号源的内阻 $R_{\\mathrm{s}}=1\\,\\mathrm{k\\Omega}$，各电容器的电容量均足够大。晶体管T为锗管，其 $\\bar{\\beta}=\\beta=80$、$r_{\\mathrm{bb}'}=80\\,\\mathrm{\\Omega}$。\n（a）试估算静态工作点 $I_{\\mathrm{BQ}}$、$I_{\\mathrm{CQ}}$、$U_{\\mathrm{CEQ}}$ 值；\n（b）画出该电路的微变等效电路；\n（c）计算 $\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$ 及 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.17图",
+      "assets": [
+        "assets/CH02/ex2-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-018",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.18",
+      "page": 89,
+      "type": "计算题",
+      "stem": "共基极放大电路如题2.18图所示。其中 $V_{\\mathrm{CC}}=24\\,\\mathrm{V}$、$R_{\\mathrm{B1}}=90\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{B2}}=48\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=R_{\\mathrm{E}}=2.4\\,\\mathrm{k\\Omega}$、负载电阻 $R_{\\mathrm{L}}=2.2\\,\\mathrm{k\\Omega}$，电容器 $C_1$、$C_2$、$C_3$ 的电容量均足够大。晶体管T为3DG4A型硅管，其 $r_{\\mathrm{bb}'}=80\\,\\mathrm{\\Omega}$、$\\bar{\\beta}=\\beta=20$。\n（a）试估算静态工作点 $I_{\\mathrm{CQ}}$、$U_{\\mathrm{CEQ}}$ 值；\n（b）计算 $\\dot{A}_{\\mathrm{u}}$、$R_{\\mathrm{i}}$ 及 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.18图",
+      "assets": [
+        "assets/CH02/ex2-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-08"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-019",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.19",
+      "page": 89,
+      "type": "计算题",
+      "stem": "电路如题2.19图所示。晶体管T为3DG4A型硅管，其 $\\bar{\\beta}=\\beta=20$、$r_{\\mathrm{bb}'}=80\\,\\mathrm{\\Omega}$。电路中的 $V_{\\mathrm{CC}}=24\\,\\mathrm{V}$、$R_{\\mathrm{B}}=96\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{C}}=R_{\\mathrm{E}}=2.4\\,\\mathrm{k\\Omega}$，电容器 $C_1$、$C_2$、$C_3$ 的电容量均足够大，输入正弦波电压有效值 $U_{\\mathrm{i}}=1\\,\\mathrm{V}$。\n（a）试求输出电压 $U_{\\mathrm{o1}}$、$U_{\\mathrm{o2}}$ 的有效值；\n（b）用内阻为 $10\\,\\mathrm{k\\Omega}$ 的交流电压表分别测量 $u_{\\mathrm{o1}}$、$u_{\\mathrm{o2}}$ 时，表的读数各为多少？",
+      "options": [],
+      "figure_ref": "题2.19图",
+      "assets": [
+        "assets/CH02/ex2-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-020",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.20",
+      "page": 89,
+      "type": "计算题",
+      "stem": "电路如题2.20图所示。已知晶体管 $T_1$、$T_2$、$T_3$ 为特性相同的硅管，它们的 $U_{\\mathrm{BEQ}}$ 均为 $0.7\\,\\mathrm{V}$，$r_{\\mathrm{bb}'}$ 均为 $80\\,\\mathrm{\\Omega}$，$\\bar{\\beta}=\\beta$ 均为50；电路中的 $V_{\\mathrm{CC}}=12\\,\\mathrm{V}$，$R_1=10\\,\\mathrm{k\\Omega}$、$R_2=5.1\\,\\mathrm{k\\Omega}$、$R_3=1\\,\\mathrm{k\\Omega}$、$R_4=1.2\\,\\mathrm{k\\Omega}$、$R_5=3\\,\\mathrm{k\\Omega}$、$R_6=12\\,\\mathrm{k\\Omega}$、$R_7=20\\,\\mathrm{k\\Omega}$、$R_8=1.2\\,\\mathrm{k\\Omega}$、$R_9=12\\,\\mathrm{k\\Omega}$、$R_{10}=5\\,\\mathrm{k\\Omega}$、$R_{11}=1.2\\,\\mathrm{k\\Omega}$、$R_{\\mathrm{L}}=10\\,\\mathrm{k\\Omega}$；各电容器的电容量均足够大。试求：\n（a）电压放大倍数 $\\dot{A}_{\\mathrm{u}}$；\n（b）输入电阻 $R_{\\mathrm{i}}$ 及输出电阻 $R_{\\mathrm{o}}$ 值。",
+      "options": [],
+      "figure_ref": "题2.20图",
+      "assets": [
+        "assets/CH02/ex2-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-09"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH02-PR-021",
+      "chapter": 2,
+      "section": "章末",
+      "original_number": "习题2.21",
+      "page": 89,
+      "type": "计算题",
+      "stem": "放大电路如题2.21图所示。已知 $R_{\\mathrm{s}}=2\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{E1}}=5.3\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{C2}}=3\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{E3}}=3\\,\\mathrm{k\\Omega}$，$R_{\\mathrm{L}}=0.2\\,\\mathrm{k\\Omega}$，$V_{\\mathrm{CC}}=V_{\\mathrm{EE}}=6\\,\\mathrm{V}$，晶体管的 $\\beta=100$，$r_{\\mathrm{be1}}=3\\,\\mathrm{k\\Omega}$，$r_{\\mathrm{be2}}=2\\,\\mathrm{k\\Omega}$，$r_{\\mathrm{be3}}=1.5\\,\\mathrm{k\\Omega}$，二极管的交流电阻可以忽略。试求放大器的输入电阻 $R_{\\mathrm{i}}$、输出电阻 $R_{\\mathrm{o}}$ 及电压放大倍数 $\\dot{A}_{\\mathrm{u}}=\\dfrac{\\dot{U}_{\\mathrm{o}}}{\\dot{U}_{\\mathrm{s}}}$。",
+      "options": [],
+      "figure_ref": "题2.21图",
+      "assets": [
+        "assets/CH02/ex2-21.png"
+      ],
+      "knowledge_tags": [
+        "KC-02-09"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页89–90；题图位于印刷页90。"
+    },
+    {
+      "question_id": "CH03-EX-001",
+      "chapter": 3,
+      "section": "3.1.2",
+      "original_number": "例3.1.1",
+      "page": 96,
+      "type": "分析题",
+      "stem": "在图3.1.3所示的电路中，已知场效应管的$U_{GS(\\mathrm{off})}=-5\\,\\mathrm{V}$，问在下列三种情况下，管子分别工作在哪个区域？\n（a）$u_{GS}=-8\\,\\mathrm{V}$，$u_{DS}=4\\,\\mathrm{V}$；（b）$u_{GS}=-3\\,\\mathrm{V}$，$u_{DS}=4\\,\\mathrm{V}$；（c）$u_{GS}=-3\\,\\mathrm{V}$，$u_{DS}=1\\,\\mathrm{V}$。",
+      "options": [],
+      "figure_ref": "图3.1.3",
+      "assets": [
+        "assets/CH03/fig3-1-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-01"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第96页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-002",
+      "chapter": 3,
+      "section": "3.2.1",
+      "original_number": "例3.2.1",
+      "page": 99,
+      "type": "计算题",
+      "stem": "某一增强型NMOS管的转移特性如图3.2.3(b)所示。试写出转移特性表达式$i_D=f(u_{GS})$。",
+      "options": [],
+      "figure_ref": "图3.2.3(b)",
+      "assets": [
+        "assets/CH03/fig3-2-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第99页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-003",
+      "chapter": 3,
+      "section": "3.2.2",
+      "original_number": "例3.2.2",
+      "page": 101,
+      "type": "计算题",
+      "stem": "某一耗尽型MOS管的$\\dfrac{\\mu_n C_{ox}}{2}\\dfrac{W}{L}=1\\,\\mathrm{mA/V^2}$，$U_{GS(\\mathrm{off})}=-3\\,\\mathrm{V}$，测得栅极和源极的电位分别为0 V和+1 V。试问为保证器件工作在放大区，其最小的漏极电压应为多少？若忽略沟道调制效应，那么在这一最小的漏极电压下，产生的漏极电流是多少？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第101页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-004",
+      "chapter": 3,
+      "section": "3.4.1",
+      "original_number": "例3.4.1",
+      "page": 107,
+      "type": "计算题",
+      "stem": "某JFET放大电路的直流通路如图3.4.1(a)所示。其中：$V_{DD}=30\\,\\mathrm{V}$、$R_D=3\\,\\mathrm{k\\Omega}$、$R_S=1\\,\\mathrm{k\\Omega}$、$R_G=1\\,\\mathrm{M\\Omega}$，FET的$I_{DSS}=7\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=-8\\,\\mathrm{V}$。试求$U_{GSQ}$、$I_{DQ}$和$U_{DSQ}$。",
+      "options": [],
+      "figure_ref": "图3.4.1(a)",
+      "assets": [
+        "assets/CH03/fig3-4-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第107–108页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-005",
+      "chapter": 3,
+      "section": "3.4.1",
+      "original_number": "例3.4.2",
+      "page": 108,
+      "type": "计算题",
+      "stem": "由N沟道增强型MOS管组成的电路如图3.4.1(b)所示。已知$V_{DD}=30\\,\\mathrm{V}$，$R_{G1}=2\\,\\mathrm{M\\Omega}$，$R_{G2}=500\\,\\mathrm{k\\Omega}$，$R_D=40\\,\\mathrm{k\\Omega}$，$R_S=10\\,\\mathrm{k\\Omega}$，MOS管的$K=0.2\\,\\mathrm{mA/V^2}$，$U_{GS(\\mathrm{th})}=2\\,\\mathrm{V}$。试求电路的静态工作点$I_{DQ}$、$U_{GSQ}$和$U_{DSQ}$之值。",
+      "options": [],
+      "figure_ref": "图3.4.1(b)",
+      "assets": [
+        "assets/CH03/fig3-4-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第108页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-006",
+      "chapter": 3,
+      "section": "3.4.2",
+      "original_number": "例3.4.3",
+      "page": 109,
+      "type": "计算题",
+      "stem": "某共源极放大电路如图3.4.1(c)所示。电路参数与例3.4.1的相同，即：$V_{DD}=30\\,\\mathrm{V}$、$R_D=3\\,\\mathrm{k\\Omega}$、$R_S=1\\,\\mathrm{k\\Omega}$、$R_G=1\\,\\mathrm{M\\Omega}$、$R_L=5.1\\,\\mathrm{k\\Omega}$，FET的$I_{DSS}=7\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=-8\\,\\mathrm{V}$，各电容器的电容量足够大。试求该放大电路的$A_u$、$R_i$和$R_o$的值。",
+      "options": [],
+      "figure_ref": "图3.4.1(c)",
+      "assets": [
+        "assets/CH03/fig3-4-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第109–110页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-007",
+      "chapter": 3,
+      "section": "3.4.2",
+      "original_number": "例3.4.4",
+      "page": 110,
+      "type": "计算题",
+      "stem": "共漏极放大电路如图3.4.3(a)所示，已知电路元件参数$R_G=1\\,\\mathrm{M\\Omega}$、$R_S=R_L=10\\,\\mathrm{k\\Omega}$、$C_1=C_2=1\\,\\mathrm{\\mu F}$，场效应管3DJ7G的$g_m=3\\,\\mathrm{mS}$、$C_{gs}=8\\,\\mathrm{pF}$、$C_{gd}=3\\,\\mathrm{pF}$、$C_{ds}=1\\,\\mathrm{pF}$，$r_{ds}$的影响可以忽略。试求：放大电路的$\\dot{A}_{um}$、$R_i$、$R_o$。",
+      "options": [],
+      "figure_ref": "图3.4.3(a)",
+      "assets": [
+        "assets/CH03/fig3-4-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05",
+        "KC-03-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第110–111页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-EX-008",
+      "chapter": 3,
+      "section": "3.4.2",
+      "original_number": "例3.4.5",
+      "page": 111,
+      "type": "计算题",
+      "stem": "共漏极放大电路如图3.4.4(a)所示，已知场效应管$g_m$。试求放大电路的$\\dot{A}_u$、$R_i$和$R_o$。",
+      "options": [],
+      "figure_ref": "图3.4.4(a)",
+      "assets": [
+        "assets/CH03/fig3-4-4.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第111–112页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-001",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.1",
+      "page": 116,
+      "type": "简答题",
+      "stem": "场效应管有哪些类型？它们在结构和特性上各有什么特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-01",
+        "KC-03-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-002",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.2",
+      "page": 116,
+      "type": "简答题",
+      "stem": "为什么场效应管导电沟道出现预夹断后，其漏极电流基本上不再随漏源电压的增大而增大？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-01",
+        "KC-03-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-003",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.3",
+      "page": 116,
+      "type": "简答题",
+      "stem": "场效应管放大电路有哪些偏置方式？不同类型的场效应管放大电路的偏置方式有什么不同？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-004",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.4",
+      "page": 116,
+      "type": "简答题",
+      "stem": "试比较场效应管组成的基本放大电路与晶体管组成的基本放大电路各有什么特点。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-005",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.5",
+      "page": 116,
+      "type": "作图题",
+      "stem": "已知某结型场效应管的$I_{DS}=10\\,\\mathrm{mA}$，$U_{GS(\\mathrm{off})}=-4\\,\\mathrm{V}$，试定性地画出其输出特性曲线和转移特性曲线，并求出$U_{GS}=-2\\,\\mathrm{V}$时管子的跨导$g_m$的值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-03-01",
+        "KC-03-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-006",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.6",
+      "page": 116,
+      "type": "计算题",
+      "stem": "电路如题3.6图所示。已知$V_{DD}=12\\,\\mathrm{V}$，$V_{GG}=2\\,\\mathrm{V}$，$R_G=100\\,\\mathrm{k\\Omega}$，$R_D=1\\,\\mathrm{k\\Omega}$，场效应管T的$I_{DSS}=8\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=-4\\,\\mathrm{V}$。求该管子的$I_{DQ}$及静态工作点处的$g_m$值。",
+      "options": [],
+      "figure_ref": "题3.6图",
+      "assets": [
+        "assets/CH03/ex3-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-04",
+        "KC-03-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-007",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.7",
+      "page": 116,
+      "type": "分析题",
+      "stem": "已知某种场效应管的参数为$U_{GS(\\mathrm{th})}=2\\,\\mathrm{V}$，$U_{(BR)GS}=30\\,\\mathrm{V}$，$U_{(BR)DS}=15\\,\\mathrm{V}$，当$U_{GS}=4\\,\\mathrm{V}$、$U_{DS}=5\\,\\mathrm{V}$时，管子的$I_{DQ}=9\\,\\mathrm{mA}$。现用这种管子接成如题3.7图所示的四种电路，电路中的$R_G=100\\,\\mathrm{k\\Omega}$，$R_{D1}=5.1\\,\\mathrm{k\\Omega}$，$R_{D2}=3.3\\,\\mathrm{k\\Omega}$，$R_{D3}=2.2\\,\\mathrm{k\\Omega}$，$R_S=1\\,\\mathrm{k\\Omega}$。试问各电路中的管子各工作于放大、截止、可变电阻、击穿四种状态中的哪一种？",
+      "options": [],
+      "figure_ref": "题3.7图",
+      "assets": [
+        "assets/CH03/ex3-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-008",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.8",
+      "page": 116,
+      "type": "分析题",
+      "stem": "在题3.8图所示的四种电路中，$R_G$均为$100\\,\\mathrm{k\\Omega}$，$R_D$均为$3.3\\,\\mathrm{k\\Omega}$，$V_{DD}=10\\,\\mathrm{V}$，$V_{GG}=2\\,\\mathrm{V}$。又已知：T1的$I_{DSS}=3\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=-5\\,\\mathrm{V}$；T2的$U_{GS(\\mathrm{th})}=3\\,\\mathrm{V}$；T3的$I_{DSS}=-6\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=4\\,\\mathrm{V}$；T4的$I_{DSS}=-2\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=2\\,\\mathrm{V}$。试分析各电路中的场效应管工作于放大区、截止区、可变电阻区中的哪一个工作区。",
+      "options": [],
+      "figure_ref": "题3.8图",
+      "assets": [
+        "assets/CH03/ex3-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-01",
+        "KC-03-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-009",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.9",
+      "page": 117,
+      "type": "分析题",
+      "stem": "试判断题3.9图所示的四种电路中哪个（或哪几个）电路具有电压放大作用。",
+      "options": [],
+      "figure_ref": "题3.9图",
+      "assets": [
+        "assets/CH03/ex3-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-010",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.10",
+      "page": 117,
+      "type": "计算题",
+      "stem": "电路如题3.10图所示。已知$-V_{DD}=-40\\,\\mathrm{V}$，$R_G=1\\,\\mathrm{M\\Omega}$，$R_D=12\\,\\mathrm{k\\Omega}$，$R_S=1\\,\\mathrm{k\\Omega}$，场效应管的$I_{DSS}=-6\\,\\mathrm{mA}$、$U_{GS(\\mathrm{off})}=6\\,\\mathrm{V}$、$r_{ds}=40\\,\\mathrm{k\\Omega}$，各电容器的电容量均足够大。试求：\n（a）电路静态时的$I_{DQ}$、$U_{GSQ}$、$U_{DQ}$值；\n（b）电路的$\\dot{A}_u$、$R_i$、$R_o$值。",
+      "options": [],
+      "figure_ref": "题3.10图",
+      "assets": [
+        "assets/CH03/ex3-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-04",
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-011",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.11",
+      "page": 117,
+      "type": "计算题",
+      "stem": "电路如题3.11图所示。其中$R_G=1.1\\,\\mathrm{M\\Omega}$，$R_S=10\\,\\mathrm{k\\Omega}$，场效应管的$g_m=0.9\\,\\mathrm{mS}$，$r_{ds}$可以忽略，各电容器的电容量均足够大，电源电压$V_{DD}$的大小已足以保证管子能工作于恒流区。试求$\\dot{A}_u$、$R_i$和$R_o$的值。",
+      "options": [],
+      "figure_ref": "题3.11图",
+      "assets": [
+        "assets/CH03/ex3-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-012",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.12",
+      "page": 117,
+      "type": "计算题",
+      "stem": "在题3.12图所示的电路中，$R_D=R_S=5.1\\,\\mathrm{k\\Omega}$，$R_{G2}=1\\,\\mathrm{M\\Omega}$，$V_{DD}=24\\,\\mathrm{V}$，场效应管的$K=0.05\\,\\mathrm{mA/V^2}$，$U_{GS(\\mathrm{th})}=3\\,\\mathrm{V}$，$r_{ds}$可以忽略，各电容器的电容量均足够大。若要求管子的$U_{GSQ}=4.5\\,\\mathrm{V}$，求：\n（a）$R_{G1}$的数值；\n（b）$I_{DQ}$的值；\n（c）$\\dot{A}_{u1}=\\dfrac{\\dot{U}_{o1}}{\\dot{U}_i}$及$\\dot{A}_{u2}=\\dfrac{\\dot{U}_{o2}}{\\dot{U}_i}$的值。",
+      "options": [],
+      "figure_ref": "题3.12图",
+      "assets": [
+        "assets/CH03/ex3-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-04",
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-013",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.13",
+      "page": 118,
+      "type": "计算题",
+      "stem": "共漏-共射组合的两级放大电路如题3.13图所示，已知T1的$g_m=2\\,\\mathrm{mS}$，T2管的$I_{CQ}=2\\,\\mathrm{mA}$、$r_{bb'}=300\\,\\mathrm{\\Omega}$、$\\beta=50$，试计算电路的中频电压放大倍数。",
+      "options": [],
+      "figure_ref": "题3.13图",
+      "assets": [
+        "assets/CH03/ex3-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH03-PR-014",
+      "chapter": 3,
+      "section": "章末",
+      "original_number": "习题3.14",
+      "page": 118,
+      "type": "作图题",
+      "stem": "设题3.14图所示电路的静态工作点合适，画出其微变等效电路，并写出$\\dot{A}_u$、$R_i$和$R_o$的表达式。",
+      "options": [],
+      "figure_ref": "题3.14图",
+      "assets": [
+        "assets/CH03/ex3-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-03-05",
+        "KC-03-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-EX-001",
+      "chapter": 4,
+      "section": "4.2.1",
+      "original_number": "例4.2.1",
+      "page": 126,
+      "type": "计算题",
+      "stem": "差分放大电路及其参数如图4.2.6所示。设T1、T2的特性一致，$r_{bb'}=300\\,\\mathrm{\\Omega}$、$\\beta=50$、$U_{BE}=0.7\\,\\mathrm{V}$，总的差模输入信号$u_{Id}=50\\,\\mathrm{mV}$，共模干扰信号$u_{Ic}=1\\,\\mathrm{V}$，试求：\n（a）T1和T2的静态工作点$I_C$和$U_C$之值；\n（b）输出信号电压$\\Delta u_o$及共模抑制比$K_{CMR}$之值；\n（c）若将负载电阻接在集电极C1对地之间，重新计算$U_C$，再求$\\Delta u_o$及$K_{CMR}$之值；\n（d）差模输入电阻$R_{id}$、共模输入电阻$R_{ic}$和输出电阻$R_o$之值。",
+      "options": [],
+      "figure_ref": "图4.2.6",
+      "assets": [
+        "assets/CH04/fig4-2-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第126–128页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-EX-002",
+      "chapter": 4,
+      "section": "4.2.4",
+      "original_number": "例4.2.2",
+      "page": 133,
+      "type": "计算题",
+      "stem": "多路电流源电路如图4.2.14所示。已知$V_{CC}=10\\,\\mathrm{V}$，$R=9.3\\,\\mathrm{k\\Omega}$，$I_{C2}=10\\,\\mathrm{\\mu A}$，$I_{C3}=100\\,\\mathrm{\\mu A}$，各晶体管的$\\beta$均相等且很大，$U_{BE1}=0.7\\,\\mathrm{V}$，$U_T=26\\,\\mathrm{mV}$。试求晶体管T2、T3的发射极电阻$R_{E2}$、$R_{E3}$。",
+      "options": [],
+      "figure_ref": "图4.2.14",
+      "assets": [
+        "assets/CH04/fig4-2-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第133页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-EX-003",
+      "chapter": 4,
+      "section": "4.2.7",
+      "original_number": "例4.2.3",
+      "page": 137,
+      "type": "综合题",
+      "stem": "电路如图4.2.20所示。已知$g_m=5\\,\\mathrm{mS}$，$\\beta_5=\\beta_6=100$，$R_{C5}=5.1\\,\\mathrm{k\\Omega}$，$r_{be5}=r_{be6}=1\\,\\mathrm{k\\Omega}$，$R_L=1\\,\\mathrm{k\\Omega}$，$R_{E5}=510\\,\\mathrm{\\Omega}$。$u_i=0$时$u_o=0$。\n（a）试说明T1和T2、T3和T4、T5以及T6分别组成什么电路。\n（b）若要求$R_L$上电压的极性为上正下负，则输入电压$u_i$的极性如何？\n（c）写出差模电压放大倍数的表达式，并求其值。",
+      "options": [],
+      "figure_ref": "图4.2.20",
+      "assets": [
+        "assets/CH04/fig4-2-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第138–139页",
+      "notes": "题干跨印刷页137–138"
+    },
+    {
+      "question_id": "CH04-PR-001",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.1",
+      "page": 155,
+      "type": "简答题",
+      "stem": "集成运放中为什么要采用直接耦合放大电路？直接耦合放大电路与阻容耦合放大电路相比有什么特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-01",
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-002",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.2",
+      "page": 155,
+      "type": "简答题",
+      "stem": "什么是零点漂移？产生零点漂移的原因是什么？它对放大电路有什么影响？采用什么手段来克服它？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-003",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.3",
+      "page": 155,
+      "type": "简答题",
+      "stem": "差模信号与共模信号有什么区别？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-004",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.4",
+      "page": 155,
+      "type": "简答题",
+      "stem": "为什么差分放大电路能对差模信号有放大作用，而对共模信号有抑制作用？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-005",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.5",
+      "page": 155,
+      "type": "简答题",
+      "stem": "在典型差分放大电路中，发射极公共电阻$R_E$的作用是什么？是否可以无限增大？若不能无限增大，它受哪些因素的限制？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-006",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.6",
+      "page": 155,
+      "type": "简答题",
+      "stem": "差分放大电路中为什么要用恒流源代替发射极公共电阻$R_E$？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-007",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.7",
+      "page": 155,
+      "type": "简答题",
+      "stem": "集成运放通常由哪几部分组成？各部分的作用是什么？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-008",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.8",
+      "page": 155,
+      "type": "简答题",
+      "stem": "集成运放中为什么要采用有源负载？它有什么优点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-009",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.9",
+      "page": 155,
+      "type": "简答题",
+      "stem": "试说明什么是电压模运放，什么是电流模运放，它们各有什么特点。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-010",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.10",
+      "page": 156,
+      "type": "计算题",
+      "stem": "电路如题4.10图所示，已知T1、T2均为硅管，$U_{BE1}=U_{BE2}=0.7\\,\\mathrm{V}$，$\\beta_1=\\beta_2=50$。试计算：\n（a）静态工作点的值；\n（b）差模电压放大倍数、共模电压放大倍数及共模抑制比；\n（c）差模输入电阻、共模输入电阻及输出电阻。",
+      "options": [],
+      "figure_ref": "题4.10图",
+      "assets": [
+        "assets/CH04/ex4-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-011",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.11",
+      "page": 156,
+      "type": "计算题",
+      "stem": "电路如题4.11图所示，已知$V_{CC}=V_{EE}=15\\,\\mathrm{V}$，$R_B=1\\,\\mathrm{k\\Omega}$，$R_C=R_E=R_L=5\\,\\mathrm{k\\Omega}$，T1、T2均为硅管，$U_{BE1}=U_{BE2}=0.7\\,\\mathrm{V}$，$\\beta_1=\\beta_2=100$，$r_{bb'}=300\\,\\mathrm{\\Omega}$。\n（a）估算T2的静态工作点$I_{C2}$、$U_{C2}$；\n（b）估算差模电压放大倍数、共模电压放大倍数及共模抑制比；\n（c）求差模输入电阻、共模输入电阻及输出电阻。",
+      "options": [],
+      "figure_ref": "题4.11图",
+      "assets": [
+        "assets/CH04/ex4-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "原书该图图题印作“图4.11图”"
+    },
+    {
+      "question_id": "CH04-PR-012",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.12",
+      "page": 156,
+      "type": "计算题",
+      "stem": "电路如题4.12图所示，图中$R_P$是调零电位器（计算时可设滑动端在$R_P$的中间），且已知T1、T2均为硅管，$U_{BE1}=U_{BE2}=0.7\\,\\mathrm{V}$，$\\beta_1=\\beta_2=60$。试计算：\n（a）静态工作点的值；\n（b）差模电压放大倍数、共模电压放大倍数、共模抑制比、差模输入电阻、共模输入电阻及输出电阻；\n（c）若负载电阻$R_L$改接在T1的集电极与地之间，重复上述计算。",
+      "options": [],
+      "figure_ref": "题4.12图",
+      "assets": [
+        "assets/CH04/ex4-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-013",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.13",
+      "page": 156,
+      "type": "计算题",
+      "stem": "某差分放大器从双端输出，已知其差模放大倍数$A_{ud}=80\\,\\mathrm{dB}$。当$u_{i1}=1.001\\,\\mathrm{V}$，$u_{i2}=0.999\\,\\mathrm{V}$时，试问：\n（a）理想情况下（即两边完全对称），$u_o$为多大？\n（b）当$K_{CMR}=80\\,\\mathrm{dB}$时，实际得到的$u_o$为多大？\n（c）当$K_{CMR}=100\\,\\mathrm{dB}$时，实际得到的$u_o$为多大？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-014",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.14",
+      "page": 156,
+      "type": "计算题",
+      "stem": "电路如题4.14图所示，设$\\beta_1=\\beta_2=100$，$r_{bb'}=100\\,\\mathrm{\\Omega}$，$R_L=10\\,\\mathrm{k\\Omega}$，调零电位器的滑动端在$R_P$的中间。试问：\n（a）希望负载电阻$R_L$的一端接地，输出信号电压$\\Delta u_o\\geqslant2\\,\\mathrm{V}$时，并且要求$u_o$与$u_i$同相，$R_L$应接在何处？$u_i$至少应为多大？\n（b）若信号源内阻$R_S=2\\,\\mathrm{k\\Omega}$，$u_s$至少应为多大？\n（c）此时电路的$K_{CMR}$约为多少分贝？",
+      "options": [],
+      "figure_ref": "题4.14图",
+      "assets": [
+        "assets/CH04/ex4-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页156–157"
+    },
+    {
+      "question_id": "CH04-PR-015",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.15",
+      "page": 157,
+      "type": "计算题",
+      "stem": "电路如题4.15图所示，已知PNP型硅管T1、T2的参数对称，设$|U_{BE}|=0.7\\,\\mathrm{V}$，输入信号$U_I=0.5\\,\\mathrm{V}$，试求各点对地电位$U_E$、$U_{C1}$、$U_{C2}$的值。",
+      "options": [],
+      "figure_ref": "题4.15图",
+      "assets": [
+        "assets/CH04/ex4-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-016",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.16",
+      "page": 157,
+      "type": "设计题",
+      "stem": "电路如题4.16图所示，已知各晶体管的$\\beta=100$、$r_{be}=1\\,\\mathrm{k\\Omega}$、$U_{BE}=0.7\\,\\mathrm{V}$。现需要获得$A_{ud}=200$、$K_{CMR}=60\\,\\mathrm{dB}$，若要求输出电压幅值为$U_{om}=8\\,\\mathrm{V}$，选择$R_C$、$R_E$和$V_{EE}$的值。",
+      "options": [],
+      "figure_ref": "题4.16图",
+      "assets": [
+        "assets/CH04/ex4-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-017",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.17",
+      "page": 157,
+      "type": "计算题",
+      "stem": "如果在上题选择的参数下，当输入信号电压为$u_{i1}=1.095\\,\\mathrm{V}$、$u_{i2}=1.055\\,\\mathrm{V}$时，求输出电压$\\Delta u_o$之值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-018",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.18",
+      "page": 157,
+      "type": "计算题",
+      "stem": "电路如题4.18图所示，图中输入信号$u_I$为两个输入信号之差值。已知各晶体管的$\\beta=200$，晶体管T1～T3的$U_{BE}=0.65\\,\\mathrm{V}$，$I_3=1\\,\\mathrm{mA}$，$I_4=0.2\\,\\mathrm{mA}$。希望信号最大输出电压$U_{om}$为$12\\,\\mathrm{V}$，试求：\n（a）计算$R_1$、$R_2$和$R_C$的值；\n（b）差模电压增益$A_{ud}$及差模输入电阻$R_{id}$。",
+      "options": [],
+      "figure_ref": "题4.18图",
+      "assets": [
+        "assets/CH04/ex4-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-019",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.19",
+      "page": 157,
+      "type": "计算题",
+      "stem": "电路如题4.19图所示，当$u_i=0$时，$u_o=0$。设T1～T3管的$\\beta=80$，稳压管$D_Z$的稳定电压$U_Z=7\\,\\mathrm{V}$、$r_Z=10\\,\\mathrm{\\Omega}$，试计算：\n（a）输入电阻$R_{id}$；\n（b）输出电阻$R_o$；\n（c）电压放大倍数$A_u$。",
+      "options": [],
+      "figure_ref": "题4.19图",
+      "assets": [
+        "assets/CH04/ex4-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页157–158"
+    },
+    {
+      "question_id": "CH04-PR-020",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.20",
+      "page": 158,
+      "type": "计算题",
+      "stem": "电路如题4.20图所示，图中输入信号$u_I$为两个输入信号之差值。设T1～T3管的$\\beta=50$、$U_{BE}=0.7\\,\\mathrm{V}$，稳压管$D_Z$的稳定电压$U_Z=6\\,\\mathrm{V}$。试计算：\n（a）静态工作点的值；\n（b）差模电压放大倍数$A_{ud}$、差模输入电阻$R_{id}$和输出电阻$R_o$。",
+      "options": [],
+      "figure_ref": "题4.20图",
+      "assets": [
+        "assets/CH04/ex4-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-021",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.21",
+      "page": 158,
+      "type": "计算题",
+      "stem": "由电流源组成的电流放大器如题4.21图所示，试估算电流放大倍数$A_i=\\dfrac{I_o}{I_i}$。",
+      "options": [],
+      "figure_ref": "题4.21图",
+      "assets": [
+        "assets/CH04/ex4-21.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-022",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.22",
+      "page": 158,
+      "type": "证明题",
+      "stem": "电路如题4.22图所示，试证明\n$$I_{C2}\\approx\\frac{U_T}{R_E}\\ln\\frac{I_R}{I_S}$$",
+      "options": [],
+      "figure_ref": "题4.22图",
+      "assets": [
+        "assets/CH04/ex4-22.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-023",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.23",
+      "page": 158,
+      "type": "计算题",
+      "stem": "电路如题4.23图所示，已知T1～T4管的$U_{BE}=0.7\\,\\mathrm{V}$。\n（a）若T3、T4管的$\\beta=2$，试求$I_{C4}$；\n（b）若要求$I_{C2}=26\\,\\mathrm{\\mu A}$，试求$R_1$。",
+      "options": [],
+      "figure_ref": "题4.23图",
+      "assets": [
+        "assets/CH04/ex4-23.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页158–159"
+    },
+    {
+      "question_id": "CH04-PR-024",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.24",
+      "page": 159,
+      "type": "计算题",
+      "stem": "场效应管组成的差分放大电路如题4.24图所示。已知T1、T2管的$g_m=5\\,\\mathrm{mS}$，T3、T4均为硅管。\n（a）若要求$I_{DQ}=0.5\\,\\mathrm{mA}$，试求$R_r$；\n（b）试求差模电压放大倍数。",
+      "options": [],
+      "figure_ref": "题4.24图",
+      "assets": [
+        "assets/CH04/ex4-24.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-025",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.25",
+      "page": 159,
+      "type": "计算题",
+      "stem": "电路如题4.25图所示。设T1～T3管的$\\beta=100$，$r_{be1}=r_{be2}=5\\,\\mathrm{k\\Omega}$，$r_{be3}=1.5\\,\\mathrm{k\\Omega}$。当$u_i=0$时，$u_o=0$。试计算：\n（a）电流$I$；\n（b）电压放大倍数。",
+      "options": [],
+      "figure_ref": "题4.25图",
+      "assets": [
+        "assets/CH04/ex4-25.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-026",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.26",
+      "page": 159,
+      "type": "综合题",
+      "stem": "电路如题4.26图所示，图中哪些电路能实现复合管的作用？请在图中标明复合管的等效管脚e、b、c，并求其等效的$\\beta$和$r_{be}$。",
+      "options": [],
+      "figure_ref": "题4.26图",
+      "assets": [
+        "assets/CH04/ex4-26.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-027",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.27",
+      "page": 159,
+      "type": "计算题",
+      "stem": "现要求设计一个放大电路，工作频率$f=10\\,\\mathrm{kHz}$，输出电压幅度$U_{om}=\\pm10\\,\\mathrm{V}$，试问运放的压摆率至少应为多大？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-04-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-028",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.28",
+      "page": 159,
+      "type": "证明题",
+      "stem": "电路如题4.28图所示，设所有晶体管的参数完全一致，试推导输出电流$I_O$与参考电流$I_R$的关系式。",
+      "options": [],
+      "figure_ref": "题4.28图",
+      "assets": [
+        "assets/CH04/ex4-28.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-029",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.29",
+      "page": 160,
+      "type": "计算题",
+      "stem": "电路如题4.29图所示，设晶体管T1、T2特性完全对称，$\\beta$很大，$V_{CC}=12\\,\\mathrm{V}$，$U_{BE}=0.7\\,\\mathrm{V}$。开关S先闭合，然后打开，试求：\n（a）T2集电极电流$i_{C2}$；\n（b）经过$1\\,\\mathrm{s}$以后$u_o$。",
+      "options": [],
+      "figure_ref": "题4.29图",
+      "assets": [
+        "assets/CH04/ex4-29.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-030",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.30",
+      "page": 160,
+      "type": "计算题",
+      "stem": "场效应管差分放大电路如题4.30图所示，设两只管子的$I_{DSS}=0.8\\,\\mathrm{mA}$，$U_{GS(\\mathrm{off})}=-2\\,\\mathrm{V}$，试求：\n（a）当$u_{i1}=u_{i2}=0$时，确定相应的$I_S$、$I_{D1}$、$I_{D2}$和$u_o$的值；\n（b）差模电压放大倍数$A_{ud}=\\Delta u_o/\\Delta u_{id}$、共模电压放大倍数$A_{uc}=\\Delta u_o/\\Delta u_{ic}$以及共模抑制比$K_{CMR}$的值。",
+      "options": [],
+      "figure_ref": "题4.30图",
+      "assets": [
+        "assets/CH04/ex4-30.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-031",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.31",
+      "page": 160,
+      "type": "计算题",
+      "stem": "场效应管差分放大电路如题4.31图所示，设两只管子的$I_{DSS}=2\\,\\mathrm{mA}$，$U_{GS(\\mathrm{off})}=-4\\,\\mathrm{V}$，试求：\n（a）当$u_{i1}=u_{i2}=0$时，若$I_{D1}=I_{D2}=0.5\\,\\mathrm{mA}$，$u_o=7\\,\\mathrm{V}$，确定恒流源$I_S$和$R_D$的值；\n（b）计算跨导$g_m$和差模电压放大倍数$A_{ud}=\\Delta u_o/\\Delta u_{id}$的值。",
+      "options": [],
+      "figure_ref": "题4.31图",
+      "assets": [
+        "assets/CH04/ex4-31.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页160–161"
+    },
+    {
+      "question_id": "CH04-PR-032",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.32",
+      "page": 161,
+      "type": "计算题",
+      "stem": "增强型场效应管差分放大电路如题4.32图所示，设两只管子的$K=0.4\\,\\mathrm{mA/V^2}$、$U_{GS(\\mathrm{th})}=2\\,\\mathrm{V}$，试求：\n（a）当$u_{i1}=u_{i2}=0$时，若$I_{D1}=I_{D2}=0.5\\,\\mathrm{mA}$，$u_o=7\\,\\mathrm{V}$，确定恒流源$I_S$和$R_D$的值；\n（b）T2管的静态工作点的值。",
+      "options": [],
+      "figure_ref": "题4.32图",
+      "assets": [
+        "assets/CH04/ex4-32.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH04-PR-033",
+      "chapter": 4,
+      "section": "章末",
+      "original_number": "习题4.33",
+      "page": 161,
+      "type": "计算题",
+      "stem": "CMOS差分放大电路如题4.33图所示，设电路偏置电流$I_S=0.2\\,\\mathrm{mA}$，两只管子的$K=0.1\\,\\mathrm{mA/V^2}$，Early电压$U_A=100\\,\\mathrm{V}$，N沟道MOS管的$U_{GS(\\mathrm{th})n}=1\\,\\mathrm{V}$，P沟道MOS管的$U_{GS(\\mathrm{th})p}=-1\\,\\mathrm{V}$。\n（a）当$u_{i1}=u_{i2}=0$时，确定每只场效应管的静态工作点；\n（b）差模电压放大倍数$A_{ud}=\\Delta u_o/\\Delta u_{id}$和输出电阻$R_o$的值。",
+      "options": [],
+      "figure_ref": "题4.33图",
+      "assets": [
+        "assets/CH04/ex4-33.png"
+      ],
+      "knowledge_tags": [
+        "KC-04-03",
+        "KC-04-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-EX-001",
+      "chapter": 5,
+      "section": "5.3.1",
+      "original_number": "例5.3.1",
+      "page": 171,
+      "type": "计算题",
+      "stem": "放大电路如图5.3.1(a)所示，已知 $R_{B1}=47\\,\\mathrm{k\\Omega}$，$R_{B2}=11\\,\\mathrm{k\\Omega}$，$R_E=1.3\\,\\mathrm{k\\Omega}$，$R_C=2.7\\,\\mathrm{k\\Omega}$，$R_L=5\\,\\mathrm{k\\Omega}$，$R_s=1\\,\\mathrm{k\\Omega}$，$C_1=C_2=10\\,\\mathrm{\\mu F}$，$C_E=47\\,\\mathrm{\\mu F}$，$\\beta_0=60$，$r_{be}=1.25\\,\\mathrm{k\\Omega}$。试求中频区的电压放大倍数 $\\left|\\dot{A}_{ums}\\right|$ 和下限截止频率 $f_L$。",
+      "options": [],
+      "figure_ref": "图5.3.1",
+      "assets": [
+        "assets/CH05/fig5-3-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第171–172页",
+      "notes": "题图印于印刷页169。"
+    },
+    {
+      "question_id": "CH05-EX-002",
+      "chapter": 5,
+      "section": "5.3.1",
+      "original_number": "例5.3.2",
+      "page": 173,
+      "type": "计算题",
+      "stem": "放大电路及其参数与例5.3.1相同，且已知 $r_{bb'}=80\\,\\Omega$，$r_{b'e}=1.17\\,\\mathrm{k\\Omega}$，$C_{b'e}=8\\,\\mathrm{pF}$，$C_{b'c}=6\\,\\mathrm{pF}$，$C_{ce}=2\\,\\mathrm{pF}$，$\\beta_0=60$，$R_s=1\\,\\mathrm{k\\Omega}$，$R_C=2.7\\,\\mathrm{k\\Omega}$，$R_L=5\\,\\mathrm{k\\Omega}$。试求电路的上限频率 $f_H$。",
+      "options": [],
+      "figure_ref": "图5.3.1",
+      "assets": [
+        "assets/CH05/fig5-3-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-02",
+        "KC-05-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第173–174页",
+      "notes": "题干援引例5.3.1的放大电路，与例5.3.1共用图5.3.1题图。"
+    },
+    {
+      "question_id": "CH05-EX-003",
+      "chapter": 5,
+      "section": "5.3.2",
+      "original_number": "例5.3.3",
+      "page": 177,
+      "type": "计算题",
+      "stem": "共漏极放大电路如图5.3.5所示，已知电路元件参数 $R_G=1\\,\\mathrm{M\\Omega}$，$R_S=R_L=10\\,\\mathrm{k\\Omega}$，$C_1=C_2=1\\,\\mathrm{\\mu F}$，信号源内阻 $r_s=50\\,\\Omega$（图中未画出），场效应管 3DJ7G 的 $g_m=3\\,\\mathrm{mS}$，$C_{gs}=8\\,\\mathrm{pF}$，$C_{gd}=3\\,\\mathrm{pF}$，$C_{ds}=1\\,\\mathrm{pF}$。试求：\n（a）放大电路的 $\\dot{A}_{um}$、$R_i$ 和 $R_o$；\n（b）放大电路上限截止频率 $f_H$ 的值。",
+      "options": [],
+      "figure_ref": "图5.3.5",
+      "assets": [
+        "assets/CH05/fig5-3-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第177–178页",
+      "notes": "题图印于印刷页175。"
+    },
+    {
+      "question_id": "CH05-EX-004",
+      "chapter": 5,
+      "section": "5.4",
+      "original_number": "例5.4.1",
+      "page": 179,
+      "type": "计算题",
+      "stem": "多级放大电路如图5.4.1所示，设各晶体管工作在放大状态，结电容可以忽略，且已知：$\\beta_1=\\beta_2=60$，$r_{be1}=1.3\\,\\mathrm{k\\Omega}$，$r_{be2}=1.25\\,\\mathrm{k\\Omega}$，$R_s=50\\,\\Omega$，$R_B=560\\,\\mathrm{k\\Omega}$，$R_{C1}=1\\,\\mathrm{k\\Omega}$，$R_{B21}=47\\,\\mathrm{k\\Omega}$，$R_{B22}=11\\,\\mathrm{k\\Omega}$，$R_{C2}=2.7\\,\\mathrm{k\\Omega}$，$R_L=5\\,\\mathrm{k\\Omega}$，$R_{E2}=1.3\\,\\mathrm{k\\Omega}$，$C_1=C_2=C_3=10\\,\\mathrm{\\mu F}$，$C_{E2}=100\\,\\mathrm{\\mu F}$，$C_L=220\\,\\mathrm{pF}$。试估算下限截止频率 $f_L$ 和上限截止频率 $f_H$。",
+      "options": [],
+      "figure_ref": "图5.4.1",
+      "assets": [
+        "assets/CH05/fig5-4-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第179–180页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-001",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.1",
+      "page": 181,
+      "type": "计算题",
+      "stem": "一阶跃电压信号加于放大电路的输入端，放大电路的输出电压信号波形如题5.1图所示，试估计该放大电路的上升时间 $t_r$ 和上限频率 $f_H$。",
+      "options": [],
+      "figure_ref": "题5.1图",
+      "assets": [
+        "assets/CH05/ex5-1.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-002",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.2",
+      "page": 181,
+      "type": "计算题",
+      "stem": "已知某晶体管电流放大倍数 $\\dot{\\beta}$ 的幅频特性曲线如题5.2图所示，试写出 $\\dot{\\beta}$ 的频率特性表达式，指出该管的 $f_\\beta$、$f_T$ 分别为多少？",
+      "options": [],
+      "figure_ref": "题5.2图",
+      "assets": [
+        "assets/CH05/ex5-2.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-003",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.3",
+      "page": 181,
+      "type": "计算题",
+      "stem": "某放大电路电压放大倍数的表达式为\n$$\\dot{A}_u=\\frac{10\\mathrm{j}f}{\\left(1+\\mathrm{j}\\dfrac{f}{10}\\right)\\left(1+\\mathrm{j}\\dfrac{f}{10^5}\\right)}$$\n试求该电路的中频电压放大倍数及上、下限截止频率。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-05-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-004",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.4",
+      "page": 181,
+      "type": "计算题",
+      "stem": "已知某放大电路的频率特性表达式为\n$$\\dot{A}=\\frac{200\\times10^6}{\\mathrm{j}f+10^6}$$\n试求该放大电路的中频增益、上限频率及增益带宽积各为多少？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-05-01",
+        "KC-05-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-005",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.5",
+      "page": 181,
+      "type": "分析题",
+      "stem": "一放大器的中频增益 $A_{um}=40\\,\\mathrm{dB}$，上限截止频率 $f_H=2\\,\\mathrm{MHz}$，下限截止频率 $f_L=100\\,\\mathrm{Hz}$，输出不失真的动态范围为 $U_{opp}=10\\,\\mathrm{V}$，试问在下列各种输入信号情况下会产生什么失真？\n（a）$u_i(t)=0.1\\sin(2\\pi\\times10^4t)\\,(\\mathrm{V})$\n（b）$u_i(t)=10\\sin(2\\pi\\times3\\times10^6t)\\,(\\mathrm{mV})$\n（c）$u_i(t)=\\left[10\\sin(2\\pi\\times400t)+10\\sin(2\\pi\\times10^6t)\\right]\\,(\\mathrm{mV})$\n（d）$u_i(t)=\\left[10\\sin(2\\pi\\times10t)+10\\sin(2\\pi\\times5\\times10^4t)\\right]\\,(\\mathrm{mV})$\n（e）$u_i(t)=\\left[10\\sin(2\\pi\\times10^3t)+10\\sin(2\\pi\\times10^7t)\\right]\\,(\\mathrm{mV})$",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-05-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页181–182"
+    },
+    {
+      "question_id": "CH05-PR-006",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.6",
+      "page": 182,
+      "type": "计算题",
+      "stem": "一放大电路的混合 $\\pi$ 形等效电路如题5.6图所示，其中，$R_s=100\\,\\Omega$，$r_{bb'}=100\\,\\Omega$，$\\beta_0=100$，工作点电流 $I_{CQ}=1\\,\\mathrm{mA}$，$C_{b'c}=2\\,\\mathrm{pF}$，$f_T=300\\,\\mathrm{MHz}$，$R_C=R_L=1\\,\\mathrm{k\\Omega}$，试求：\n（a）晶体管的 $r_{b'e}$、$C_{b'e}$ 及 $g_m$；\n（b）放大电路的中频电压放大倍数 $\\dot{A}_{ums}$；\n（c）放大电路的上限截止频率 $f_H$。",
+      "options": [],
+      "figure_ref": "题5.6图",
+      "assets": [
+        "assets/CH05/ex5-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-02",
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-007",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.7",
+      "page": 182,
+      "type": "计算题",
+      "stem": "放大电路如题5.7图(a)所示，已知晶体管参数 $\\beta_0=100$，$r_{bb'}=100\\,\\Omega$，$r_{b'e}=2.6\\,\\mathrm{k\\Omega}$，$C_{b'e}=60\\,\\mathrm{pF}$，$C_{b'c}=4\\,\\mathrm{pF}$。放大电路的幅频特性如题5.7图(b)所示，试求放大电路的 $R_C$、$C_1$ 及 $f_H$。",
+      "options": [],
+      "figure_ref": "题5.7图",
+      "assets": [
+        "assets/CH05/ex5-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-008",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.8",
+      "page": 182,
+      "type": "分析题",
+      "stem": "放大电路如题5.8图所示。试求：\n（a）中频电压放大倍数 $\\dot{A}_{um}=\\dot{U}_o/\\dot{U}_i$ 的表达式；\n（b）上、下限截止频率 $f_H$、$f_L$ 的表达式；\n（c）电压放大倍数 $\\dot{A}_u$ 的表达式。",
+      "options": [],
+      "figure_ref": "题5.8图",
+      "assets": [
+        "assets/CH05/ex5-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-009",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.9",
+      "page": 182,
+      "type": "计算题",
+      "stem": "放大电路如题5.9图所示，已知晶体管的 $r_{bb'}=100\\,\\Omega$，$r_{b'e}=900\\,\\Omega$，$g_m=0.04\\,\\mathrm{S}$，晶体管结电容等效到输入回路的电容 $C_i=500\\,\\mathrm{pF}$，等效到输出回路的电容 $C_o$ 忽略不计。\n（a）试计算中频电压放大倍数 $\\dot{A}_{usm}=\\dot{U}_o/\\dot{U}_s$；\n（b）试计算上、下限截止频率 $f_H$、$f_L$。",
+      "options": [],
+      "figure_ref": "题5.9图",
+      "assets": [
+        "assets/CH05/ex5-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-02",
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页182–183"
+    },
+    {
+      "question_id": "CH05-PR-010",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.10",
+      "page": 183,
+      "type": "综合题",
+      "stem": "某放大电路的等效电路如题5.10图所示。其中 $C_2$ 为耦合电容，$R_L$ 和 $C_L$ 分别为负载电阻和负载电容。在中频区，假设 $C_2$ 对交流信号可视为短路、$C_L$ 可视为开路，并设电路中频增益为 $A_{ums}\\angle-180^\\circ$。\n（a）写出该电路的 $\\dot{A}_{uLs}$（低频时的 $\\dot{U}_o/\\dot{U}_s$）及 $\\dot{A}_{uHs}$（高频时的 $\\dot{U}_o/\\dot{U}_s$）的表达式；\n（b）若 $R_s=1\\,\\mathrm{k\\Omega}$、$R_i=10\\,\\mathrm{k\\Omega}$、$R_C=R_L=10\\,\\mathrm{k\\Omega}$，为了使 $A_{ums}=10$，$g_m$ 值应为多大？\n（c）若要求电路的 $f_L=6\\,\\mathrm{Hz}$，电容器 $C_2$ 的电容量应为多大？\n（d）若要求电路的 $f_H=1\\,\\mathrm{MHz}$，电容器 $C_L$ 的电容量不应超过什么数值？",
+      "options": [],
+      "figure_ref": "题5.10图",
+      "assets": [
+        "assets/CH05/ex5-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-01",
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-011",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.11",
+      "page": 183,
+      "type": "计算题",
+      "stem": "某放大电路的等效电路如题5.11图(a)所示。其中 $R_i=1\\,\\mathrm{k\\Omega}$、$R_o=0.5\\,\\mathrm{k\\Omega}$、$R_L=5\\,\\mathrm{k\\Omega}$、$C_1=C_2=10\\,\\mathrm{\\mu F}$，$C_L=20\\,\\mathrm{pF}$，虚线框内电路的幅频特性曲线如题5.11图(b)所示。试求整个电路的 $f_L$ 和 $f_H$。",
+      "options": [],
+      "figure_ref": "题5.11图",
+      "assets": [
+        "assets/CH05/ex5-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-012",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.12",
+      "page": 183,
+      "type": "计算题",
+      "stem": "电路如题5.12图所示。已知电路中的 $R_{G1}=300\\,\\mathrm{k\\Omega}$，$R_{G2}=100\\,\\mathrm{k\\Omega}$，$R_G=1\\,\\mathrm{M\\Omega}$，$R_D=10\\,\\mathrm{k\\Omega}$，$R_s=2\\,\\mathrm{k\\Omega}$，负载电阻 $R_L=4\\,\\mathrm{k\\Omega}$，负载电容 $C_L=1000\\,\\mathrm{pF}$，场效应管的跨导 $g_m=1\\,\\mathrm{mS}$，$C_{gs}$、$C_{gd}$、$C_{ds}$ 和 $r_{ds}$ 的影响均可以忽略。\n（a）试估算放大电路的中频电压增益、输入电阻和输出电阻；\n（b）试求该电路的下限和上限截止频率 $f_L$ 和 $f_H$。",
+      "options": [],
+      "figure_ref": "题5.12图",
+      "assets": [
+        "assets/CH05/ex5-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-013",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.13",
+      "page": 183,
+      "type": "计算题",
+      "stem": "放大电路如题5.13图所示，已知晶体管的 $C_{gs}=C_{gd}=5\\,\\mathrm{pF}$，$C_{ds}=0.5\\,\\mathrm{pF}$，$g_m=5\\,\\mathrm{mS}$。试求放大电路的上、下限截止频率 $f_H$、$f_L$。",
+      "options": [],
+      "figure_ref": "题5.13图",
+      "assets": [
+        "assets/CH05/ex5-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-03",
+        "KC-05-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH05-PR-014",
+      "chapter": 5,
+      "section": "章末",
+      "original_number": "习题5.14",
+      "page": 184,
+      "type": "计算题",
+      "stem": "多级放大电路如题5.14图所示，已知 $V_{CC}=12\\,\\mathrm{V}$，$R_s=0.1\\,\\mathrm{k\\Omega}$，$R_{B11}=R_{B21}=43\\,\\mathrm{k\\Omega}$，$R_{B12}=R_{B22}=22\\,\\mathrm{k\\Omega}$，$R_{C1}=R_{C2}=1.6\\,\\mathrm{k\\Omega}$，$R_{E1}=R_{E2}=1.8\\,\\mathrm{k\\Omega}$，$C_1=C_2=C_3=10\\,\\mathrm{\\mu F}$，$C_{E1}=C_{E2}=100\\,\\mathrm{\\mu F}$，$R_L=5.1\\,\\mathrm{k\\Omega}$，$C_L=680\\,\\mathrm{pF}$，$\\beta=100$，晶体管的结电容可以忽略。试求放大电路的上限截止频率 $f_H$ 和下限截止频率 $f_L$。",
+      "options": [],
+      "figure_ref": "题5.14图",
+      "assets": [
+        "assets/CH05/ex5-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-05-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-EX-001",
+      "chapter": 6,
+      "section": "6.3.3",
+      "original_number": "例6.3.1",
+      "page": 211,
+      "type": "综合题",
+      "stem": "电路如图6.3.5所示。\n（a）为了提高输出电压的稳定度，试正确引入反馈；\n（b）计算开环电压放大倍数 $A_u=\\dot{U}_o/\\dot{U}_i$；\n（c）计算引入反馈后的闭环电压放大倍数 $A_{uf}$。\n（d）若要求引入电压并联负反馈，电路应如何改接？",
+      "options": [],
+      "figure_ref": "图6.3.5",
+      "assets": [
+        "assets/CH06/fig6-3-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-02",
+        "KC-06-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第211页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-001",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.1",
+      "page": 218,
+      "type": "简答题",
+      "stem": "试回答下列问题：\n（a）什么是反馈、正反馈、负反馈、交流反馈和直流反馈？\n（b）怎样用瞬时极性法判别反馈极性？\n（c）什么是电压反馈、电流反馈、串联反馈和并联反馈？怎样判别反馈类型？\n（d）什么是反馈深度？什么是深度负反馈？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页218–219"
+    },
+    {
+      "question_id": "CH06-PR-002",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.2",
+      "page": 219,
+      "type": "简答题",
+      "stem": "负反馈对放大电路的性能有哪些影响？试简述之。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-003",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.3",
+      "page": 219,
+      "type": "计算题",
+      "stem": "某放大电路的开环放大倍数 $A$ 等于50，反馈系数 $F$ 等于0.02，试问闭环放大倍数 $A_f$ 为多少？若将开环放大倍数 $A$ 改为500，此时闭环放大倍数 $A_f$ 又为多少？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-004",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.4",
+      "page": 219,
+      "type": "计算题",
+      "stem": "某放大电路的开环放大倍数 $A$ 的相对变化量为10%，要求闭环放大倍数 $A_f$ 的相对变化量不超过0.5%，当闭环放大倍数 $A_f=150$ 时，试问 $A$ 和 $F$ 分别应选多大？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-02",
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-005",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.5",
+      "page": 219,
+      "type": "分析题",
+      "stem": "电路如题6.5图所示，图中耦合电容 $C_1$、$C_2$ 和旁路电容 $C_3$、$C$ 的电容量足够大，在中频范围内它们的容抗近似为零。试指出图中各电路有无反馈，若有反馈，判别反馈极性及反馈类型（说明各电路中的反馈是正、负、交流、直流、电压、电流、串联、并联反馈）。",
+      "options": [],
+      "figure_ref": "题6.5图",
+      "assets": [
+        "assets/CH06/ex6-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-006",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.6",
+      "page": 220,
+      "type": "分析题",
+      "stem": "试写出题6.5图中，交流负反馈电路的反馈系数 $F$ 及深反馈条件下闭环增益 $A_f$ 的表达式，对那些不是电压串联负反馈的电路应转换为闭环电压增益表达式。",
+      "options": [],
+      "figure_ref": "题6.5图",
+      "assets": [
+        "assets/CH06/ex6-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-04",
+        "KC-06-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "本题与习题6.5共用题6.5图。"
+    },
+    {
+      "question_id": "CH06-PR-007",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.7",
+      "page": 220,
+      "type": "简答题",
+      "stem": "试定性说明题6.5图（a）、（b）两个电路中的反馈对输入、输出电阻的影响。",
+      "options": [],
+      "figure_ref": "题6.5图",
+      "assets": [
+        "assets/CH06/ex6-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "本题与习题6.5共用题6.5图。"
+    },
+    {
+      "question_id": "CH06-PR-008",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.8",
+      "page": 220,
+      "type": "计算题",
+      "stem": "电路如题6.8图所示，图中运算放大器的输入电阻 $r_{id}=500\\,\\mathrm{k\\Omega}$、电压放大倍数 $A_{od}=10^5$、输出电阻 $r_o=200\\,\\Omega$，晶体管的电流放大系数 $\\beta=50$、$r_{be}=1\\,\\mathrm{k\\Omega}$，$R_1=R_L=1\\,\\mathrm{k\\Omega}$，$R_2=10\\,\\mathrm{k\\Omega}$，试求该电路的闭环电压增益、输入电阻和输出电阻。",
+      "options": [],
+      "figure_ref": "题6.8图",
+      "assets": [
+        "assets/CH06/ex6-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-03",
+        "KC-06-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-009",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.9",
+      "page": 220,
+      "type": "综合题",
+      "stem": "电路如题6.9图所示，试判别该电路的反馈极性和反馈类型，在深反馈条件下近似估算闭环电压增益、输入电阻和输出电阻。",
+      "options": [],
+      "figure_ref": "题6.9图",
+      "assets": [
+        "assets/CH06/ex6-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-04",
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-010",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.10",
+      "page": 220,
+      "type": "计算题",
+      "stem": "设集成运算放大器的幅频特性如题6.10图(a)所示。\n（a）运算放大器的开环低频增益和上限截止频率分别为多少？\n（b）如题6.10图(b)所示，在该电路中引入电压串联负反馈，试求电路的反馈系数、闭环低频增益及闭环上限截止频率。",
+      "options": [],
+      "figure_ref": "题6.10图",
+      "assets": [
+        "assets/CH06/ex6-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-03",
+        "KC-06-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-011",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.11",
+      "page": 220,
+      "type": "计算题",
+      "stem": "某放大器的 $A(\\mathrm{j}\\omega)$ 为\n$$A(\\mathrm{j}\\omega)=\\frac{1000}{1+\\mathrm{j}\\dfrac{\\omega}{10^6}}$$\n若引入 $F=0.01$ 的负反馈，试分别计算电路的中频放大倍数 $A_{mf}$ 及上限截止频率 $f_{Hf}$。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-02",
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页220–221"
+    },
+    {
+      "question_id": "CH06-PR-012",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.12",
+      "page": 221,
+      "type": "综合题",
+      "stem": "在题6.12图所示电路中，开关 $S$ 应置于 a 还是置于 b，才能使引入的反馈为负反馈？并判断反馈的类型。如果满足深度负反馈条件，试求闭环电压放大倍数 $A_{uf}$。",
+      "options": [],
+      "figure_ref": "题6.12图",
+      "assets": [
+        "assets/CH06/ex6-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-013",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.13",
+      "page": 221,
+      "type": "设计题",
+      "stem": "在题6.13图（a）、（b）电路中各引入什么反馈可使输出电压稳定？请把反馈电路补充完整。",
+      "options": [],
+      "figure_ref": "题6.13图",
+      "assets": [
+        "assets/CH06/ex6-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-014",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.14",
+      "page": 221,
+      "type": "综合题",
+      "stem": "输入电阻自举扩展电路如题6.14图所示，设 $A_1$、$A_2$ 为理想运算放大器，$R_2=R_3$、$R_4=2R_1$，试分析放大电路的反馈类型，写出输出电压与输入电压的关系式；试推导电路输入电阻 $R_i$ 与电路参数的关系式，并讨论电路稳定工作的条件（讨论有关电阻的相对大小），定性说明该电路能获得高输入电阻的原理。",
+      "options": [],
+      "figure_ref": "题6.14图",
+      "assets": [
+        "assets/CH06/ex6-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图印于印刷页222。"
+    },
+    {
+      "question_id": "CH06-PR-015",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.15",
+      "page": 221,
+      "type": "简答题",
+      "stem": "为了能合理设计放大电路，根据信号源的类型（电压源、电流源）和负载对输出信号的要求（电压、电流输出），讨论正确引入负反馈的一般原则。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-016",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.16",
+      "page": 221,
+      "type": "简答题",
+      "stem": "为什么单级和两级阻容耦合放大电路组成的负反馈电路不容易产生自激振荡？而三级或三级以上的放大电路，级数愈多愈容易产生自激振荡？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-017",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.17",
+      "page": 222,
+      "type": "简答题",
+      "stem": "直接耦合放大电路组成的负反馈电路是否存在附加相移？是否有可能产生自激振荡？如有可能产生自激振荡，其振荡频率在高频区还是低频区？或者二者都有？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-06-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH06-PR-018",
+      "chapter": 6,
+      "section": "章末",
+      "original_number": "习题6.18",
+      "page": 222,
+      "type": "设计题",
+      "stem": "电路如题6.18图所示。\n（a）要求增大输入电阻，试正确引入负反馈；\n（b）要求稳定输出电流，试正确引入负反馈；\n（c）要求改善由负载电容 $C_L$ 引起的频率失真，试正确引入负反馈。",
+      "options": [],
+      "figure_ref": "题6.18图",
+      "assets": [
+        "assets/CH06/ex6-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-06-01",
+        "KC-06-03",
+        "KC-06-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-EX-001",
+      "chapter": 7,
+      "section": "7.1.1",
+      "original_number": "例7.1.1",
+      "page": 224,
+      "type": "设计题",
+      "stem": "试设计一加法电路，使输入和输出满足关系 $u_O=5u_{I1}+3u_{I2}$，且反馈电阻 $R_F=150\\,\\mathrm{k\\Omega}$。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第224页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-EX-002",
+      "chapter": 7,
+      "section": "7.1.1",
+      "original_number": "例7.1.2",
+      "page": 225,
+      "type": "设计题",
+      "stem": "某数据采集系统利用模数转换器（ADC）将 $\\pm2.5\\,\\mathrm{V}$ 正弦信号变换成数字信号。ADC 的输入信号范围是 $0\\sim+5\\,\\mathrm{V}$。当信号小于零时，ADC 不能正常工作，请设计合适的电路来满足 ADC 的输入信号范围。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第225–226页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-EX-003",
+      "chapter": 7,
+      "section": "7.1.2",
+      "original_number": "例7.1.3",
+      "page": 227,
+      "type": "分析题",
+      "stem": "在实际应用系统中，信号源与放大电路之间会有一定距离，且与系统其他电路共用接地总线。而这些地线存在分布阻抗（包括电阻、电容和电感），系统中各种电流会在接地总线上形成电压降，从而引起总线不同位置的微小电位差异。图7.1.6电路中 $Z_G$ 代表信号接地节点 $\\mathrm{GND}_i$ 与地线 $\\mathrm{GND}_o$ 间的总线阻抗，$u_G$ 为对应的电压降。试分析图7.1.6（a）、（b）两种电路，说明哪一种电路输出信号受地线回路干扰较小。",
+      "options": [],
+      "figure_ref": "图7.1.6",
+      "assets": [
+        "assets/CH07/fig7-1-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第227页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-EX-004",
+      "chapter": 7,
+      "section": "7.1.2",
+      "original_number": "例7.1.4",
+      "page": 227,
+      "type": "分析题",
+      "stem": "图7.1.7为电子秤原理图，图中的压力传感器是由应变片构成的惠斯登电桥。当压力为零时，压敏电阻 $R_x=R$，电桥处于平衡状态，电路的输出电压为零。而当有重量（压力）时，压敏电阻 $R_x$ 随着压力的变化而变化，$R_x\\ne R$，电桥失去了平衡，电路输出一定的电压，试分析输出电压 $u_O$ 与重量（压力）的关系。",
+      "options": [],
+      "figure_ref": "图7.1.7",
+      "assets": [
+        "assets/CH07/fig7-1-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第227–228页",
+      "notes": "题图位于印刷页228。"
+    },
+    {
+      "question_id": "CH07-EX-005",
+      "chapter": 7,
+      "section": "7.1.3",
+      "original_number": "例7.1.5",
+      "page": 229,
+      "type": "作图题",
+      "stem": "电路如图7.1.13所示，$R=100\\,\\mathrm{k\\Omega}$，$C=10\\,\\mathrm{\\mu F}$。当 $t=0\\sim1\\,\\mathrm{s}$ 时，开关 S 接 a 点；当 $t=1\\sim3\\,\\mathrm{s}$ 时，开关 S 接 b 点；而当 $t>3\\,\\mathrm{s}$ 时，开关 S 接 c 点。已知运算放大器的电源电压 $V_{CC}=15\\,\\mathrm{V}$，电容器的初始电压 $u_C(0)=0$，试画出输出电压 $u_O(t)$ 的波形图。",
+      "options": [],
+      "figure_ref": "图7.1.13",
+      "assets": [
+        "assets/CH07/fig7-1-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第230页",
+      "notes": "题干跨印刷页229–230；题图7.1.13位于印刷页230。"
+    },
+    {
+      "question_id": "CH07-EX-006",
+      "chapter": 7,
+      "section": "7.1.4",
+      "original_number": "例7.1.6",
+      "page": 231,
+      "type": "分析题",
+      "stem": "在自动控制系统中，常采用如图7.1.17所示的PID调节器，试分析输出电压与输入电压的运算关系式。",
+      "options": [],
+      "figure_ref": "图7.1.17",
+      "assets": [
+        "assets/CH07/fig7-1-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第231–232页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-EX-007",
+      "chapter": 7,
+      "section": "7.3.2",
+      "original_number": "例7.3.1",
+      "page": 240,
+      "type": "分析题",
+      "stem": "运算电路如图7.3.10所示。已知模拟乘法器的运算关系式为 $u_O'=ku_Xu_Y=-0.1\\,\\mathrm{V}^{-1}u_Xu_Y$。\n（a）电路对 $u_{I3}$ 的极性是否有要求？简述理由；\n（b）试求 $u_O$ 与 $u_{I1}$、$u_{I2}$、$u_{I3}$ 的关系式。",
+      "options": [],
+      "figure_ref": "图7.3.10",
+      "assets": [
+        "assets/CH07/fig7-3-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-04",
+        "KC-07-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第240–241页",
+      "notes": "题图7.3.10位于印刷页241。"
+    },
+    {
+      "question_id": "CH07-PR-001",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.1",
+      "page": 246,
+      "type": "简答题",
+      "stem": "反相输入加法电路与同相输入加法电路有什么区别？各有什么优点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-002",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.2",
+      "page": 246,
+      "type": "简答题",
+      "stem": "实现减法运算有几种方案可供选择？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-003",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.3",
+      "page": 246,
+      "type": "简答题",
+      "stem": "在实际应用中，使用积分运算电路时需要注意哪些问题？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-004",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.4",
+      "page": 246,
+      "type": "简答题",
+      "stem": "在实际应用中，使用微分运算电路时需要注意哪些问题？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-005",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.5",
+      "page": 246,
+      "type": "简答题",
+      "stem": "如何用对数和反对数运算电路构成模拟乘法器？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-006",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.6",
+      "page": 246,
+      "type": "简答题",
+      "stem": "你能用乘法器和运算放大器构成哪些应用电路？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-007",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.7",
+      "page": 246,
+      "type": "简答题",
+      "stem": "集成运算放大器选型和使用时要注意哪些问题？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-008",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.8",
+      "page": 246,
+      "type": "简答题",
+      "stem": "实际运算放大器产生运算误差的主要因素有哪些？如何减小误差？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-009",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.9",
+      "page": 246,
+      "type": "分析题",
+      "stem": "电路如题7.9图所示，假设运算放大器为理想器件，试写出各电路输出信号与输入信号的关系式。",
+      "options": [],
+      "figure_ref": "题7.9图",
+      "assets": [
+        "assets/CH07/ex7-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-010",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.10",
+      "page": 246,
+      "type": "计算题",
+      "stem": "电路如题7.10图所示，假设运放为理想器件，直流输入电压 $U_I=1\\,\\mathrm{V}$。试求：\n（a）开关 $S_1$ 和 $S_2$ 均断开时的输出电压 $U_O$ 值；\n（b）开关 $S_1$ 和 $S_2$ 均闭合时的输出电压 $U_O$ 值；\n（c）开关 $S_1$ 闭合、$S_2$ 断开时的输出电压 $U_O$ 值。",
+      "options": [],
+      "figure_ref": "题7.10图",
+      "assets": [
+        "assets/CH07/ex7-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页246–247；题图位于印刷页247。"
+    },
+    {
+      "question_id": "CH07-PR-011",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.11",
+      "page": 247,
+      "type": "分析题",
+      "stem": "电路如题7.11图所示，假设运放为理想器件。试写出各电路输出信号与输入信号的关系式。",
+      "options": [],
+      "figure_ref": "题7.11图",
+      "assets": [
+        "assets/CH07/ex7-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01",
+        "KC-07-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-012",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.12",
+      "page": 247,
+      "type": "分析题",
+      "stem": "电路如题7.12图所示，假设运放为理想器件。$R_p$ 的滑动端位于中间位置，试分别写出 $u_{O1}$、$u_O$ 与 $u_I$ 的关系式。",
+      "options": [],
+      "figure_ref": "题7.12图",
+      "assets": [
+        "assets/CH07/ex7-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-02",
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-013",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.13",
+      "page": 247,
+      "type": "计算题",
+      "stem": "电路如题7.13图所示，运算放大器为理想器件，且输出对“地”电压分别为 $u_{O1}$ 和 $u_{O2}$。设 $R_1=1\\,\\mathrm{k\\Omega}$，$R_2=R_4=R_5=10\\,\\mathrm{k\\Omega}$。\n（a）求 $u_O/u_I$ 的比值。\n（b）若电源用 $\\pm15\\,\\mathrm{V}$，$u_I=1\\,\\mathrm{V}$，问电路能否正常工作？",
+      "options": [],
+      "figure_ref": "题7.13图",
+      "assets": [
+        "assets/CH07/ex7-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页248。"
+    },
+    {
+      "question_id": "CH07-PR-014",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.14",
+      "page": 247,
+      "type": "计算题",
+      "stem": "为了提高反相输入比例电路的输入电阻，可采用如题7.14所示电路，用T形电阻网络来代替反馈电阻。设运算放大器为理想器件，$R_1=R_2=R_4=20\\,\\mathrm{k\\Omega}$，$R_3=200\\,\\Omega$。\n（a）求 $\\dot{A}_{uf}=\\dot{U}_o/\\dot{U}_i$；\n（b）若用一个电阻 $R_F$ 代替T形电阻网络，为了获得同样的电压增益，$R_F$ 应选择多大的阻值？",
+      "options": [],
+      "figure_ref": "题7.14图",
+      "assets": [
+        "assets/CH07/ex7-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页248。"
+    },
+    {
+      "question_id": "CH07-PR-015",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.15",
+      "page": 247,
+      "type": "设计题",
+      "stem": "利用理想运放，试设计分别满足以下几种函数关系的运算电路。\n（a）$u_O=u_I$\n（b）$u_O=2u_{I1}+3u_{I2}-4u_{I3}$（$R_F=100\\,\\mathrm{k\\Omega}$）\n（c）$u_O=5(u_{I1}+u_{I2}+u_{I3})$（$R_F=100\\,\\mathrm{k\\Omega}$）\n（d）$u_O=3\\int u_{I1}\\,\\mathrm{d}t+5\\int u_{I2}\\,\\mathrm{d}t$（$C_F=1\\,\\mathrm{\\mu F}$）\n（e）$u_O=5\\,\\mathrm{d}u_I/\\mathrm{d}t$（$R_F=1\\,\\mathrm{M\\Omega}$）\n（f）$u_O=3u_{I1}+2u_{I2}-5\\int u_{I3}\\,\\mathrm{d}t$（$R_F=100\\,\\mathrm{k\\Omega}$，$C_F=1\\,\\mathrm{\\mu F}$）",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-07-01",
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页247–248。"
+    },
+    {
+      "question_id": "CH07-PR-016",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.16",
+      "page": 248,
+      "type": "计算题",
+      "stem": "由理想运放组成的放大电路如题7.16图所示。若 $R_1=R_3=1\\,\\mathrm{k\\Omega}$，$R_2=R_4=10\\,\\mathrm{k\\Omega}$，试求该电路的电压放大倍数。",
+      "options": [],
+      "figure_ref": "题7.16图",
+      "assets": [
+        "assets/CH07/ex7-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-017",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.17",
+      "page": 248,
+      "type": "分析题",
+      "stem": "由理想运放组成的放大电路如题7.17图所示，电阻 $R_1=100\\,\\mathrm{k\\Omega}$，$R_2=1\\,\\mathrm{k\\Omega}$，请写出图中输出电压 $u_{O2}$ 与输入电压 $u_{I1}$ 和 $u_{I2}$ 的关系式。",
+      "options": [],
+      "figure_ref": "题7.17图",
+      "assets": [
+        "assets/CH07/ex7-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-018",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.18",
+      "page": 248,
+      "type": "分析题",
+      "stem": "电路如题7.18图所示，假设 A 为理想运放，试写出电路输出与输入函数关系的时域表达式。",
+      "options": [],
+      "figure_ref": "题7.18图",
+      "assets": [
+        "assets/CH07/ex7-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-019",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.19",
+      "page": 248,
+      "type": "综合题",
+      "stem": "由理想运放构成的积分电路如题7.19图（a）所示。设图中 $R_1=R_2=20\\,\\mathrm{k\\Omega}$，$C=1\\,\\mathrm{\\mu F}$，电容初始电压为零。\n（a）试写出输出电压 $u_O$ 与输入电压 $u_1$ 及 $u_2$ 的关系式；\n（b）电路输入信号如题7.19图（b）所示，试画出输出信号的波形。",
+      "options": [],
+      "figure_ref": "题7.19图",
+      "assets": [
+        "assets/CH07/ex7-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页249。"
+    },
+    {
+      "question_id": "CH07-PR-020",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.20",
+      "page": 248,
+      "type": "计算题",
+      "stem": "电路如题7.20图所示，假设 A 为理想运放，电容 C 的初始电压为零。现加入 $U_{I1}=1\\,\\mathrm{V}$，$U_{I2}=-2\\,\\mathrm{V}$，$U_{I3}=-3\\,\\mathrm{V}$ 的直流电压。试计算输出电压 $U_O$ 从 $0\\,\\mathrm{V}$ 上升到 $10\\,\\mathrm{V}$ 所需的时间。",
+      "options": [],
+      "figure_ref": "题7.20图",
+      "assets": [
+        "assets/CH07/ex7-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页248–249。"
+    },
+    {
+      "question_id": "CH07-PR-021",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.21",
+      "page": 249,
+      "type": "作图题",
+      "stem": "电路如题7.21图（a）所示，设电路的输入波形如图（b）所示，且在 $t=0$ 时，$u_O=0\\,\\mathrm{V}$。\n（a）试在理想的情况下，画出输出电压的波形；\n（b）若 $R=15\\,\\mathrm{k\\Omega}$，运放的电源电压为 $15\\,\\mathrm{V}$，画出在上述输入下的输出电压的波形。",
+      "options": [],
+      "figure_ref": "题7.21图",
+      "assets": [
+        "assets/CH07/ex7-21.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-022",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.22",
+      "page": 249,
+      "type": "综合题",
+      "stem": "在题7.22图中，给出了自动控制系统常用的比例-积分-微分（PID）调节器的电路原理图，假设 A 为理想运放。\n（a）试写出电路输出与输入函数关系的时域表达式；\n（b）当输入信号为单位阶跃信号时，定性画出输出响应曲线。",
+      "options": [],
+      "figure_ref": "题7.22图",
+      "assets": [
+        "assets/CH07/ex7-22.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页249–250；题图位于印刷页250。"
+    },
+    {
+      "question_id": "CH07-PR-023",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.23",
+      "page": 250,
+      "type": "分析题",
+      "stem": "电路如题7.23图所示。已知 $u_X=\\sqrt{2}U_1\\sin\\omega t$，$u_Y=\\sqrt{2}U_2\\sin(\\omega t+\\varphi)$，假定 $u_X$、$u_Y$ 均为小信号，并且电路参数满足 $\\omega\\gg(1/RC)$。试写出电路输出信号与两个输入信号的函数关系。",
+      "options": [],
+      "figure_ref": "题7.23图",
+      "assets": [
+        "assets/CH07/ex7-23.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-024",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.24",
+      "page": 250,
+      "type": "综合题",
+      "stem": "电路如题7.24图所示，假设运放为理想器件，试写出电路输出信号与输入信号的关系式，并说明电路功能。",
+      "options": [],
+      "figure_ref": "题7.24图",
+      "assets": [
+        "assets/CH07/ex7-24.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-025",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.25",
+      "page": 250,
+      "type": "综合题",
+      "stem": "单电源运算放大器构成音响系统中混音器电路如题7.25图所示。来自话筒放大器的信号约为 $56\\,\\mathrm{mV}$，来自录音机的伴奏背景音乐约为 $100\\,\\mathrm{mV}$；先分别经过 $R_{P1}$ 和 $R_{P2}$ 调整为 $u_{i1}$ 和 $u_{i2}$，然后再利用图示电路进行混合处理。\n（a）分析电路的直流偏置，求运放输入和输出端的静态电位值，并说明运放的共模输入电压等于多大？\n（b）推导 $u_O$ 与 $u_{i1}$ 和 $u_{i2}$ 的关系式，并分别计算输出信号中话筒信号和伴奏背景音信号的电压范围。",
+      "options": [],
+      "figure_ref": "题7.25图",
+      "assets": [
+        "assets/CH07/ex7-25.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-01",
+        "KC-07-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页250–251。"
+    },
+    {
+      "question_id": "CH07-PR-026",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.26",
+      "page": 251,
+      "type": "综合题",
+      "stem": "集成对数运算电路（型号 ICL8048）和反对数运算电路（型号 ICL8049）分别如题7.26图（a）和（b）所示。请查阅相关资料，分析该电路温度补偿的原理，推导输入输出关系，并给出应用实例。",
+      "options": [],
+      "figure_ref": "题7.26图",
+      "assets": [
+        "assets/CH07/ex7-26.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-027",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.27",
+      "page": 251,
+      "type": "分析题",
+      "stem": "在题7.27图中，假设 $A_1$、$A_2$ 为理想运放，试写出电路输出与输入函数关系的时域表达式。",
+      "options": [],
+      "figure_ref": "题7.27图",
+      "assets": [
+        "assets/CH07/ex7-27.png"
+      ],
+      "knowledge_tags": [
+        "KC-07-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH07-PR-028",
+      "chapter": 7,
+      "section": "章末",
+      "original_number": "习题7.28",
+      "page": 251,
+      "type": "计算题",
+      "stem": "利用半导体二极管 D 作为温度传感器与运算放大器 A 可以构成如题7.28图所示的测温电路。图中硅二极管的正向压降 $U_D$ 的温度系数大约是 $-2\\,\\mathrm{mV}/^{\\circ}\\mathrm{C}$。试求温度从 $10\\sim40\\,^{\\circ}\\mathrm{C}$ 变化时，输出电压 $U_O$ 的变化量。",
+      "options": [],
+      "figure_ref": "题7.28图",
+      "assets": [
+        "assets/CH07/ex7-28.png"
+      ],
+      "knowledge_tags": [
+        "待关联"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-EX-001",
+      "chapter": 8,
+      "section": "8.5",
+      "original_number": "例8.5.1",
+      "page": 284,
+      "type": "作图题",
+      "stem": "在图8.5.5（a）所示电路中，已知 $R_2=50\\,\\mathrm{k\\Omega}$，$R_3=100\\,\\mathrm{k\\Omega}$，稳压管的稳定电压 $\\pm U_Z=\\pm9\\,\\mathrm{V}$，输入电压 $u_i$ 的波形如图8.5.9（a）所示，试画出 $u_o$ 的波形。",
+      "options": [],
+      "figure_ref": "图8.5.5（a）；图8.5.9（a）",
+      "assets": [
+        "assets/CH08/fig8-5-5a.png",
+        "assets/CH08/fig8-5-9a.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第284–285页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-EX-002",
+      "chapter": 8,
+      "section": "8.5",
+      "original_number": "例8.5.2",
+      "page": 285,
+      "type": "设计题",
+      "stem": "设计一个电压比较器，使其电压传输特性如图8.5.11所示，要求所用电阻阻值在 $20\\sim100\\,\\mathrm{k\\Omega}$ 之间。",
+      "options": [],
+      "figure_ref": "图8.5.11",
+      "assets": [
+        "assets/CH08/fig8-5-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第285页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-EX-003",
+      "chapter": 8,
+      "section": "8.5",
+      "original_number": "例8.5.3",
+      "page": 287,
+      "type": "综合题",
+      "stem": "某温度控制电路原理图如图8.5.16所示。图中，当直流继电器 KM 的线圈流过规定电流时，其触点就会吸合；$R_t$ 是负温度系数的热敏电阻，其型号为 MF51-3580-103。\n(a) 分析电路的工作原理；\n(b) 说明二极管 D 的作用；\n(c) 试求电路所能设置的最高温度和最低温度。",
+      "options": [],
+      "figure_ref": "图8.5.16",
+      "assets": [
+        "assets/CH08/fig8-5-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第288页",
+      "notes": "题干跨印刷页287–288。"
+    },
+    {
+      "question_id": "CH08-PR-001",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.1",
+      "page": 289,
+      "type": "简答题",
+      "stem": "测量放大器与一般的放大器相比，具有哪些特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-002",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.2",
+      "page": 289,
+      "type": "简答题",
+      "stem": "如何抑制检测系统中的共模信号及无用的差模信号？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-003",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.3",
+      "page": 289,
+      "type": "简答题",
+      "stem": "隔离放大器在检测系统中的作用是什么？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-004",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.4",
+      "page": 289,
+      "type": "简答题",
+      "stem": "说明测量放大器、光电耦合隔离放大器、变压器耦合隔离放大器各有什么特点。它们分别适用于什么场合？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-005",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.5",
+      "page": 290,
+      "type": "综合题",
+      "stem": "简述以下几种滤波器的功能，并画出它们的理想幅频特性：低通、高通、带通、带阻滤波器。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-02",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-006",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.6",
+      "page": 290,
+      "type": "简答题",
+      "stem": "什么是无源滤波器？什么是有源滤波器？各有什么优缺点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-007",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.7",
+      "page": 290,
+      "type": "简答题",
+      "stem": "在下列几种情况下，应分别采用哪种类型的滤波电路（低通、高通、带通、带阻）？\n(a) 有用信号频率为 $100\\,\\mathrm{Hz}$；\n(b) 有用信号频率低于 $400\\,\\mathrm{Hz}$；\n(c) 希望抑制 $50\\,\\mathrm{Hz}$ 交流电源的干扰；\n(d) 希望抑制 $500\\,\\mathrm{Hz}$ 以下的信号。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-02",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-008",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.8",
+      "page": 290,
+      "type": "综合题",
+      "stem": "简述低通、高通、带通和带阻滤波器的基本功能，并分别画出它们的理想的幅频特性。在下列几种情况下，应分别采用哪种类型的滤波电路（低通、高通、带通、带阻）？\n(a) 在理想情况下，在 $f=0$ 和 $f=\\infty$ 时的电压放大倍数相等，且不为零；\n(b) 在 $f=0$ 和 $f=\\infty$ 时的电压放大倍数相等，都为零；\n(c) 直流电压放大倍数就是它的通带电压放大倍数；\n(d) 在理想情况下，在 $f=\\infty$ 时的电压放大倍数就是它的通带电压放大倍数。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-02",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-009",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.9",
+      "page": 290,
+      "type": "简答题",
+      "stem": "电压比较器的输出有哪几个稳定状态？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-010",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.10",
+      "page": 290,
+      "type": "简答题",
+      "stem": "迟滞比较器和任意电平比较器相比，各有什么优缺点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-011",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.11",
+      "page": 290,
+      "type": "简答题",
+      "stem": "用集成运放组成的电压比较器和集成电压比较器相比，在工作特性方面有什么异同？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-012",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.12",
+      "page": 290,
+      "type": "计算题",
+      "stem": "电路如题8.12图所示，设运放为理想器件，其最大输出电压即为电源电压。试计算下列几种接法时的 $u_o$，并说出此时电路的名称。\n(a) M 与 N 相连，$u_i=1\\,\\mathrm{V}$；\n(b) M 悬空，$u_i=1\\,\\mathrm{V}$；\n(c) M 与 P 相连，$u_o$ 原为 $+15\\,\\mathrm{V}$，现输入电压增至 $u_i=6\\,\\mathrm{V}$。",
+      "options": [],
+      "figure_ref": "题8.12图",
+      "assets": [
+        "assets/CH08/ex8-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-013",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.13",
+      "page": 290,
+      "type": "计算题",
+      "stem": "试分别求出题8.13图所示的一阶低通、高通滤波器电路的传递函数，并画出其幅频特性。",
+      "options": [],
+      "figure_ref": "题8.13图",
+      "assets": [
+        "assets/CH08/ex8-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-014",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.14",
+      "page": 290,
+      "type": "计算题",
+      "stem": "某压控有源滤波器电路如题8.14图所示。图中 $u_c$ 为控制电压。试写出该电路的频率特性表达式，并求出该电路的截止频率 $f_c$ 与控制电压 $u_c$ 的关系式。",
+      "options": [],
+      "figure_ref": "题8.14图",
+      "assets": [
+        "assets/CH08/ex8-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-02",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-015",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.15",
+      "page": 290,
+      "type": "计算题",
+      "stem": "在图8.3.4所示电路中，若 $R_1=R_3=16\\,\\mathrm{k\\Omega}$，$R_2=2R_1$，$C_1=C_2=0.1\\,\\mathrm{\\mu F}$，求滤波器的通带增益 $A_0$、特征角频率 $\\omega_n$ 及品质因数 $Q$。",
+      "options": [],
+      "figure_ref": "图8.3.4",
+      "assets": [
+        "assets/CH08/fig8-3-4.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-016",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.16",
+      "page": 290,
+      "type": "综合题",
+      "stem": "分别推导出题8.16图所示电路的传递函数，并说明它们是哪一种类型（低通、高通、带通、带阻）的滤波电路。",
+      "options": [],
+      "figure_ref": "题8.16图",
+      "assets": [
+        "assets/CH08/ex8-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-02",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-017",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.17",
+      "page": 291,
+      "type": "证明题",
+      "stem": "证明题8.17图所示电路是一个带通滤波器，写出中心频率、品质因数的表达式。",
+      "options": [],
+      "figure_ref": "题8.17图",
+      "assets": [
+        "assets/CH08/ex8-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-018",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.18",
+      "page": 291,
+      "type": "计算题",
+      "stem": "写出题8.18图所示电路的传递函数，并判断其具有何种滤波器的功能。",
+      "options": [],
+      "figure_ref": "题8.18图",
+      "assets": [
+        "assets/CH08/ex8-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-019",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.19",
+      "page": 291,
+      "type": "综合题",
+      "stem": "某有源滤波器的传递函数为\n$$A(s)=\\frac{U_o(s)}{U_i(s)}=\\frac{A_0}{1+(3-A_0)sCR+(sCR)^2}$$\n(a) 定性分析该滤波器具有何种功能（如高通、低通、带通、带阻）；\n(b) 写出电路的特征频率 $f_n$ 和品质因数 $Q$ 的表达式，并求出 $f=f_n$ 时使通带增益下降 $3\\,\\mathrm{dB}$ 的 $Q$ 值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-020",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.20",
+      "page": 291,
+      "type": "综合题",
+      "stem": "某有源滤波器的传递函数为\n$$A(s)=\\frac{U_o(s)}{U_i(s)}=\\frac{-\\dfrac{1}{R_1C_2}s}{s^2+\\dfrac{1}{R_3}\\left(\\dfrac{1}{C_1}+\\dfrac{1}{C_2}\\right)s+\\dfrac{1}{R_3C_1C_2}\\left(\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\right)}$$\n(a) 分析该滤波器具有何种功能；\n(b) 如果是高通或低通滤波器，则计算其特征频率；如果是带通或带阻滤波器，则计算其中心频率和品质因数 $Q$。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页291–292。"
+    },
+    {
+      "question_id": "CH08-PR-021",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.21",
+      "page": 292,
+      "type": "计算题",
+      "stem": "已知某一有源带通滤波器的传递函数为\n$$A(s)=\\frac{U_o(s)}{U_i(s)}=\\frac{-\\dfrac{1}{R_1C_2}s}{s^2+\\dfrac{1}{R_3}\\left(\\dfrac{1}{C_1}+\\dfrac{1}{C_2}\\right)s+\\dfrac{1}{R_3C_1C_2}\\left(\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\right)}$$\n试求该滤波器的带宽。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-022",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.22",
+      "page": 292,
+      "type": "计算题",
+      "stem": "某放大电路如题8.22图所示，设各集成运算放大器都具有理想特性。试求：\n(a) $\\dot{A}_{u1}=\\dfrac{\\dot{U}_{o3}}{\\dot{U}_i}$；\n(b) 电路的中频电压放大倍数 $\\dot{A}_{um}=\\dfrac{\\dot{U}_o}{\\dot{U}_i}$；\n(c) 整个电路的上、下限截止频率 $f_H$ 和 $f_L$ 之值。",
+      "options": [],
+      "figure_ref": "题8.22图",
+      "assets": [
+        "assets/CH08/ex8-22.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-01",
+        "KC-08-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-023",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.23",
+      "page": 292,
+      "type": "综合题",
+      "stem": "写出题8.23图所示电路 $u_o$ 与 $u_i$ 的关系式。设 $u_i$ 为正弦波，画出与其对应的输出波形。（已知 $R_{F1}=R_{F2}=R_{F3}=2R_2$）",
+      "options": [],
+      "figure_ref": "题8.23图",
+      "assets": [
+        "assets/CH08/ex8-23.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-024",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.24",
+      "page": 293,
+      "type": "分析题",
+      "stem": "分析题8.24图所示电路，并画出其电压传输特性曲线。",
+      "options": [],
+      "figure_ref": "题8.24图",
+      "assets": [
+        "assets/CH08/ex8-24.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-025",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.25",
+      "page": 293,
+      "type": "分析题",
+      "stem": "分析题8.25图所示电路，画出其电压传输特性曲线，并与图8.5.8（a）所示电路的传递特性曲线进行比较。",
+      "options": [],
+      "figure_ref": "题8.25图；图8.5.8（a）",
+      "assets": [
+        "assets/CH08/ex8-25.png",
+        "assets/CH08/fig8-5-8a.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-026",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.26",
+      "page": 293,
+      "type": "作图题",
+      "stem": "电路如题8.26图所示，设运算放大器是理想器件，稳压管的击穿电压 $U_Z=\\pm6\\,\\mathrm{V}$。\n(a) 试画出该电路的电压传输特性曲线；\n(b) 如果输入正弦波信号的幅度足够大，画出输出、输入电压的波形图（按时间对应关系作图）。",
+      "options": [],
+      "figure_ref": "题8.26图",
+      "assets": [
+        "assets/CH08/ex8-26.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-027",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.27",
+      "page": 293,
+      "type": "作图题",
+      "stem": "在题8.27图所示电路中。已知稳压管 $D_{Z1}$ 和 $D_{Z2}$ 的击穿电压分别为 $U_{Z1}=3.4\\,\\mathrm{V}$，$U_{Z2}=7.4\\,\\mathrm{V}$，正向压降皆为 $U_{D1}=U_{D2}=0.6\\,\\mathrm{V}$。运算放大器 A 具有理想特性。画出 $u_I$ 由 $-6\\,\\mathrm{V}$ 变至 $+6\\,\\mathrm{V}$，再由 $+6\\,\\mathrm{V}$ 变至 $-6\\,\\mathrm{V}$ 时电路的电压传输特性曲线。",
+      "options": [],
+      "figure_ref": "题8.27图",
+      "assets": [
+        "assets/CH08/ex8-27.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH08-PR-028",
+      "chapter": 8,
+      "section": "章末",
+      "original_number": "习题8.28",
+      "page": 293,
+      "type": "作图题",
+      "stem": "试画出题8.28图所示电路的电压传输特性曲线。",
+      "options": [],
+      "figure_ref": "题8.28图",
+      "assets": [
+        "assets/CH08/ex8-28.png"
+      ],
+      "knowledge_tags": [
+        "KC-08-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-EX-001",
+      "chapter": 9,
+      "section": "9.1",
+      "original_number": "例9.1.1",
+      "page": 299,
+      "type": "计算题",
+      "stem": "在图9.1.3所示的文氏电桥正弦波振荡电路中，设 $C=0.01\\,\\mathrm{\\mu F}$，$R$ 用 $3.3\\,\\mathrm{k\\Omega}$ 的固定电阻和 $100\\,\\mathrm{k\\Omega}$ 的可变电阻串联构成。求可获得的最低和最高振荡频率。如果 $C$ 改用 $0.001\\,\\mathrm{\\mu F}$，试求电路的振荡频率。",
+      "options": [],
+      "figure_ref": "图9.1.3",
+      "assets": [
+        "assets/CH09/fig9-1-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第299页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-EX-002",
+      "chapter": 9,
+      "section": "9.2",
+      "original_number": "例9.2.1",
+      "page": 311,
+      "type": "计算题",
+      "stem": "已知图9.2.1（a）所示电路的振荡频率为 $275\\,\\mathrm{Hz}$，$C$ 为 $0.1\\,\\mathrm{\\mu F}$，$R_2$ 为 $10\\,\\mathrm{k\\Omega}$，若要求 $RC\\geqslant2.5T$（$T$ 为振荡周期），试选用电阻 $R$ 和 $R_1$ 之值。",
+      "options": [],
+      "figure_ref": "图9.2.1（a）",
+      "assets": [
+        "assets/CH09/fig9-2-1a.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第311页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-EX-003",
+      "chapter": 9,
+      "section": "9.2",
+      "original_number": "例9.2.2",
+      "page": 311,
+      "type": "综合题",
+      "stem": "在图9.2.2（a）所示电路中，已知 $R=5\\,\\mathrm{k\\Omega}$，$R_1=R_2=25\\,\\mathrm{k\\Omega}$，$R_w=100\\,\\mathrm{k\\Omega}$，$C=0.1\\,\\mathrm{\\mu F}$，$U_Z=8\\,\\mathrm{V}$。试问：\n(a) 输出电压的幅值和振荡频率约为多少？\n(b) 占空比的调节范围约为多少？\n(c) 若 $D_1$ 断路，会产生什么现象？",
+      "options": [],
+      "figure_ref": "图9.2.2（a）",
+      "assets": [
+        "assets/CH09/fig9-2-2a.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第311–312页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-001",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.1",
+      "page": 326,
+      "type": "简答题",
+      "stem": "正弦波振荡电路产生自激振荡的平衡条件是什么？负反馈放大电路产生自激振荡的条件又是什么？二者的区别是什么？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-09-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-002",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.2",
+      "page": 326,
+      "type": "简答题",
+      "stem": "一般正弦波振荡电路由哪几个功能模块组成？正弦波振荡是怎样建立起来的？它又是怎样稳定的？你能说出正弦波振荡电路的起振条件吗？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-09-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-003",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.3",
+      "page": 326,
+      "type": "简答题",
+      "stem": "你知道哪几种类型的正弦波振荡电路？它们各有什么特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-09-02",
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-004",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.4",
+      "page": 326,
+      "type": "简答题",
+      "stem": "非正弦波振荡电路由哪几个功能模块组成？产生非正弦波振荡的条件是什么？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-005",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.5",
+      "page": 326,
+      "type": "综合题",
+      "stem": "文氏电桥式正弦波发生器电路如题9.5图所示。\n(a) 标出运算放大器的同相输入端和反相输入端；\n(b) 估算振荡频率 $f_0$；\n(c) 说明 $D_1$、$D_2$ 的作用。",
+      "options": [],
+      "figure_ref": "题9.5图",
+      "assets": [
+        "assets/CH09/ex9-5.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-006",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.6",
+      "page": 326,
+      "type": "分析题",
+      "stem": "RC型正弦波振荡电路如题9.6图所示，为了使电路能够起振，试推导 $R_2$ 与 $R_1$ 的关系；为了减小输出正弦波形的非线性失真，用正温度系数的热敏电阻代替图中哪一个电阻合适？",
+      "options": [],
+      "figure_ref": "题9.6图",
+      "assets": [
+        "assets/CH09/ex9-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-007",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.7",
+      "page": 326,
+      "type": "计算题",
+      "stem": "电路如题9.7图所示，试求：\n(a) $R_w$ 的最小值；\n(b) 电路的振荡频率。",
+      "options": [],
+      "figure_ref": "题9.7图",
+      "assets": [
+        "assets/CH09/ex9-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-008",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.8",
+      "page": 326,
+      "type": "计算题",
+      "stem": "电路如题9.8图所示，稳压管 $D_Z$ 的稳定电压 $U_Z=6\\,\\mathrm{V}$。试估算：\n(a) 输出电压不失真情况下的有效值；\n(b) 振荡频率。",
+      "options": [],
+      "figure_ref": "题9.8图",
+      "assets": [
+        "assets/CH09/ex9-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-009",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.9",
+      "page": 327,
+      "type": "作图题",
+      "stem": "试将题9.9图所示电路合理连线，组成RC桥式正弦波振荡电路。",
+      "options": [],
+      "figure_ref": "题9.9图",
+      "assets": [
+        "assets/CH09/ex9-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-010",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.10",
+      "page": 327,
+      "type": "分析题",
+      "stem": "电路如题9.10图所示，试判断这些电路是否有可能产生正弦波振荡。",
+      "options": [],
+      "figure_ref": "题9.10图",
+      "assets": [
+        "assets/CH09/ex9-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-011",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.11",
+      "page": 327,
+      "type": "分析题",
+      "stem": "电路如题9.11图所示，图中各个电路都只画出了交流通路，试从相位平衡的观点，说明其中哪些电路有可能产生自激振荡。若不可能产生振荡，请加以改正。",
+      "options": [],
+      "figure_ref": "题9.11图",
+      "assets": [
+        "assets/CH09/ex9-11.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-012",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.12",
+      "page": 328,
+      "type": "分析题",
+      "stem": "在题9.12图所示的三个振荡电路中，$C_B$、$C_C$、$C_E$ 的电容量足够大，对于交流来说可视为短路，试问图中哪些电路有可能产生自激振荡？若不可能产生振荡，请加以改正并写出振荡频率 $f_0$ 的表达式。",
+      "options": [],
+      "figure_ref": "题9.12图",
+      "assets": [
+        "assets/CH09/ex9-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-013",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.13",
+      "page": 328,
+      "type": "计算题",
+      "stem": "某通用示波器中的时间标准振荡电路如题9.13图所示（图中 $L_1$ 是高频扼流线圈，$C_3$ 和 $C_4$ 是去耦电容），试估算该电路的振荡频率。",
+      "options": [],
+      "figure_ref": "题9.13图",
+      "assets": [
+        "assets/CH09/ex9-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-014",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.14",
+      "page": 328,
+      "type": "综合题",
+      "stem": "某收音机的本振电路如题9.14图所示，试标明该电路振荡线圈中两个绕组的同名端，并估算振荡频率的可调范围。",
+      "options": [],
+      "figure_ref": "题9.14图",
+      "assets": [
+        "assets/CH09/ex9-14.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-015",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.15",
+      "page": 329,
+      "type": "综合题",
+      "stem": "某同学用石英晶体组成的两个振荡电路如题9.15图所示，电路中的 $C_B$、$C_C$ 为旁路电容，$L_1$ 为高频扼流圈。\n(a) 画出这两个电路的交流通路；\n(b) 根据相位平衡条件判别它们是否有可能振荡？\n(c) 如有可能振荡，指出它们是何种类型的晶体振荡电路，晶体在振荡电路中起了哪种元件的作用；如不能振荡，则加以改正。",
+      "options": [],
+      "figure_ref": "题9.15图",
+      "assets": [
+        "assets/CH09/ex9-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-01",
+        "KC-09-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-016",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.16",
+      "page": 329,
+      "type": "证明题",
+      "stem": "电路如题9.16图所示，图中运算放大器 A 和二极管 $D_1$、$D_2$ 都是理想器件，稳压管 $D_Z$ 的稳压值为 $\\pm U_Z$。试证明调节电位器 $R_p$ 改变矩形波占空比时，周期 $T$ 将保持不变。",
+      "options": [],
+      "figure_ref": "题9.16图",
+      "assets": [
+        "assets/CH09/ex9-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-017",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.17",
+      "page": 329,
+      "type": "综合题",
+      "stem": "在题9.17图所示的矩形波发生电路中，运算放大器的电源为 $+15\\,\\mathrm{V}$（单电源供电），其最大输出电压 $U_{\\mathrm{omax}}=12\\,\\mathrm{V}$，最小的输出电压 $U_{\\mathrm{omin}}=0\\,\\mathrm{V}$，其他特性都是理想的。\n(a) 画出输出电压 $u_o$ 和电容电压 $u_c$ 的波形；\n(b) 求出 $u_c$ 的最大值和最小值；\n(c) 当 $U_R$ 的大小超出什么范围时，电路将不再产生矩形波？",
+      "options": [],
+      "figure_ref": "题9.17图",
+      "assets": [
+        "assets/CH09/ex9-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页329–330。"
+    },
+    {
+      "question_id": "CH09-PR-018",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.18",
+      "page": 330,
+      "type": "计算题",
+      "stem": "试估算本章图9.2.3（a）所示三角波发生器的输出电压 $u_o$ 的振幅和频率。",
+      "options": [],
+      "figure_ref": "图9.2.3（a）",
+      "assets": [
+        "assets/CH09/fig9-2-3a.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-019",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.19",
+      "page": 330,
+      "type": "综合题",
+      "stem": "三角波发生器的电路如题9.19图所示，为了实现以下几种不同要求，$U_R$ 和 $U_S$ 应相应地做哪些调整？\n(a) $u_{o1}$ 端输出对称方波，$u_{o2}$ 端输出对称三角波；\n(b) 对称三角波的电平可以移动（例如使波形上移）；\n(c) 输出矩形波的占空比可以改变（例如占空比减小）。",
+      "options": [],
+      "figure_ref": "题9.19图",
+      "assets": [
+        "assets/CH09/ex9-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH09-PR-020",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.20",
+      "page": 330,
+      "type": "综合题",
+      "stem": "题9.20图所示电路为一压控振荡器，假设输入电压 $U_I$ 大于零，且小于 $6\\,\\mathrm{V}$（$0<U_I<6\\,\\mathrm{V}$）；运算放大器 $A_1$、$A_2$ 为理想器件；二极管 D 的正向压降为 $0.6\\,\\mathrm{V}$，动态电阻很小，反向电流为零；稳压管 $D_Z$ 的稳定电压为 $\\pm6\\,\\mathrm{V}$。\n(a) 运算放大器 $A_1$、$A_2$ 各组成什么电路？\n(b) 画出 $u_{o1}$ 和 $u_{o2}$ 波形，要求时间坐标对应，标明电压幅值；\n(c) 写出振荡频率 $f_0$ 与输入电压 $U_I$ 的近似函数关系式。",
+      "options": [],
+      "figure_ref": "题9.20图",
+      "assets": [
+        "assets/CH09/ex9-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图位于印刷页331。"
+    },
+    {
+      "question_id": "CH09-PR-021",
+      "chapter": 9,
+      "section": "章末",
+      "original_number": "习题9.21",
+      "page": 330,
+      "type": "综合题",
+      "stem": "PWM波发生器电路及参数如图9.2.6所示，试完成以下分析计算。\n(a) 调节电位器 $R_p$ 可改变比较器 $A_1$ 反相输入端参考电压 $U_{\\mathrm{REF}}$，当参考电压 $U_{\\mathrm{REF}}$ 等于多大时，三角波电压信号 $u_{o2}$ 的波形在零电平以上，同时计算波形 $u_{o2}$ 的峰值及其周期 $T$；\n(b) 假定需要 PWM 波 $u_o$ 的占空比在 $0\\sim80\\%$ 之间变化，试分析确定调制波信号 $u_i$ 的变化范围。",
+      "options": [],
+      "figure_ref": "图9.2.6",
+      "assets": [
+        "assets/CH09/fig9-2-6.png"
+      ],
+      "knowledge_tags": [
+        "KC-09-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页330–331。"
+    },
+    {
+      "question_id": "CH10-EX-001",
+      "chapter": 10,
+      "section": "10.2.1",
+      "original_number": "例10.2.1",
+      "page": 337,
+      "type": "计算题",
+      "stem": "电路如图10.2.3所示。已知电源电压 $V_{CC}=15\\ \\mathrm{V}$，$R_L=8\\ \\Omega$，输入信号是正弦波。试问：\n(a) 假设 $U_{CES}\\approx0$ 时，负载能够得到的最大输出功率和能量转换效率最大值分别是多少？\n(b) 当输入信号 $u_i=10\\sin\\omega t\\ \\mathrm{V}$ 时，负载得到的功率和能量转换效率分别是多少？",
+      "options": [],
+      "figure_ref": "图10.2.3",
+      "assets": [
+        "assets/CH10/fig10-2-3.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-03",
+        "KC-10-02"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第337页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-EX-002",
+      "chapter": 10,
+      "section": "10.2.2",
+      "original_number": "例10.2.2",
+      "page": 339,
+      "type": "综合题",
+      "stem": "在图10.2.7所示功率放大电路中，已知 $V_{CC}=15\\ \\mathrm{V}$，$R_L=8\\ \\Omega$，试问：\n(a) 静态时，调整哪个电阻可使 $u_o=0\\ \\mathrm{V}$？\n(b) 当 $u_i\\ne0$ 时，发现输出波形产生交越失真，应调节哪个电阻？如何调节？\n(c) 二极管D的作用是什么？若二极管反接，对 $T_1$、$T_2$ 会产生什么影响？\n(d) 当输入信号 $u_i$ 为正弦波且有效值为 $10\\ \\mathrm{V}$ 时，求电路的输出功率 $P_o$、电源供给功率 $P_V$、功率管的耗散功率 $P_T$ 和能量转换效率 $\\eta$；\n(e) 若 $T_1$、$T_2$ 功率管的极限参数为 $P_{CM}=10\\ \\mathrm{W}$，$I_{CM}=5\\ \\mathrm{A}$，$U_{\\mathrm{(BR)CEO}}=40\\ \\mathrm{V}$，验证功率管的工作是否安全。",
+      "options": [],
+      "figure_ref": "图10.2.7",
+      "assets": [
+        "assets/CH10/fig10-2-7.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-02",
+        "KC-10-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第339–340页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-EX-003",
+      "chapter": 10,
+      "section": "10.2.3",
+      "original_number": "例10.2.3",
+      "page": 341,
+      "type": "计算题",
+      "stem": "例10.2.3电路如图10.2.9所示。已知：$V_{CC}=15\\ \\mathrm{V}$，$R_L=100\\ \\Omega$，管子的 $U_{BE}=0.7\\ \\mathrm{V}$，$U_{CES1}=0.3\\ \\mathrm{V}$，$U_{CES2}=U_{CES3}=1\\ \\mathrm{V}$。试求：\n(a) 静态时的 $U_A$、$U_{B2}$、$U_{B3}$ 值；\n(b) 信号足够大时的最大输出功率，电源供给功率，每个功率管的最大耗散功率及能量转换效率。",
+      "options": [],
+      "figure_ref": "图10.2.9",
+      "assets": [
+        "assets/CH10/fig10-2-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-04",
+        "KC-10-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第341页",
+      "notes": "原书在“[例10.2.3]”后重复印有“例10.2.3”。"
+    },
+    {
+      "question_id": "CH10-EX-004",
+      "chapter": 10,
+      "section": "10.4.4",
+      "original_number": "例10.4.1",
+      "page": 352,
+      "type": "计算题",
+      "stem": "某功率电路中采用双极型晶体管，其允许功耗为 $10\\ \\mathrm{W}$，若最高结温不允许超过 120 ℃，最高环境温度大约是 40 ℃，已知 $R_{jc}=2\\ ^\\circ\\mathrm{C}/\\mathrm{W}$，$R_{cs}=1\\ ^\\circ\\mathrm{C}/\\mathrm{W}$，试问应选用热阻为多大的散热片？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第352页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-001",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.1",
+      "page": 353,
+      "type": "简答题",
+      "stem": "功率放大电路与电压放大电路有什么区别？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-002",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.2",
+      "page": 353,
+      "type": "简答题",
+      "stem": "晶体管按工作状态可以分为哪几类？各有什么特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-003",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.3",
+      "page": 353,
+      "type": "简答题",
+      "stem": "乙类互补推挽功率放大电路的最大输出功率和最大效率分别是多少？在已知输入信号、电源电压和负载电阻的情况下，如何估算电路的输出功率和效率？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-03",
+        "KC-10-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-004",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.4",
+      "page": 353,
+      "type": "简答题",
+      "stem": "什么是交越失真？怎样克服交越失真？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-005",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.5",
+      "page": 353,
+      "type": "分析题",
+      "stem": "在乙类互补推挽功放中，晶体管耗散功率最大时，电路的输出电压是否也最大？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-006",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.6",
+      "page": 353,
+      "type": "简答题",
+      "stem": "以运放为前置级的功率放大电路有什么特点？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-007",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.7",
+      "page": 353,
+      "type": "简答题",
+      "stem": "常用的功率器件有哪些？各有什么特点？选择功率器件要考虑哪些因素？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-008",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.8",
+      "page": 353,
+      "type": "简答题",
+      "stem": "什么是热阻？如何估算和选择功率器件所用的散热装置？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-10-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-009",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.9",
+      "page": 353,
+      "type": "综合题",
+      "stem": "功率放大电路如题10.9图所示。已知 $V_{CC}=12\\ \\mathrm{V}$，$R_L=8\\ \\Omega$，静态时的输出电压为零，在忽略 $U_{CES}$ 的情况下，试问：\n(a) 电路的最大输出功率是多少？\n(b) $T_1$ 和 $T_2$ 的最大管耗 $P_{T1m}$ 和 $P_{T2m}$ 是多少？\n(c) 电路的最大效率是多少？\n(d) $T_1$ 和 $T_2$ 的耐压 $\\left|U_{\\mathrm{(BR)CEO}}\\right|$ 至少应为多少？\n(e) 二极管 $D_1$ 和 $D_2$ 的作用是什么？",
+      "options": [],
+      "figure_ref": "题10.9图",
+      "assets": [
+        "assets/CH10/ex10-9.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-03",
+        "KC-10-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-010",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.10",
+      "page": 353,
+      "type": "综合题",
+      "stem": "功率放大电路如题10.10图所示，假设运放为理想器件，电源电压为 $\\pm12\\ \\mathrm{V}$。\n(a) 试分析 $R_2$ 引入的反馈类型；\n(b) 试求 $A_{uf}=U_o/U_i$ 的值；\n(c) 试求 $u_i=\\sin\\omega t\\ \\mathrm{V}$ 时的输出功率 $P_o$、电源供给功率 $P_V$ 及能量转换效率 $\\eta$ 的值。",
+      "options": [],
+      "figure_ref": "题10.10图",
+      "assets": [
+        "assets/CH10/ex10-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-04",
+        "KC-10-03",
+        "KC-06-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-011",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.11",
+      "page": 353,
+      "type": "综合题",
+      "stem": "功率放大电路如题10.10图所示，假设运放为理想器件，电源电压为 $\\pm12\\ \\mathrm{V}$，运放的最大输出电压幅度为 $\\pm10\\ \\mathrm{V}$，最大负载电流为 $\\pm10\\ \\mathrm{mA}$。晶体管 $T_1$ 和 $T_2$ 的 $\\left|U_{BE}\\right|=0.7\\ \\mathrm{V}$，输入信号是正弦电压，且忽略饱和压降 $U_{CES}$ 和交越失真的影响。试问：\n(a) 为了得到尽可能大的输出功率，$T_1$ 和 $T_2$ 的 $\\beta$ 值至少应是多少？\n(b) 一般功率晶体管的 $\\beta$ 值比较小，如果所需的 $\\beta$ 值较大，怎样修改电路才能满足要求？\n(c) 电路最大输出功率是多少？\n(d) 达到最大输出功率时，输出级的效率是多少？每只管子的管耗多大？",
+      "options": [],
+      "figure_ref": "题10.10图",
+      "assets": [
+        "assets/CH10/ex10-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-04",
+        "KC-10-03",
+        "KC-10-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页353–354；与习题10.10共用题10.10图。"
+    },
+    {
+      "question_id": "CH10-PR-012",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.12",
+      "page": 354,
+      "type": "计算题",
+      "stem": "互补推挽功放的电路原理图如题10.12图所示，其中 $V_{CC}=12\\ \\mathrm{V}$。假设晶体管饱和压降可以忽略，试求 $P_{om}$ 之值。",
+      "options": [],
+      "figure_ref": "题10.12图",
+      "assets": [
+        "assets/CH10/ex10-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-03",
+        "KC-10-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-013",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.13",
+      "page": 354,
+      "type": "分析题",
+      "stem": "功率放大电路如题10.13图所示。\n(a) 试分别标出晶体管 $T_1\\sim T_4$ 的管脚（b、c、e）及其类型（NPN、PNP）；\n(b) 试说明晶体管 $T_5$ 的作用。\n(c) 试问，调节可变电阻 $R_2$ 将会改变哪些参数？",
+      "options": [],
+      "figure_ref": "题10.13图",
+      "assets": [
+        "assets/CH10/ex10-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-02",
+        "KC-10-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-014",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.14",
+      "page": 354,
+      "type": "计算题",
+      "stem": "若功率放大电路输出的最大功率 $P_{om}=100\\ \\mathrm{mW}$，负载电阻 $R_L=80\\ \\Omega$，如采用图10.2.8的单电源功率放大电路，试求电源电压 $V_{CC}$ 的值。",
+      "options": [],
+      "figure_ref": "图10.2.8",
+      "assets": [
+        "assets/CH10/fig10-2-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-04",
+        "KC-10-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH10-PR-015",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.15",
+      "page": 354,
+      "type": "计算题",
+      "stem": "用理想变压器耦合的功率放大电路如题10.15图所示。若 $V_{CC}=9\\ \\mathrm{V}$、$R_L=8\\ \\Omega$、$n=N_1/N_2=4$，忽略晶体管的饱和压降。试求电路最大不失真时的输出功率 $P_{om}$、电源供给功率 $P_V$ 和能量转换效率 $\\eta_{\\max}$。",
+      "options": [],
+      "figure_ref": "题10.15图",
+      "assets": [
+        "assets/CH10/ex10-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-04",
+        "KC-10-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页354–355，题10.15图在印刷第355页。"
+    },
+    {
+      "question_id": "CH10-PR-016",
+      "chapter": 10,
+      "section": "章末",
+      "original_number": "习题10.16",
+      "page": 355,
+      "type": "综合题",
+      "stem": "功率放大电路如题10.16图所示。假设晶体管 $T_4$ 和 $T_5$ 的饱和压降可以忽略，试问：\n(a) 该电路是否存在反馈？若存在反馈，请判断反馈类型；\n(b) 假设电路满足深度负反馈的条件，当 $U_i=0.5\\ \\mathrm{V}$ 时，$U_o$ 等于多少？此时电路的 $P_o$、$P_V$ 及 $\\eta$ 各等于多少？\n(c) 电路最大输出功率 $P_{om}$、最大效率 $\\eta_{\\max}$ 各等于多少？",
+      "options": [],
+      "figure_ref": "题10.16图",
+      "assets": [
+        "assets/CH10/ex10-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-10-03",
+        "KC-10-02",
+        "KC-06-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-EX-001",
+      "chapter": 11,
+      "section": "11.2.2",
+      "original_number": "例11.2.1",
+      "page": 361,
+      "type": "计算题",
+      "stem": "某桥式整流电容滤波电路如图11.2.2所示。交流电源频率为 $50\\,\\mathrm{Hz}$，输出直流电压为 $30\\,\\mathrm{V}$，负载电阻 $R_{\\mathrm{L}}=120\\,\\Omega$，试估算变压器二次电压 $U_2$ 并选择整流二极管及滤波电容的大小。",
+      "options": [],
+      "figure_ref": "图11.2.2",
+      "assets": [
+        "assets/CH11/fig11-2-2.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第361–362页",
+      "notes": "题图见印刷页359"
+    },
+    {
+      "question_id": "CH11-EX-002",
+      "chapter": 11,
+      "section": "11.4.4",
+      "original_number": "例11.4.1",
+      "page": 371,
+      "type": "综合题",
+      "stem": "直流稳压电源如图11.4.8所示。已知 $U_2=15\\,\\mathrm{V}$，$R_{\\mathrm{L}}=20\\,\\Omega$。\n（a）求负载电流 $I_{\\mathrm{L}}$；\n（b）求三端稳压器的耗散功率 $P$；\n（c）若分别测得电容 $C_1$ 的电压 $U_{C1}$ 为 $13.5\\,\\mathrm{V}$、$21\\,\\mathrm{V}$ 和 $6.8\\,\\mathrm{V}$，分析电路分别出现何种故障。",
+      "options": [],
+      "figure_ref": "图11.4.8",
+      "assets": [
+        "assets/CH11/fig11-4-8.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": true,
+      "answer_location": "原书随题解答，第371页",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-001",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.1",
+      "page": 378,
+      "type": "简答题",
+      "stem": "直流稳压电源由哪些单元电路组成？试简述各单元电路的作用。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-002",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.2",
+      "page": 378,
+      "type": "分析题",
+      "stem": "整流二极管的反向电阻不够大，并且正向电阻不够小时，对整流效果有何影响？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-003",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.3",
+      "page": 378,
+      "type": "分析题",
+      "stem": "具有电容滤波的整流电路，当负载一定时，如果增大滤波电容，对整流二极管有何要求？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-004",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.4",
+      "page": 378,
+      "type": "分析题",
+      "stem": "纯电阻负载的桥式整流电路与有电容滤波的桥式整流电路相比，哪个外特性更好？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-005",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.5",
+      "page": 378,
+      "type": "简答题",
+      "stem": "表征直流稳压电源性能的技术指标有哪几项？你能说出它们的含义吗？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-01"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-006",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.6",
+      "page": 378,
+      "type": "简答题",
+      "stem": "串联反馈型稳压电路由哪几部分组成？试简述各部分的作用。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-007",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.7",
+      "page": 378,
+      "type": "简答题",
+      "stem": "高精度基准电压源有哪些特点？哪些场合需要使用它？试举例说明。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-008",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.8",
+      "page": 378,
+      "type": "简答题",
+      "stem": "普通线性集成三端稳压器与高效率低压差线性集成稳压器有哪些区别？",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-009",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.9",
+      "page": 378,
+      "type": "简答题",
+      "stem": "试分别说明线性稳压电路和开关型稳压电路各自的优缺点。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-05",
+        "KC-11-06"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-010",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.10",
+      "page": 378,
+      "type": "计算题",
+      "stem": "单相桥式整流电路如题11.10图所示，已知 $u_2=25\\sin\\omega t\\,\\mathrm{V}$，$f=50\\,\\mathrm{Hz}$。\n（a）当 $R_{\\mathrm{L}}C=(3\\sim5)T/2$ 时，估算输出电压 $U_{\\mathrm{O}}$；\n（b）当 $R_{\\mathrm{L}}\\to\\infty$ 时，输出电压 $U_{\\mathrm{O}}$ 有何变化？\n（c）当滤波电容开路时，输出电压 $U_{\\mathrm{O}}$ 有何变化？\n（d）当二极管 $D_1$ 开路或短路时，输出电压 $U_{\\mathrm{O}}$ 有何变化？\n（e）如果二极管 $D_1\\sim D_4$ 中有一个二极管的正、负极接反了，将产生什么后果？",
+      "options": [],
+      "figure_ref": "题11.10图",
+      "assets": [
+        "assets/CH11/ex11-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页378–379"
+    },
+    {
+      "question_id": "CH11-PR-011",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.11",
+      "page": 379,
+      "type": "分析题",
+      "stem": "电路同题11.10图，用交流电压表测得 $U_2=20\\,\\mathrm{V}$，再用直流电压表测量 A、B 两点之间的电压如下所列，试分析所测得的数值，哪些说明电路正常，哪些说明电路出了故障，并指出原因。\n（a）$U_{\\mathrm{O}}=28\\,\\mathrm{V}$　（b）$U_{\\mathrm{O}}=18\\,\\mathrm{V}$　（c）$U_{\\mathrm{O}}=24\\,\\mathrm{V}$　（d）$U_{\\mathrm{O}}=9\\,\\mathrm{V}$",
+      "options": [],
+      "figure_ref": "题11.10图",
+      "assets": [
+        "assets/CH11/ex11-10.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-012",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.12",
+      "page": 379,
+      "type": "综合题",
+      "stem": "全波整流电路如题11.12图所示，变压器二次绕组的中心抽头接地，且 $u_{21}=-u_{22}=\\sqrt{2}U_2\\sin\\omega t$ 为已知，变压器绕组电阻和二极管正向压降可忽略不计。\n（a）求 $U_{\\mathrm{O(AV)}}$、$I_{\\mathrm{O(AV)}}$ 和二极管平均电流 $I_{\\mathrm{D(AV)}}$、反向峰值电压 $U_{\\mathrm{RM}}$；\n（b）如果 $D_2$ 的极性接反，会出现什么问题？\n（c）若输出端短路，会出现什么问题？",
+      "options": [],
+      "figure_ref": "题11.12图",
+      "assets": [
+        "assets/CH11/ex11-12.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-013",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.13",
+      "page": 379,
+      "type": "计算题",
+      "stem": "在题11.13图所示电路中，假设变压器和二极管均为理想器件，负载电阻 $R_{\\mathrm{L1}}=3R_{\\mathrm{L2}}$，变压器二次电压有效值 $U_2=20\\,\\mathrm{V}$、$U_3=U_4=10\\,\\mathrm{V}$。试求：\n（a）$R_{\\mathrm{L1}}$ 和 $R_{\\mathrm{L2}}$ 两端电压的平均值，并标注电压的极性；\n（b）各个二极管所承受的反向电压。",
+      "options": [],
+      "figure_ref": "题11.13图",
+      "assets": [
+        "assets/CH11/ex11-13.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-02"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-014",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.14",
+      "page": 379,
+      "type": "设计题",
+      "stem": "要求画出输出直流电压 $U_{\\mathrm{O}}=-12\\,\\mathrm{V}$ 的具有电容滤波的桥式整流电路。在该电路中，设交流电源的频率为 $1\\,000\\,\\mathrm{Hz}$，直流输出电流 $I_{\\mathrm{O}}=100\\,\\mathrm{mA}$，整流二极管正向压降为 $0.7\\,\\mathrm{V}$，变压器的内阻为 $2\\,\\Omega$。\n（a）估算变压器二次电压有效值 $U_2$；\n（b）选择整流二极管的参数值；\n（c）选择滤波电容器的电容值。",
+      "options": [],
+      "figure_ref": null,
+      "assets": [],
+      "knowledge_tags": [
+        "KC-11-02",
+        "KC-11-03"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-015",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.15",
+      "page": 379,
+      "type": "计算题",
+      "stem": "倍压整流电路如题11.15图所示，假设图中负载电阻很大，可视为开路，变压器二次电压有效值 $U_2=100\\,\\mathrm{V}$。试求：\n（a）负载电阻两端的电压；\n（b）各个电容器上的直流电压；\n（c）每个二极管所承受的反向电压。",
+      "options": [],
+      "figure_ref": "题11.15图",
+      "assets": [
+        "assets/CH11/ex11-15.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-04"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图见印刷页380"
+    },
+    {
+      "question_id": "CH11-PR-016",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.16",
+      "page": 379,
+      "type": "综合题",
+      "stem": "题11.16图为运算放大器组成的稳压电路，图中输入直流电压 $U_{\\mathrm{I}}=30\\,\\mathrm{V}$，调整管 T 的 $\\beta=25$，运算放大器的开环增益为 $100\\,\\mathrm{dB}$，输出电阻为 $100\\,\\Omega$，输入电阻为 $2\\,\\mathrm{M}\\Omega$，稳压管的稳定电压 $U_Z=5.4\\,\\mathrm{V}$，稳压电路的输出电压近似等于 $9\\,\\mathrm{V}$。在稳压电路工作正常情况下，试问：\n（a）调整管 T 的功耗 $P_{\\mathrm{T}}$ 和运算放大器的输出电流等于多少？\n（b）从电压串联负反馈电路详细分析计算的角度看，该稳压电路的输出电压能否真正等于 $9\\,\\mathrm{V}$，无一点误差，如不能，输出电压的精确值等于多少？\n（c）在调整管的集电极和基极之间加一只 $5.1\\,\\mathrm{k}\\Omega$ 的电阻 $R_4$（如图中虚线所示），再求运算放大器的输出电流；\n（d）说明引入电阻 $R_4$ 的优点。",
+      "options": [],
+      "figure_ref": "题11.16图",
+      "assets": [
+        "assets/CH11/ex11-16.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题干跨印刷页379–380；题图见印刷页380"
+    },
+    {
+      "question_id": "CH11-PR-017",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.17",
+      "page": 380,
+      "type": "计算题",
+      "stem": "某串联反馈型稳压电路如题11.17图所示，图中输入直流电压 $U_{\\mathrm{I}}=24\\,\\mathrm{V}$，调整管 $T_1$ 和误差放大管 $T_2$ 的 $U_{\\mathrm{BE}}$ 均等于 $0.7\\,\\mathrm{V}$，稳压管的稳定电压 $U_Z$ 等于 $5.3\\,\\mathrm{V}$，负载电流等于 $100\\,\\mathrm{mA}$。试问：\n（a）输出电压 $U_{\\mathrm{O}}$ 的最大值和最小值各等于多少伏？\n（b）当 $C_1$ 的电容量足够大时，变压器二次电压 $U_2$ 等于多少伏？\n（c）当电位器 $R_{\\mathrm{p}}$ 的滑动端处于什么位置（上端或下端）时，调整管 $T_1$ 的功耗最大？调整管 $T_1$ 的极限参数 $P_{\\mathrm{CM}}$ 至少应选多大（应考虑电网有 $\\pm10\\%$ 的波动）？",
+      "options": [],
+      "figure_ref": "题11.17图",
+      "assets": [
+        "assets/CH11/ex11-17.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-03",
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-018",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.18",
+      "page": 380,
+      "type": "作图题",
+      "stem": "电路如题11.18图所示。请合理连线，构成一个 $12\\,\\mathrm{V}$ 的直流电源。",
+      "options": [],
+      "figure_ref": "题11.18图",
+      "assets": [
+        "assets/CH11/ex11-18.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-01",
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图见印刷页381"
+    },
+    {
+      "question_id": "CH11-PR-019",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.19",
+      "page": 380,
+      "type": "计算题",
+      "stem": "整流稳压电路如题11.19图所示。试求：\n（a）电压 $U_{\\mathrm{I}}$；\n（b）当负载电流 $I_{\\mathrm{L}}=100\\,\\mathrm{mA}$ 时 LM7812 的功耗。",
+      "options": [],
+      "figure_ref": "题11.19图",
+      "assets": [
+        "assets/CH11/ex11-19.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图见印刷页381"
+    },
+    {
+      "question_id": "CH11-PR-020",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.20",
+      "page": 380,
+      "type": "分析题",
+      "stem": "题11.20图中画出了三个直流稳压电源电路，输出电压和输出电流的数值如图所示，试分析各电路是否有错误？如有错误，请加以改正。",
+      "options": [],
+      "figure_ref": "题11.20图",
+      "assets": [
+        "assets/CH11/ex11-20.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": "题图见印刷页381"
+    },
+    {
+      "question_id": "CH11-PR-021",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.21",
+      "page": 382,
+      "type": "综合题",
+      "stem": "题11.21图中画出了两个用三端集成稳压器组成的电路，已知静态电流 $I_Q=2\\,\\mathrm{mA}$。\n（a）写出图（a）中电流 $I_{\\mathrm{O}}$ 的表达式，并算出其具体数值；\n（b）写出图（b）中电压 $U_{\\mathrm{O}}$ 的表达式，并算出当 $R_2=0.51\\,\\mathrm{k}\\Omega$ 时的具体数值；\n（c）说明这两个电路分别具有什么功能。",
+      "options": [],
+      "figure_ref": "题11.21图",
+      "assets": [
+        "assets/CH11/ex11-21.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-022",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.22",
+      "page": 382,
+      "type": "计算题",
+      "stem": "电路如题11.22图所示，图中已知 $I_Q=2\\,\\mathrm{mA}$，晶体管的 $\\beta=50$，$\\left|U_{\\mathrm{BE}}\\right|=0.7\\,\\mathrm{V}$，运算放大器为理想器件，直流输入电压能满足三端集成稳压器正常工作的要求。试分别写出这两个电路输出电压的表达式，并求其值。",
+      "options": [],
+      "figure_ref": "题11.22图",
+      "assets": [
+        "assets/CH11/ex11-22.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-023",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.23",
+      "page": 382,
+      "type": "计算题",
+      "stem": "电路如题11.23图所示，已知运算放大器为理想器件，三端集成稳压器 LM78××的额定输出电压为 $U_{xx}$，且 $R_2R_3<R_1R_4$，试写出输出电压的表达式。",
+      "options": [],
+      "figure_ref": "题11.23图",
+      "assets": [
+        "assets/CH11/ex11-23.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    },
+    {
+      "question_id": "CH11-PR-024",
+      "chapter": 11,
+      "section": "章末",
+      "original_number": "习题11.24",
+      "page": 383,
+      "type": "计算题",
+      "stem": "在题11.24图所示电路中，$R_1=240\\,\\Omega$，$R_2=3\\,\\mathrm{k}\\Omega$，LM117 的输入端和输出端之间的电压允许范围为 $3\\sim40\\,\\mathrm{V}$，输出端和调整端之间的电压 $U_R$ 为 $1.25\\,\\mathrm{V}$。试求：\n（a）输出电压的调节范围；\n（b）输入电压允许的范围。",
+      "options": [],
+      "figure_ref": "题11.24图",
+      "assets": [
+        "assets/CH11/ex11-24.png"
+      ],
+      "knowledge_tags": [
+        "KC-11-05"
+      ],
+      "has_answer_in_book": false,
+      "answer_location": "",
+      "notes": ""
+    }
+  ]
+}

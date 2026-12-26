@@ -1,0 +1,4937 @@
+{
+  "meta": {
+    "generated_from": "data/questions.json",
+    "total_questions": 284,
+    "tag_count": 59,
+    "assigned_memberships": 379,
+    "untagged_questions": 1,
+    "note": "按 knowledge_tags 分组；一题关联多卡时在多个组出现；[待关联] 表示未强行匹配。"
+  },
+  "tags": [
+    {
+      "tag": "KC-01-03",
+      "card_id": "KC-01-03",
+      "card_title": "PN 结伏安关系与热电压",
+      "card_chapter": 1,
+      "count": 2,
+      "questions": [
+        {
+          "question_id": "CH01-PR-001",
+          "chapter": 1,
+          "original_number": "习题1.1",
+          "page": 30,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-03",
+            "KC-01-05"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-008",
+          "chapter": 1,
+          "original_number": "习题1.8",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-03",
+            "KC-01-05",
+            "KC-01-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-01-05",
+      "card_id": "KC-01-05",
+      "card_title": "半导体二极管的特性、参数与温度影响",
+      "card_chapter": 1,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH01-PR-001",
+          "chapter": 1,
+          "original_number": "习题1.1",
+          "page": 30,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-03",
+            "KC-01-05"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-002",
+          "chapter": 1,
+          "original_number": "习题1.2",
+          "page": 30,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-05",
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-005",
+          "chapter": 1,
+          "original_number": "习题1.5",
+          "page": 31,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-05"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-008",
+          "chapter": 1,
+          "original_number": "习题1.8",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-03",
+            "KC-01-05",
+            "KC-01-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-01-06",
+      "card_id": "KC-01-06",
+      "card_title": "二极管模型及分析选用",
+      "card_chapter": 1,
+      "count": 13,
+      "questions": [
+        {
+          "question_id": "CH01-EX-001",
+          "chapter": 1,
+          "original_number": "例1.3.1",
+          "page": 20,
+          "type": "分析题",
+          "section": "1.3.5",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-EX-002",
+          "chapter": 1,
+          "original_number": "例1.3.2",
+          "page": 21,
+          "type": "计算题",
+          "section": "1.3.5",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-002",
+          "chapter": 1,
+          "original_number": "习题1.2",
+          "page": 30,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-05",
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-003",
+          "chapter": 1,
+          "original_number": "习题1.3",
+          "page": 30,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-004",
+          "chapter": 1,
+          "original_number": "习题1.4",
+          "page": 30,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-006",
+          "chapter": 1,
+          "original_number": "习题1.6",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-008",
+          "chapter": 1,
+          "original_number": "习题1.8",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-03",
+            "KC-01-05",
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-009",
+          "chapter": 1,
+          "original_number": "习题1.9",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-010",
+          "chapter": 1,
+          "original_number": "习题1.10",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-011",
+          "chapter": 1,
+          "original_number": "习题1.11",
+          "page": 32,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-013",
+          "chapter": 1,
+          "original_number": "习题1.13",
+          "page": 32,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-018",
+          "chapter": 1,
+          "original_number": "习题1.18",
+          "page": 34,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08",
+            "KC-01-06"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-019",
+          "chapter": 1,
+          "original_number": "习题1.19",
+          "page": 34,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-01-07",
+      "card_id": "KC-01-07",
+      "card_title": "二极管整流、检波、限幅与钳位电路",
+      "card_chapter": 1,
+      "count": 7,
+      "questions": [
+        {
+          "question_id": "CH01-EX-003",
+          "chapter": 1,
+          "original_number": "例1.4.1",
+          "page": 24,
+          "type": "计算题",
+          "section": "1.4.4",
+          "knowledge_tags": [
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-004",
+          "chapter": 1,
+          "original_number": "习题1.4",
+          "page": 30,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-006",
+          "chapter": 1,
+          "original_number": "习题1.6",
+          "page": 31,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-007",
+          "chapter": 1,
+          "original_number": "习题1.7",
+          "page": 31,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-012",
+          "chapter": 1,
+          "original_number": "习题1.12",
+          "page": 32,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-013",
+          "chapter": 1,
+          "original_number": "习题1.13",
+          "page": 32,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-019",
+          "chapter": 1,
+          "original_number": "习题1.19",
+          "page": 34,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-06",
+            "KC-01-07"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-01-08",
+      "card_id": "KC-01-08",
+      "card_title": "硅稳压二极管参数与稳压电路",
+      "card_chapter": 1,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH01-EX-004",
+          "chapter": 1,
+          "original_number": "例1.5.1",
+          "page": 28,
+          "type": "计算题",
+          "section": "1.5.1",
+          "knowledge_tags": [
+            "KC-01-08"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-014",
+          "chapter": 1,
+          "original_number": "习题1.14",
+          "page": 32,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-015",
+          "chapter": 1,
+          "original_number": "习题1.15",
+          "page": 32,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-016",
+          "chapter": 1,
+          "original_number": "习题1.16",
+          "page": 33,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-017",
+          "chapter": 1,
+          "original_number": "习题1.17",
+          "page": 33,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08"
+          ]
+        },
+        {
+          "question_id": "CH01-PR-018",
+          "chapter": 1,
+          "original_number": "习题1.18",
+          "page": 34,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-01-08",
+            "KC-01-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-01",
+      "card_id": "KC-02-01",
+      "card_title": "晶体管结构、载流子传输与电流关系",
+      "card_chapter": 2,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH02-PR-001",
+          "chapter": 2,
+          "original_number": "习题2.1",
+          "page": 84,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-01"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-002",
+          "chapter": 2,
+          "original_number": "习题2.2",
+          "page": 84,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-01"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-003",
+          "chapter": 2,
+          "original_number": "习题2.3",
+          "page": 84,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-02",
+      "card_id": "KC-02-02",
+      "card_title": "共射伏安特性、主要参数与温度影响",
+      "card_chapter": 2,
+      "count": 7,
+      "questions": [
+        {
+          "question_id": "CH02-EX-001",
+          "chapter": 2,
+          "original_number": "例2.1.1",
+          "page": 45,
+          "type": "分析题",
+          "section": "2.1",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-004",
+          "chapter": 2,
+          "original_number": "习题2.4",
+          "page": 84,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-005",
+          "chapter": 2,
+          "original_number": "习题2.5",
+          "page": 84,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-006",
+          "chapter": 2,
+          "original_number": "习题2.6",
+          "page": 85,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-007",
+          "chapter": 2,
+          "original_number": "习题2.7",
+          "page": 85,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-008",
+          "chapter": 2,
+          "original_number": "习题2.8",
+          "page": 86,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-013",
+          "chapter": 2,
+          "original_number": "习题2.13",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02",
+            "KC-02-04",
+            "KC-02-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-03",
+      "card_id": "KC-02-03",
+      "card_title": "共射放大电路组成与工作原理",
+      "card_chapter": 2,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH02-EX-002",
+          "chapter": 2,
+          "original_number": "例2.2.1",
+          "page": 51,
+          "type": "计算题",
+          "section": "2.2",
+          "knowledge_tags": [
+            "KC-02-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-04",
+      "card_id": "KC-02-04",
+      "card_title": "静态工作点的图解与估算法",
+      "card_chapter": 2,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH02-EX-003",
+          "chapter": 2,
+          "original_number": "例2.3.1",
+          "page": 56,
+          "type": "计算题",
+          "section": "2.3.2",
+          "knowledge_tags": [
+            "KC-02-04"
+          ]
+        },
+        {
+          "question_id": "CH02-EX-004",
+          "chapter": 2,
+          "original_number": "例2.4.1",
+          "page": 64,
+          "type": "计算题",
+          "section": "2.4",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-009",
+          "chapter": 2,
+          "original_number": "习题2.9",
+          "page": 86,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-010",
+          "chapter": 2,
+          "original_number": "习题2.10",
+          "page": 86,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-012",
+          "chapter": 2,
+          "original_number": "习题2.12",
+          "page": 86,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-013",
+          "chapter": 2,
+          "original_number": "习题2.13",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02",
+            "KC-02-04",
+            "KC-02-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-05",
+      "card_id": "KC-02-05",
+      "card_title": "晶体管 H 参数微变等效模型与 r_be",
+      "card_chapter": 2,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH02-EX-004",
+          "chapter": 2,
+          "original_number": "例2.4.1",
+          "page": 64,
+          "type": "计算题",
+          "section": "2.4",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-010",
+          "chapter": 2,
+          "original_number": "习题2.10",
+          "page": 86,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-014",
+          "chapter": 2,
+          "original_number": "习题2.14",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-015",
+          "chapter": 2,
+          "original_number": "习题2.15",
+          "page": 87,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-06",
+      "card_id": "KC-02-06",
+      "card_title": "共射放大电路的动态指标",
+      "card_chapter": 2,
+      "count": 11,
+      "questions": [
+        {
+          "question_id": "CH02-EX-004",
+          "chapter": 2,
+          "original_number": "例2.4.1",
+          "page": 64,
+          "type": "计算题",
+          "section": "2.4",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-EX-005",
+          "chapter": 2,
+          "original_number": "例2.5.1",
+          "page": 68,
+          "type": "计算题",
+          "section": "2.5",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-EX-006",
+          "chapter": 2,
+          "original_number": "例2.5.2",
+          "page": 69,
+          "type": "计算题",
+          "section": "2.5",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-009",
+          "chapter": 2,
+          "original_number": "习题2.9",
+          "page": 86,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-010",
+          "chapter": 2,
+          "original_number": "习题2.10",
+          "page": 86,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-04",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-011",
+          "chapter": 2,
+          "original_number": "习题2.11",
+          "page": 86,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-013",
+          "chapter": 2,
+          "original_number": "习题2.13",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-02",
+            "KC-02-04",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-014",
+          "chapter": 2,
+          "original_number": "习题2.14",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-015",
+          "chapter": 2,
+          "original_number": "习题2.15",
+          "page": 87,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-016",
+          "chapter": 2,
+          "original_number": "习题2.16",
+          "page": 88,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-019",
+          "chapter": 2,
+          "original_number": "习题2.19",
+          "page": 89,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-07",
+      "card_id": "KC-02-07",
+      "card_title": "静态工作点稳定与分压式偏置",
+      "card_chapter": 2,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH02-EX-005",
+          "chapter": 2,
+          "original_number": "例2.5.1",
+          "page": 68,
+          "type": "计算题",
+          "section": "2.5",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-EX-006",
+          "chapter": 2,
+          "original_number": "例2.5.2",
+          "page": 69,
+          "type": "计算题",
+          "section": "2.5",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-014",
+          "chapter": 2,
+          "original_number": "习题2.14",
+          "page": 87,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-05",
+            "KC-02-06"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-016",
+          "chapter": 2,
+          "original_number": "习题2.16",
+          "page": 88,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-07",
+            "KC-02-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-08",
+      "card_id": "KC-02-08",
+      "card_title": "共集与共基放大电路及三种组态比较",
+      "card_chapter": 2,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH02-EX-007",
+          "chapter": 2,
+          "original_number": "例2.6.1",
+          "page": 73,
+          "type": "计算题",
+          "section": "2.6",
+          "knowledge_tags": [
+            "KC-02-08"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-017",
+          "chapter": 2,
+          "original_number": "习题2.17",
+          "page": 88,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-08"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-018",
+          "chapter": 2,
+          "original_number": "习题2.18",
+          "page": 89,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-08"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-02-09",
+      "card_id": "KC-02-09",
+      "card_title": "多级放大电路的耦合与动态指标",
+      "card_chapter": 2,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH02-EX-008",
+          "chapter": 2,
+          "original_number": "例2.7.1",
+          "page": 80,
+          "type": "计算题",
+          "section": "2.7",
+          "knowledge_tags": [
+            "KC-02-09"
+          ]
+        },
+        {
+          "question_id": "CH02-EX-009",
+          "chapter": 2,
+          "original_number": "例2.7.2",
+          "page": 82,
+          "type": "计算题",
+          "section": "2.7",
+          "knowledge_tags": [
+            "KC-02-09"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-020",
+          "chapter": 2,
+          "original_number": "习题2.20",
+          "page": 89,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-09"
+          ]
+        },
+        {
+          "question_id": "CH02-PR-021",
+          "chapter": 2,
+          "original_number": "习题2.21",
+          "page": 89,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-02-09"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-03-01",
+      "card_id": "KC-03-01",
+      "card_title": "结型场效应管的结构、原理与特性",
+      "card_chapter": 3,
+      "count": 5,
+      "questions": [
+        {
+          "question_id": "CH03-EX-001",
+          "chapter": 3,
+          "original_number": "例3.1.1",
+          "page": 96,
+          "type": "分析题",
+          "section": "3.1.2",
+          "knowledge_tags": [
+            "KC-03-01"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-001",
+          "chapter": 3,
+          "original_number": "习题3.1",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-002",
+          "chapter": 3,
+          "original_number": "习题3.2",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-005",
+          "chapter": 3,
+          "original_number": "习题3.5",
+          "page": 116,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-008",
+          "chapter": 3,
+          "original_number": "习题3.8",
+          "page": 116,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-03-02",
+      "card_id": "KC-03-02",
+      "card_title": "增强型与耗尽型 MOSFET 及使用注意",
+      "card_chapter": 3,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH03-EX-002",
+          "chapter": 3,
+          "original_number": "例3.2.1",
+          "page": 99,
+          "type": "计算题",
+          "section": "3.2.1",
+          "knowledge_tags": [
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-EX-003",
+          "chapter": 3,
+          "original_number": "例3.2.2",
+          "page": 101,
+          "type": "计算题",
+          "section": "3.2.2",
+          "knowledge_tags": [
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-001",
+          "chapter": 3,
+          "original_number": "习题3.1",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-002",
+          "chapter": 3,
+          "original_number": "习题3.2",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-007",
+          "chapter": 3,
+          "original_number": "习题3.7",
+          "page": 116,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-02"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-008",
+          "chapter": 3,
+          "original_number": "习题3.8",
+          "page": 116,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-03-03",
+      "card_id": "KC-03-03",
+      "card_title": "FET 主要参数、跨导与小信号模型",
+      "card_chapter": 3,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH03-EX-007",
+          "chapter": 3,
+          "original_number": "例3.4.4",
+          "page": 110,
+          "type": "计算题",
+          "section": "3.4.2",
+          "knowledge_tags": [
+            "KC-03-05",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-005",
+          "chapter": 3,
+          "original_number": "习题3.5",
+          "page": 116,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-01",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-006",
+          "chapter": 3,
+          "original_number": "习题3.6",
+          "page": 116,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-014",
+          "chapter": 3,
+          "original_number": "习题3.14",
+          "page": 118,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05",
+            "KC-03-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-03-04",
+      "card_id": "KC-03-04",
+      "card_title": "场效应管偏置与共源放大电路静态分析",
+      "card_chapter": 3,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH03-EX-004",
+          "chapter": 3,
+          "original_number": "例3.4.1",
+          "page": 107,
+          "type": "计算题",
+          "section": "3.4.1",
+          "knowledge_tags": [
+            "KC-03-04"
+          ]
+        },
+        {
+          "question_id": "CH03-EX-005",
+          "chapter": 3,
+          "original_number": "例3.4.2",
+          "page": 108,
+          "type": "计算题",
+          "section": "3.4.1",
+          "knowledge_tags": [
+            "KC-03-04"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-003",
+          "chapter": 3,
+          "original_number": "习题3.3",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-006",
+          "chapter": 3,
+          "original_number": "习题3.6",
+          "page": 116,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-010",
+          "chapter": 3,
+          "original_number": "习题3.10",
+          "page": 117,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-012",
+          "chapter": 3,
+          "original_number": "习题3.12",
+          "page": 117,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-03-05",
+      "card_id": "KC-03-05",
+      "card_title": "共源与共漏放大电路的动态指标",
+      "card_chapter": 3,
+      "count": 10,
+      "questions": [
+        {
+          "question_id": "CH03-EX-006",
+          "chapter": 3,
+          "original_number": "例3.4.3",
+          "page": 109,
+          "type": "计算题",
+          "section": "3.4.2",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-EX-007",
+          "chapter": 3,
+          "original_number": "例3.4.4",
+          "page": 110,
+          "type": "计算题",
+          "section": "3.4.2",
+          "knowledge_tags": [
+            "KC-03-05",
+            "KC-03-03"
+          ]
+        },
+        {
+          "question_id": "CH03-EX-008",
+          "chapter": 3,
+          "original_number": "例3.4.5",
+          "page": 111,
+          "type": "计算题",
+          "section": "3.4.2",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-004",
+          "chapter": 3,
+          "original_number": "习题3.4",
+          "page": 116,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-009",
+          "chapter": 3,
+          "original_number": "习题3.9",
+          "page": 117,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-010",
+          "chapter": 3,
+          "original_number": "习题3.10",
+          "page": 117,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-011",
+          "chapter": 3,
+          "original_number": "习题3.11",
+          "page": 117,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-012",
+          "chapter": 3,
+          "original_number": "习题3.12",
+          "page": 117,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-04",
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-013",
+          "chapter": 3,
+          "original_number": "习题3.13",
+          "page": 118,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05"
+          ]
+        },
+        {
+          "question_id": "CH03-PR-014",
+          "chapter": 3,
+          "original_number": "习题3.14",
+          "page": 118,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-03-05",
+            "KC-03-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-04-01",
+      "card_id": "KC-04-01",
+      "card_title": "集成运放的典型结构、符号与传输特性",
+      "card_chapter": 4,
+      "count": 2,
+      "questions": [
+        {
+          "question_id": "CH04-PR-001",
+          "chapter": 4,
+          "original_number": "习题4.1",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-01",
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-007",
+          "chapter": 4,
+          "original_number": "习题4.7",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-04-02",
+      "card_id": "KC-04-02",
+      "card_title": "差分放大、恒流源与集成运放内部电路",
+      "card_chapter": 4,
+      "count": 33,
+      "questions": [
+        {
+          "question_id": "CH04-EX-001",
+          "chapter": 4,
+          "original_number": "例4.2.1",
+          "page": 126,
+          "type": "计算题",
+          "section": "4.2.1",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-EX-002",
+          "chapter": 4,
+          "original_number": "例4.2.2",
+          "page": 133,
+          "type": "计算题",
+          "section": "4.2.4",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-EX-003",
+          "chapter": 4,
+          "original_number": "例4.2.3",
+          "page": 137,
+          "type": "综合题",
+          "section": "4.2.7",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-001",
+          "chapter": 4,
+          "original_number": "习题4.1",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-01",
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-002",
+          "chapter": 4,
+          "original_number": "习题4.2",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-003",
+          "chapter": 4,
+          "original_number": "习题4.3",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-004",
+          "chapter": 4,
+          "original_number": "习题4.4",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-005",
+          "chapter": 4,
+          "original_number": "习题4.5",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-006",
+          "chapter": 4,
+          "original_number": "习题4.6",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-008",
+          "chapter": 4,
+          "original_number": "习题4.8",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-010",
+          "chapter": 4,
+          "original_number": "习题4.10",
+          "page": 156,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-011",
+          "chapter": 4,
+          "original_number": "习题4.11",
+          "page": 156,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-012",
+          "chapter": 4,
+          "original_number": "习题4.12",
+          "page": 156,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-013",
+          "chapter": 4,
+          "original_number": "习题4.13",
+          "page": 156,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-014",
+          "chapter": 4,
+          "original_number": "习题4.14",
+          "page": 156,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-015",
+          "chapter": 4,
+          "original_number": "习题4.15",
+          "page": 157,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-016",
+          "chapter": 4,
+          "original_number": "习题4.16",
+          "page": 157,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-017",
+          "chapter": 4,
+          "original_number": "习题4.17",
+          "page": 157,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-018",
+          "chapter": 4,
+          "original_number": "习题4.18",
+          "page": 157,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-019",
+          "chapter": 4,
+          "original_number": "习题4.19",
+          "page": 157,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-020",
+          "chapter": 4,
+          "original_number": "习题4.20",
+          "page": 158,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-021",
+          "chapter": 4,
+          "original_number": "习题4.21",
+          "page": 158,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-022",
+          "chapter": 4,
+          "original_number": "习题4.22",
+          "page": 158,
+          "type": "证明题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-023",
+          "chapter": 4,
+          "original_number": "习题4.23",
+          "page": 158,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-024",
+          "chapter": 4,
+          "original_number": "习题4.24",
+          "page": 159,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-025",
+          "chapter": 4,
+          "original_number": "习题4.25",
+          "page": 159,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-026",
+          "chapter": 4,
+          "original_number": "习题4.26",
+          "page": 159,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-028",
+          "chapter": 4,
+          "original_number": "习题4.28",
+          "page": 159,
+          "type": "证明题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-029",
+          "chapter": 4,
+          "original_number": "习题4.29",
+          "page": 160,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-030",
+          "chapter": 4,
+          "original_number": "习题4.30",
+          "page": 160,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-031",
+          "chapter": 4,
+          "original_number": "习题4.31",
+          "page": 160,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-032",
+          "chapter": 4,
+          "original_number": "习题4.32",
+          "page": 161,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-02"
+          ]
+        },
+        {
+          "question_id": "CH04-PR-033",
+          "chapter": 4,
+          "original_number": "习题4.33",
+          "page": 161,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-03",
+            "KC-04-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-04-03",
+      "card_id": "KC-04-03",
+      "card_title": "CMOS 集成运放与简化低频等效电路",
+      "card_chapter": 4,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH04-PR-033",
+          "chapter": 4,
+          "original_number": "习题4.33",
+          "page": 161,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-03",
+            "KC-04-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-04-04",
+      "card_id": "KC-04-04",
+      "card_title": "集成运放主要参数与压摆率",
+      "card_chapter": 4,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH04-PR-027",
+          "chapter": 4,
+          "original_number": "习题4.27",
+          "page": 159,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-04-05",
+      "card_id": "KC-04-05",
+      "card_title": "特殊用途、跨导与电流模集成运放",
+      "card_chapter": 4,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH04-PR-009",
+          "chapter": 4,
+          "original_number": "习题4.9",
+          "page": 155,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-04-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-05-01",
+      "card_id": "KC-05-01",
+      "card_title": "频率响应、线性失真与分析方法",
+      "card_chapter": 5,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH05-PR-001",
+          "chapter": 5,
+          "original_number": "习题5.1",
+          "page": 181,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-003",
+          "chapter": 5,
+          "original_number": "习题5.3",
+          "page": 181,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-004",
+          "chapter": 5,
+          "original_number": "习题5.4",
+          "page": 181,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01",
+            "KC-05-04"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-005",
+          "chapter": 5,
+          "original_number": "习题5.5",
+          "page": 181,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-010",
+          "chapter": 5,
+          "original_number": "习题5.10",
+          "page": 183,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-011",
+          "chapter": 5,
+          "original_number": "习题5.11",
+          "page": 183,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-05-02",
+      "card_id": "KC-05-02",
+      "card_title": "晶体管高频混合 π 模型与密勒等效",
+      "card_chapter": 5,
+      "count": 4,
+      "questions": [
+        {
+          "question_id": "CH05-EX-002",
+          "chapter": 5,
+          "original_number": "例5.3.2",
+          "page": 173,
+          "type": "计算题",
+          "section": "5.3.1",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-006",
+          "chapter": 5,
+          "original_number": "习题5.6",
+          "page": 182,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-009",
+          "chapter": 5,
+          "original_number": "习题5.9",
+          "page": 182,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-013",
+          "chapter": 5,
+          "original_number": "习题5.13",
+          "page": 183,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03",
+            "KC-05-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-05-03",
+      "card_id": "KC-05-03",
+      "card_title": "晶体管频率参数与单管放大电路频率响应",
+      "card_chapter": 5,
+      "count": 11,
+      "questions": [
+        {
+          "question_id": "CH05-EX-001",
+          "chapter": 5,
+          "original_number": "例5.3.1",
+          "page": 171,
+          "type": "计算题",
+          "section": "5.3.1",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-EX-002",
+          "chapter": 5,
+          "original_number": "例5.3.2",
+          "page": 173,
+          "type": "计算题",
+          "section": "5.3.1",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-EX-003",
+          "chapter": 5,
+          "original_number": "例5.3.3",
+          "page": 177,
+          "type": "计算题",
+          "section": "5.3.2",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-002",
+          "chapter": 5,
+          "original_number": "习题5.2",
+          "page": 181,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-006",
+          "chapter": 5,
+          "original_number": "习题5.6",
+          "page": 182,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-007",
+          "chapter": 5,
+          "original_number": "习题5.7",
+          "page": 182,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-008",
+          "chapter": 5,
+          "original_number": "习题5.8",
+          "page": 182,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-009",
+          "chapter": 5,
+          "original_number": "习题5.9",
+          "page": 182,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-02",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-010",
+          "chapter": 5,
+          "original_number": "习题5.10",
+          "page": 183,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01",
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-012",
+          "chapter": 5,
+          "original_number": "习题5.12",
+          "page": 183,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-013",
+          "chapter": 5,
+          "original_number": "习题5.13",
+          "page": 183,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-03",
+            "KC-05-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-05-04",
+      "card_id": "KC-05-04",
+      "card_title": "增益带宽积与多级放大电路频率响应",
+      "card_chapter": 5,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH05-EX-004",
+          "chapter": 5,
+          "original_number": "例5.4.1",
+          "page": 179,
+          "type": "计算题",
+          "section": "5.4",
+          "knowledge_tags": [
+            "KC-05-04"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-004",
+          "chapter": 5,
+          "original_number": "习题5.4",
+          "page": 181,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-01",
+            "KC-05-04"
+          ]
+        },
+        {
+          "question_id": "CH05-PR-014",
+          "chapter": 5,
+          "original_number": "习题5.14",
+          "page": 184,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-05-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-06-01",
+      "card_id": "KC-06-01",
+      "card_title": "反馈概念、正负判别与四种负反馈组态",
+      "card_chapter": 6,
+      "count": 10,
+      "questions": [
+        {
+          "question_id": "CH06-EX-001",
+          "chapter": 6,
+          "original_number": "例6.3.1",
+          "page": 211,
+          "type": "综合题",
+          "section": "6.3.3",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-02",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-001",
+          "chapter": 6,
+          "original_number": "习题6.1",
+          "page": 218,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-005",
+          "chapter": 6,
+          "original_number": "习题6.5",
+          "page": 219,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-009",
+          "chapter": 6,
+          "original_number": "习题6.9",
+          "page": 220,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-04",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-012",
+          "chapter": 6,
+          "original_number": "习题6.12",
+          "page": 221,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-013",
+          "chapter": 6,
+          "original_number": "习题6.13",
+          "page": 221,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-014",
+          "chapter": 6,
+          "original_number": "习题6.14",
+          "page": 221,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-018",
+          "chapter": 6,
+          "original_number": "习题6.18",
+          "page": 222,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-010",
+          "chapter": 10,
+          "original_number": "习题10.10",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-06-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-016",
+          "chapter": 10,
+          "original_number": "习题10.16",
+          "page": 355,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02",
+            "KC-06-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-06-02",
+      "card_id": "KC-06-02",
+      "card_title": "负反馈放大电路的一般表达式与反馈深度",
+      "card_chapter": 6,
+      "count": 8,
+      "questions": [
+        {
+          "question_id": "CH06-EX-001",
+          "chapter": 6,
+          "original_number": "例6.3.1",
+          "page": 211,
+          "type": "综合题",
+          "section": "6.3.3",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-02",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-001",
+          "chapter": 6,
+          "original_number": "习题6.1",
+          "page": 218,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-003",
+          "chapter": 6,
+          "original_number": "习题6.3",
+          "page": 219,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-004",
+          "chapter": 6,
+          "original_number": "习题6.4",
+          "page": 219,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-02",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-006",
+          "chapter": 6,
+          "original_number": "习题6.6",
+          "page": 220,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-04",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-008",
+          "chapter": 6,
+          "original_number": "习题6.8",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-010",
+          "chapter": 6,
+          "original_number": "习题6.10",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-011",
+          "chapter": 6,
+          "original_number": "习题6.11",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-02",
+            "KC-06-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-06-03",
+      "card_id": "KC-06-03",
+      "card_title": "负反馈对放大电路性能的影响",
+      "card_chapter": 6,
+      "count": 10,
+      "questions": [
+        {
+          "question_id": "CH06-PR-002",
+          "chapter": 6,
+          "original_number": "习题6.2",
+          "page": 219,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-004",
+          "chapter": 6,
+          "original_number": "习题6.4",
+          "page": 219,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-02",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-007",
+          "chapter": 6,
+          "original_number": "习题6.7",
+          "page": 220,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-008",
+          "chapter": 6,
+          "original_number": "习题6.8",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-009",
+          "chapter": 6,
+          "original_number": "习题6.9",
+          "page": 220,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-04",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-010",
+          "chapter": 6,
+          "original_number": "习题6.10",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-03",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-011",
+          "chapter": 6,
+          "original_number": "习题6.11",
+          "page": 220,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-02",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-013",
+          "chapter": 6,
+          "original_number": "习题6.13",
+          "page": 221,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-014",
+          "chapter": 6,
+          "original_number": "习题6.14",
+          "page": 221,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-018",
+          "chapter": 6,
+          "original_number": "习题6.18",
+          "page": 222,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03",
+            "KC-06-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-06-04",
+      "card_id": "KC-06-04",
+      "card_title": "反馈组态选择与深度负反馈近似分析",
+      "card_chapter": 6,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH06-EX-001",
+          "chapter": 6,
+          "original_number": "例6.3.1",
+          "page": 211,
+          "type": "综合题",
+          "section": "6.3.3",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-02",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-006",
+          "chapter": 6,
+          "original_number": "习题6.6",
+          "page": 220,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-04",
+            "KC-06-02"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-009",
+          "chapter": 6,
+          "original_number": "习题6.9",
+          "page": 220,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-04",
+            "KC-06-03"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-012",
+          "chapter": 6,
+          "original_number": "习题6.12",
+          "page": 221,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-015",
+          "chapter": 6,
+          "original_number": "习题6.15",
+          "page": 221,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-04"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-018",
+          "chapter": 6,
+          "original_number": "习题6.18",
+          "page": 222,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-01",
+            "KC-06-03",
+            "KC-06-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-06-05",
+      "card_id": "KC-06-05",
+      "card_title": "负反馈放大电路的自激振荡与相位补偿",
+      "card_chapter": 6,
+      "count": 2,
+      "questions": [
+        {
+          "question_id": "CH06-PR-016",
+          "chapter": 6,
+          "original_number": "习题6.16",
+          "page": 221,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-05"
+          ]
+        },
+        {
+          "question_id": "CH06-PR-017",
+          "chapter": 6,
+          "original_number": "习题6.17",
+          "page": 222,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-06-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-07-01",
+      "card_id": "KC-07-01",
+      "card_title": "理想运放假设与反相/同相加法运算",
+      "card_chapter": 7,
+      "count": 11,
+      "questions": [
+        {
+          "question_id": "CH07-EX-001",
+          "chapter": 7,
+          "original_number": "例7.1.1",
+          "page": 224,
+          "type": "设计题",
+          "section": "7.1.1",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-EX-002",
+          "chapter": 7,
+          "original_number": "例7.1.2",
+          "page": 225,
+          "type": "设计题",
+          "section": "7.1.1",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-001",
+          "chapter": 7,
+          "original_number": "习题7.1",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-009",
+          "chapter": 7,
+          "original_number": "习题7.9",
+          "page": 246,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-011",
+          "chapter": 7,
+          "original_number": "习题7.11",
+          "page": 247,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-012",
+          "chapter": 7,
+          "original_number": "习题7.12",
+          "page": 247,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-02",
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-013",
+          "chapter": 7,
+          "original_number": "习题7.13",
+          "page": 247,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-014",
+          "chapter": 7,
+          "original_number": "习题7.14",
+          "page": 247,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-015",
+          "chapter": 7,
+          "original_number": "习题7.15",
+          "page": 247,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-016",
+          "chapter": 7,
+          "original_number": "习题7.16",
+          "page": 248,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-025",
+          "chapter": 7,
+          "original_number": "习题7.25",
+          "page": 250,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-07-02",
+      "card_id": "KC-07-02",
+      "card_title": "减法（差分）运算电路",
+      "card_chapter": 7,
+      "count": 8,
+      "questions": [
+        {
+          "question_id": "CH07-EX-003",
+          "chapter": 7,
+          "original_number": "例7.1.3",
+          "page": 227,
+          "type": "分析题",
+          "section": "7.1.2",
+          "knowledge_tags": [
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-EX-004",
+          "chapter": 7,
+          "original_number": "例7.1.4",
+          "page": 227,
+          "type": "分析题",
+          "section": "7.1.2",
+          "knowledge_tags": [
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-EX-007",
+          "chapter": 7,
+          "original_number": "例7.3.1",
+          "page": 240,
+          "type": "分析题",
+          "section": "7.3.2",
+          "knowledge_tags": [
+            "KC-07-04",
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-002",
+          "chapter": 7,
+          "original_number": "习题7.2",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-010",
+          "chapter": 7,
+          "original_number": "习题7.10",
+          "page": 246,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-011",
+          "chapter": 7,
+          "original_number": "习题7.11",
+          "page": 247,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-012",
+          "chapter": 7,
+          "original_number": "习题7.12",
+          "page": 247,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-02",
+            "KC-07-01"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-017",
+          "chapter": 7,
+          "original_number": "习题7.17",
+          "page": 248,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-07-03",
+      "card_id": "KC-07-03",
+      "card_title": "积分与微分运算电路",
+      "card_chapter": 7,
+      "count": 11,
+      "questions": [
+        {
+          "question_id": "CH07-EX-005",
+          "chapter": 7,
+          "original_number": "例7.1.5",
+          "page": 229,
+          "type": "作图题",
+          "section": "7.1.3",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-EX-006",
+          "chapter": 7,
+          "original_number": "例7.1.6",
+          "page": 231,
+          "type": "分析题",
+          "section": "7.1.4",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-003",
+          "chapter": 7,
+          "original_number": "习题7.3",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-004",
+          "chapter": 7,
+          "original_number": "习题7.4",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-015",
+          "chapter": 7,
+          "original_number": "习题7.15",
+          "page": 247,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-018",
+          "chapter": 7,
+          "original_number": "习题7.18",
+          "page": 248,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-019",
+          "chapter": 7,
+          "original_number": "习题7.19",
+          "page": 248,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-020",
+          "chapter": 7,
+          "original_number": "习题7.20",
+          "page": 248,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-021",
+          "chapter": 7,
+          "original_number": "习题7.21",
+          "page": 249,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-022",
+          "chapter": 7,
+          "original_number": "习题7.22",
+          "page": 249,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-027",
+          "chapter": 7,
+          "original_number": "习题7.27",
+          "page": 251,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-07-04",
+      "card_id": "KC-07-04",
+      "card_title": "对数、反对数与模拟乘法器",
+      "card_chapter": 7,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH07-EX-007",
+          "chapter": 7,
+          "original_number": "例7.3.1",
+          "page": 240,
+          "type": "分析题",
+          "section": "7.3.2",
+          "knowledge_tags": [
+            "KC-07-04",
+            "KC-07-02"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-005",
+          "chapter": 7,
+          "original_number": "习题7.5",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-04"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-006",
+          "chapter": 7,
+          "original_number": "习题7.6",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-04"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-023",
+          "chapter": 7,
+          "original_number": "习题7.23",
+          "page": 250,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-04"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-024",
+          "chapter": 7,
+          "original_number": "习题7.24",
+          "page": 250,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-04"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-026",
+          "chapter": 7,
+          "original_number": "习题7.26",
+          "page": 251,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-07-05",
+      "card_id": "KC-07-05",
+      "card_title": "集成运放使用中的选型、调零、消振、保护与单电源供电",
+      "card_chapter": 7,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH07-PR-007",
+          "chapter": 7,
+          "original_number": "习题7.7",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-05"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-008",
+          "chapter": 7,
+          "original_number": "习题7.8",
+          "page": 246,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-05"
+          ]
+        },
+        {
+          "question_id": "CH07-PR-025",
+          "chapter": 7,
+          "original_number": "习题7.25",
+          "page": 250,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-07-01",
+            "KC-07-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-08-01",
+      "card_id": "KC-08-01",
+      "card_title": "电子系统信号链、测量放大、隔离放大与程控增益",
+      "card_chapter": 8,
+      "count": 5,
+      "questions": [
+        {
+          "question_id": "CH08-PR-001",
+          "chapter": 8,
+          "original_number": "习题8.1",
+          "page": 289,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-002",
+          "chapter": 8,
+          "original_number": "习题8.2",
+          "page": 289,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-003",
+          "chapter": 8,
+          "original_number": "习题8.3",
+          "page": 289,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-004",
+          "chapter": 8,
+          "original_number": "习题8.4",
+          "page": 289,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-022",
+          "chapter": 8,
+          "original_number": "习题8.22",
+          "page": 292,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01",
+            "KC-08-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-08-02",
+      "card_id": "KC-08-02",
+      "card_title": "有源滤波器基础与一阶低通滤波器",
+      "card_chapter": 8,
+      "count": 7,
+      "questions": [
+        {
+          "question_id": "CH08-PR-005",
+          "chapter": 8,
+          "original_number": "习题8.5",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-006",
+          "chapter": 8,
+          "original_number": "习题8.6",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-007",
+          "chapter": 8,
+          "original_number": "习题8.7",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-008",
+          "chapter": 8,
+          "original_number": "习题8.8",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-013",
+          "chapter": 8,
+          "original_number": "习题8.13",
+          "page": 290,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-014",
+          "chapter": 8,
+          "original_number": "习题8.14",
+          "page": 290,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-016",
+          "chapter": 8,
+          "original_number": "习题8.16",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-08-03",
+      "card_id": "KC-08-03",
+      "card_title": "二阶、高通、带通、带阻、全通与开关电容滤波器",
+      "card_chapter": 8,
+      "count": 12,
+      "questions": [
+        {
+          "question_id": "CH08-PR-005",
+          "chapter": 8,
+          "original_number": "习题8.5",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-007",
+          "chapter": 8,
+          "original_number": "习题8.7",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-008",
+          "chapter": 8,
+          "original_number": "习题8.8",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-014",
+          "chapter": 8,
+          "original_number": "习题8.14",
+          "page": 290,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-015",
+          "chapter": 8,
+          "original_number": "习题8.15",
+          "page": 290,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-016",
+          "chapter": 8,
+          "original_number": "习题8.16",
+          "page": 290,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-02",
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-017",
+          "chapter": 8,
+          "original_number": "习题8.17",
+          "page": 291,
+          "type": "证明题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-018",
+          "chapter": 8,
+          "original_number": "习题8.18",
+          "page": 291,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-019",
+          "chapter": 8,
+          "original_number": "习题8.19",
+          "page": 291,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-020",
+          "chapter": 8,
+          "original_number": "习题8.20",
+          "page": 291,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-021",
+          "chapter": 8,
+          "original_number": "习题8.21",
+          "page": 292,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-03"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-022",
+          "chapter": 8,
+          "original_number": "习题8.22",
+          "page": 292,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-01",
+            "KC-08-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-08-04",
+      "card_id": "KC-08-04",
+      "card_title": "线性检波与采样保持电路",
+      "card_chapter": 8,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH08-PR-023",
+          "chapter": 8,
+          "original_number": "习题8.23",
+          "page": 292,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-08-05",
+      "card_id": "KC-08-05",
+      "card_title": "电压比较器与迟滞比较器",
+      "card_chapter": 8,
+      "count": 12,
+      "questions": [
+        {
+          "question_id": "CH08-EX-001",
+          "chapter": 8,
+          "original_number": "例8.5.1",
+          "page": 284,
+          "type": "作图题",
+          "section": "8.5",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-EX-002",
+          "chapter": 8,
+          "original_number": "例8.5.2",
+          "page": 285,
+          "type": "设计题",
+          "section": "8.5",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-EX-003",
+          "chapter": 8,
+          "original_number": "例8.5.3",
+          "page": 287,
+          "type": "综合题",
+          "section": "8.5",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-009",
+          "chapter": 8,
+          "original_number": "习题8.9",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-010",
+          "chapter": 8,
+          "original_number": "习题8.10",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-011",
+          "chapter": 8,
+          "original_number": "习题8.11",
+          "page": 290,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-012",
+          "chapter": 8,
+          "original_number": "习题8.12",
+          "page": 290,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-024",
+          "chapter": 8,
+          "original_number": "习题8.24",
+          "page": 293,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-025",
+          "chapter": 8,
+          "original_number": "习题8.25",
+          "page": 293,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-026",
+          "chapter": 8,
+          "original_number": "习题8.26",
+          "page": 293,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-027",
+          "chapter": 8,
+          "original_number": "习题8.27",
+          "page": 293,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        },
+        {
+          "question_id": "CH08-PR-028",
+          "chapter": 8,
+          "original_number": "习题8.28",
+          "page": 293,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-08-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-09-01",
+      "card_id": "KC-09-01",
+      "card_title": "正弦波自激振荡条件、起振与稳幅",
+      "card_chapter": 9,
+      "count": 8,
+      "questions": [
+        {
+          "question_id": "CH09-PR-001",
+          "chapter": 9,
+          "original_number": "习题9.1",
+          "page": 326,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-002",
+          "chapter": 9,
+          "original_number": "习题9.2",
+          "page": 326,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-006",
+          "chapter": 9,
+          "original_number": "习题9.6",
+          "page": 326,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-007",
+          "chapter": 9,
+          "original_number": "习题9.7",
+          "page": 326,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-008",
+          "chapter": 9,
+          "original_number": "习题9.8",
+          "page": 326,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-010",
+          "chapter": 9,
+          "original_number": "习题9.10",
+          "page": 327,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-011",
+          "chapter": 9,
+          "original_number": "习题9.11",
+          "page": 327,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-015",
+          "chapter": 9,
+          "original_number": "习题9.15",
+          "page": 329,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-09-02",
+      "card_id": "KC-09-02",
+      "card_title": "RC 文氏电桥正弦波振荡器",
+      "card_chapter": 9,
+      "count": 8,
+      "questions": [
+        {
+          "question_id": "CH09-EX-001",
+          "chapter": 9,
+          "original_number": "例9.1.1",
+          "page": 299,
+          "type": "计算题",
+          "section": "9.1",
+          "knowledge_tags": [
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-003",
+          "chapter": 9,
+          "original_number": "习题9.3",
+          "page": 326,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-02",
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-005",
+          "chapter": 9,
+          "original_number": "习题9.5",
+          "page": 326,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-006",
+          "chapter": 9,
+          "original_number": "习题9.6",
+          "page": 326,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-007",
+          "chapter": 9,
+          "original_number": "习题9.7",
+          "page": 326,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-008",
+          "chapter": 9,
+          "original_number": "习题9.8",
+          "page": 326,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-009",
+          "chapter": 9,
+          "original_number": "习题9.9",
+          "page": 327,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-02"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-010",
+          "chapter": 9,
+          "original_number": "习题9.10",
+          "page": 327,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-02"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-09-03",
+      "card_id": "KC-09-03",
+      "card_title": "LC 谐振、三点式与石英晶体振荡器",
+      "card_chapter": 9,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH09-PR-003",
+          "chapter": 9,
+          "original_number": "习题9.3",
+          "page": 326,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-02",
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-011",
+          "chapter": 9,
+          "original_number": "习题9.11",
+          "page": 327,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-012",
+          "chapter": 9,
+          "original_number": "习题9.12",
+          "page": 328,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-013",
+          "chapter": 9,
+          "original_number": "习题9.13",
+          "page": 328,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-014",
+          "chapter": 9,
+          "original_number": "习题9.14",
+          "page": 328,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-03"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-015",
+          "chapter": 9,
+          "original_number": "习题9.15",
+          "page": 329,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-01",
+            "KC-09-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-09-04",
+      "card_id": "KC-09-04",
+      "card_title": "方波、三角波、锯齿波、PWM 与压控振荡器",
+      "card_chapter": 9,
+      "count": 9,
+      "questions": [
+        {
+          "question_id": "CH09-EX-002",
+          "chapter": 9,
+          "original_number": "例9.2.1",
+          "page": 311,
+          "type": "计算题",
+          "section": "9.2",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-EX-003",
+          "chapter": 9,
+          "original_number": "例9.2.2",
+          "page": 311,
+          "type": "综合题",
+          "section": "9.2",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-004",
+          "chapter": 9,
+          "original_number": "习题9.4",
+          "page": 326,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-016",
+          "chapter": 9,
+          "original_number": "习题9.16",
+          "page": 329,
+          "type": "证明题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-017",
+          "chapter": 9,
+          "original_number": "习题9.17",
+          "page": 329,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-018",
+          "chapter": 9,
+          "original_number": "习题9.18",
+          "page": 330,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-019",
+          "chapter": 9,
+          "original_number": "习题9.19",
+          "page": 330,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-020",
+          "chapter": 9,
+          "original_number": "习题9.20",
+          "page": 330,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        },
+        {
+          "question_id": "CH09-PR-021",
+          "chapter": 9,
+          "original_number": "习题9.21",
+          "page": 330,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-09-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-10-01",
+      "card_id": "KC-10-01",
+      "card_title": "功率放大电路的特点、分类与图解法",
+      "card_chapter": 10,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH10-PR-001",
+          "chapter": 10,
+          "original_number": "习题10.1",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-002",
+          "chapter": 10,
+          "original_number": "习题10.2",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-013",
+          "chapter": 10,
+          "original_number": "习题10.13",
+          "page": 354,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-02",
+            "KC-10-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-10-02",
+      "card_id": "KC-10-02",
+      "card_title": "乙类互补推挽与甲乙类功率放大原理",
+      "card_chapter": 10,
+      "count": 9,
+      "questions": [
+        {
+          "question_id": "CH10-EX-001",
+          "chapter": 10,
+          "original_number": "例10.2.1",
+          "page": 337,
+          "type": "计算题",
+          "section": "10.2.1",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-EX-002",
+          "chapter": 10,
+          "original_number": "例10.2.2",
+          "page": 339,
+          "type": "综合题",
+          "section": "10.2.2",
+          "knowledge_tags": [
+            "KC-10-02",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-003",
+          "chapter": 10,
+          "original_number": "习题10.3",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-004",
+          "chapter": 10,
+          "original_number": "习题10.4",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-009",
+          "chapter": 10,
+          "original_number": "习题10.9",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-011",
+          "chapter": 10,
+          "original_number": "习题10.11",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-012",
+          "chapter": 10,
+          "original_number": "习题10.12",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-013",
+          "chapter": 10,
+          "original_number": "习题10.13",
+          "page": 354,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-02",
+            "KC-10-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-016",
+          "chapter": 10,
+          "original_number": "习题10.16",
+          "page": 355,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02",
+            "KC-06-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-10-03",
+      "card_id": "KC-10-03",
+      "card_title": "互补推挽功放的输出功率、效率与管耗",
+      "card_chapter": 10,
+      "count": 12,
+      "questions": [
+        {
+          "question_id": "CH10-EX-001",
+          "chapter": 10,
+          "original_number": "例10.2.1",
+          "page": 337,
+          "type": "计算题",
+          "section": "10.2.1",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-EX-002",
+          "chapter": 10,
+          "original_number": "例10.2.2",
+          "page": 339,
+          "type": "综合题",
+          "section": "10.2.2",
+          "knowledge_tags": [
+            "KC-10-02",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-EX-003",
+          "chapter": 10,
+          "original_number": "例10.2.3",
+          "page": 341,
+          "type": "计算题",
+          "section": "10.2.3",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-003",
+          "chapter": 10,
+          "original_number": "习题10.3",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-005",
+          "chapter": 10,
+          "original_number": "习题10.5",
+          "page": 353,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-009",
+          "chapter": 10,
+          "original_number": "习题10.9",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-010",
+          "chapter": 10,
+          "original_number": "习题10.10",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-06-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-011",
+          "chapter": 10,
+          "original_number": "习题10.11",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-012",
+          "chapter": 10,
+          "original_number": "习题10.12",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-014",
+          "chapter": 10,
+          "original_number": "习题10.14",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-015",
+          "chapter": 10,
+          "original_number": "习题10.15",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-016",
+          "chapter": 10,
+          "original_number": "习题10.16",
+          "page": 355,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-03",
+            "KC-10-02",
+            "KC-06-01"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-10-04",
+      "card_id": "KC-10-04",
+      "card_title": "单电源、变压器耦合、桥式与集成功率放大器",
+      "card_chapter": 10,
+      "count": 6,
+      "questions": [
+        {
+          "question_id": "CH10-EX-003",
+          "chapter": 10,
+          "original_number": "例10.2.3",
+          "page": 341,
+          "type": "计算题",
+          "section": "10.2.3",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-006",
+          "chapter": 10,
+          "original_number": "习题10.6",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-010",
+          "chapter": 10,
+          "original_number": "习题10.10",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-06-01"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-011",
+          "chapter": 10,
+          "original_number": "习题10.11",
+          "page": 353,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03",
+            "KC-10-02"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-014",
+          "chapter": 10,
+          "original_number": "习题10.14",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-015",
+          "chapter": 10,
+          "original_number": "习题10.15",
+          "page": 354,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-04",
+            "KC-10-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-10-05",
+      "card_id": "KC-10-05",
+      "card_title": "功率器件与散热",
+      "card_chapter": 10,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH10-EX-004",
+          "chapter": 10,
+          "original_number": "例10.4.1",
+          "page": 352,
+          "type": "计算题",
+          "section": "10.4.4",
+          "knowledge_tags": [
+            "KC-10-05"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-007",
+          "chapter": 10,
+          "original_number": "习题10.7",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-05"
+          ]
+        },
+        {
+          "question_id": "CH10-PR-008",
+          "chapter": 10,
+          "original_number": "习题10.8",
+          "page": 353,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-10-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-01",
+      "card_id": "KC-11-01",
+      "card_title": "直流稳压电源组成与性能指标",
+      "card_chapter": 11,
+      "count": 3,
+      "questions": [
+        {
+          "question_id": "CH11-PR-001",
+          "chapter": 11,
+          "original_number": "习题11.1",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-01"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-005",
+          "chapter": 11,
+          "original_number": "习题11.5",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-01"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-018",
+          "chapter": 11,
+          "original_number": "习题11.18",
+          "page": 380,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-01",
+            "KC-11-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-02",
+      "card_id": "KC-11-02",
+      "card_title": "单相桥式整流电路指标与器件选择",
+      "card_chapter": 11,
+      "count": 9,
+      "questions": [
+        {
+          "question_id": "CH11-EX-001",
+          "chapter": 11,
+          "original_number": "例11.2.1",
+          "page": 361,
+          "type": "计算题",
+          "section": "11.2.2",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-002",
+          "chapter": 11,
+          "original_number": "习题11.2",
+          "page": 378,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-003",
+          "chapter": 11,
+          "original_number": "习题11.3",
+          "page": 378,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-004",
+          "chapter": 11,
+          "original_number": "习题11.4",
+          "page": 378,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-010",
+          "chapter": 11,
+          "original_number": "习题11.10",
+          "page": 378,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-011",
+          "chapter": 11,
+          "original_number": "习题11.11",
+          "page": 379,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-012",
+          "chapter": 11,
+          "original_number": "习题11.12",
+          "page": 379,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-013",
+          "chapter": 11,
+          "original_number": "习题11.13",
+          "page": 379,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-014",
+          "chapter": 11,
+          "original_number": "习题11.14",
+          "page": 379,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-03",
+      "card_id": "KC-11-03",
+      "card_title": "电容滤波电路与工程估算",
+      "card_chapter": 11,
+      "count": 7,
+      "questions": [
+        {
+          "question_id": "CH11-EX-001",
+          "chapter": 11,
+          "original_number": "例11.2.1",
+          "page": 361,
+          "type": "计算题",
+          "section": "11.2.2",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-003",
+          "chapter": 11,
+          "original_number": "习题11.3",
+          "page": 378,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-004",
+          "chapter": 11,
+          "original_number": "习题11.4",
+          "page": 378,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-010",
+          "chapter": 11,
+          "original_number": "习题11.10",
+          "page": 378,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-011",
+          "chapter": 11,
+          "original_number": "习题11.11",
+          "page": 379,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-014",
+          "chapter": 11,
+          "original_number": "习题11.14",
+          "page": 379,
+          "type": "设计题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-02",
+            "KC-11-03"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-017",
+          "chapter": 11,
+          "original_number": "习题11.17",
+          "page": 380,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-03",
+            "KC-11-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-04",
+      "card_id": "KC-11-04",
+      "card_title": "倍压整流电路",
+      "card_chapter": 11,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH11-PR-015",
+          "chapter": 11,
+          "original_number": "习题11.15",
+          "page": 379,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-04"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-05",
+      "card_id": "KC-11-05",
+      "card_title": "串联反馈线性稳压、基准源与集成三端稳压器",
+      "card_chapter": 11,
+      "count": 14,
+      "questions": [
+        {
+          "question_id": "CH11-EX-002",
+          "chapter": 11,
+          "original_number": "例11.4.1",
+          "page": 371,
+          "type": "综合题",
+          "section": "11.4.4",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-006",
+          "chapter": 11,
+          "original_number": "习题11.6",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-007",
+          "chapter": 11,
+          "original_number": "习题11.7",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-008",
+          "chapter": 11,
+          "original_number": "习题11.8",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-009",
+          "chapter": 11,
+          "original_number": "习题11.9",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05",
+            "KC-11-06"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-016",
+          "chapter": 11,
+          "original_number": "习题11.16",
+          "page": 379,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-017",
+          "chapter": 11,
+          "original_number": "习题11.17",
+          "page": 380,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-03",
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-018",
+          "chapter": 11,
+          "original_number": "习题11.18",
+          "page": 380,
+          "type": "作图题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-01",
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-019",
+          "chapter": 11,
+          "original_number": "习题11.19",
+          "page": 380,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-020",
+          "chapter": 11,
+          "original_number": "习题11.20",
+          "page": 380,
+          "type": "分析题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-021",
+          "chapter": 11,
+          "original_number": "习题11.21",
+          "page": 382,
+          "type": "综合题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-022",
+          "chapter": 11,
+          "original_number": "习题11.22",
+          "page": 382,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-023",
+          "chapter": 11,
+          "original_number": "习题11.23",
+          "page": 382,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        },
+        {
+          "question_id": "CH11-PR-024",
+          "chapter": 11,
+          "original_number": "习题11.24",
+          "page": 383,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "KC-11-06",
+      "card_id": "KC-11-06",
+      "card_title": "开关型稳压电路",
+      "card_chapter": 11,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH11-PR-009",
+          "chapter": 11,
+          "original_number": "习题11.9",
+          "page": 378,
+          "type": "简答题",
+          "section": "章末",
+          "knowledge_tags": [
+            "KC-11-05",
+            "KC-11-06"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "待关联",
+      "card_id": null,
+      "card_title": "待人工关联",
+      "card_chapter": null,
+      "count": 1,
+      "questions": [
+        {
+          "question_id": "CH07-PR-028",
+          "chapter": 7,
+          "original_number": "习题7.28",
+          "page": 251,
+          "type": "计算题",
+          "section": "章末",
+          "knowledge_tags": [
+            "待关联"
+          ]
+        }
+      ]
+    }
+  ]
+}
