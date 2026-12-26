@@ -2,6 +2,28 @@
 
 本文件记录 `my-course-skill` 的规则、说明与网站变更。**每次修改网站后必须新增一条记录**；规则、流程、说明文件的重要变更也在此登记。最新记录放在最上方，不覆盖旧记录。
 
+## 2026-12-26 — v2 阶段 5：600 道 AI 自拟自测题完成
+
+- 类型：数据 / 校验
+- 变更：按章生成 AI 自拟自测题并分批提交，最终 11 章共 600 题；题型合计 单选 250、多选 74、判断 24、填空 252（选择类 348 / 58%，填空 252 / 42%）。每题均含 ID、章节、小节、知识卡、题型、题干、选项、答案、简短解析、难度、标签。
+- 分批提交（每批同步 `quiz_index.json`、`_progress.json` 与 `circuits.json` 的 `related_quiz_ids`）：
+  - `a1e0ecf` — 第1章补足至 72 题 + 第2章 72 题（累计 144）
+  - `a1e62b9` — 第3–4章各 50 题（累计 244）
+  - `7e0efaa` — 第5–6章 46 + 50 题（累计 340）
+  - `a7c87d3` — 第7–8章各 50 题（累计 440）
+  - `f601fce` — 第9–10章各 50 题（累计 540）
+  - `8cbeaa0` — 第11章 60 题；全部 600 题完成
+- 各章题数：72 / 72 / 50 / 50 / 46 / 50 / 50 / 50 / 50 / 50 / 60。
+- 验证：`node scripts/validate-v2.mjs` 通过（0 errors / 0 warnings）：ID 全局唯一、字段完整、答案合法、题干归一化去重、知识卡归属正确、章节分布合理、索引/进度/电路关联自测一致，`_progress.json` 状态 complete；`docs/data/questions.json` SHA-256 仍为 `C74EC3…74AA2`，原题未改动。未做人工逐题教研审校（AI 自拟内容可能仍有瑕疵，使用前请核对知识卡与教材）。
+- 回滚：按相反顺序 `git revert 8cbeaa0 f601fce a7c87d3 7e0efaa a1e62b9 a1e0ecf`；或先 revert 后续提交再 revert 本阶段。回滚后重新运行校验器并同步 `_progress.json`。
+
+## 2026-12-26 — v2 阶段 6–7：全模块联调、最终验证与文档
+
+- 类型：功能 / 样式 / 文档 / 测试
+- 变更：完成全部 v2 模块联调与测试；更新 `README.md`、`docs/README.md`、`docs/AI_START_PROMPT.md`，补充功能使用、数据位置、自测统计、校验/续传、能力边界、localStorage、部署与回滚说明；`docs/v2.css` 调整为细滚动条（Chromium ::-webkit-scrollbar，Firefox 标准属性）。`docs/data/questions.json` 与 `docs/assets/` 未改动。
+- 验证：`node --check docs/app.js docs/v2.js scripts/validate-v2.mjs scripts/sync-quiz-data.mjs` 通过；`node scripts/validate-v2.mjs` 通过（0 errors / 0 warnings，quiz total 600，by_card/index/progress 一致，相对路径检查通过）。真实浏览器（ego-browser / Chromium）已验证：仪表盘、原题库加载与回归、随机自测（即时判分/交卷、题号导航、标记、结果面板、逐题回顾）、错题本、闪卡翻转与自评、知识卡详情、思维导图展开与搜索、公式选择/计算器、电路卡搜索、术语筛选、学习路径先验详情、全局搜索、主题切换、备份导出/导入、移动端导航与移动端仪表盘。实际系统打印对话框与 `file://` 本地读取未在当前自动化环境执行；用 `window.print` 桩验证了题目卷/答案卷内容与标题分开。最终文档提交哈希见交付说明与 Git 历史。
+- 回滚：revert 本阶段文档提交；若回滚整个 v2，建议从 `8cbeaa0` 往前逐一 revert 到 `7eff35f`，最后保留原始 `a6f5fd1` 基线。
+
 ## 2026-12-26 — v2 阶段 3–4：学习助手前端、自测与错题闭环
 
 - 类型：功能 / 样式 / 交互
